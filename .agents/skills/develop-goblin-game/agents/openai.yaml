@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goblin Game Development"
+  short_description: "原案再現度を維持しConfig管理画面とデータ駆動設計でゲーム開発"
+  default_prompt: "Use $develop-goblin-game to implement the next data-driven game or Config management feature without changing the core concept."

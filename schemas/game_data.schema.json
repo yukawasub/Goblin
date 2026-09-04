@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "game_data.schema.json",
+  "title": "Gobiln Game MVP data",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meta", "settings", "assets", "characters", "events", "stages", "items", "abilities", "goblinUnits", "battles", "rooms", "unitGenerationEvents"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["schemaVersion", "contentVersion", "updatedAt"],
+      "properties": {
+        "schemaVersion": { "type": "integer", "minimum": 1 },
+        "contentVersion": { "type": "string", "minLength": 1 },
+        "updatedAt": { "type": "string", "minLength": 1 }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "required": ["gameTitle", "initialFood", "maxFood", "initialGoblins", "starvationLoss", "foodCosts", "battle"]
+    },
+    "assets": { "$ref": "#/$defs/entityArray" },
+    "characters": { "$ref": "#/$defs/entityArray" },
+    "events": { "$ref": "#/$defs/entityArray" },
+    "stages": { "$ref": "#/$defs/entityArray" },
+    "items": { "$ref": "#/$defs/entityArray" },
+    "abilities": { "$ref": "#/$defs/entityArray" },
+    "goblinUnits": { "$ref": "#/$defs/entityArray" },
+    "battles": { "$ref": "#/$defs/entityArray" },
+    "rooms": { "$ref": "#/$defs/entityArray" },
+    "unitGenerationEvents": { "$ref": "#/$defs/entityArray" }
+  },
+  "$defs": {
+    "entityArray": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "displayName"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "displayName": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "characterConditionStats": {
+      "type": "object",
+      "required": ["ze", "kai", "hara"],
+      "properties": {
+        "ze": { "$ref": "#/$defs/conditionStat" },
+        "kai": { "$ref": "#/$defs/conditionStat" },
+        "hara": { "$ref": "#/$defs/conditionStat" }
+      }
+    },
+    "conditionStat": {
+      "type": "object",
+      "required": ["initial", "max", "baseState", "maxState"],
+      "properties": {
+        "initial": { "type": "integer", "minimum": 0 },
+        "max": { "type": "integer", "minimum": 1 },
+        "baseState": { "type": "string", "minLength": 1 },
+        "maxState": { "type": "string", "minLength": 1 }
+      }
+    },
+    "characterCondition": {
+      "type": "object",
+      "properties": {
+        "type": { "enum": ["character_value", "character_state"] },
+        "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "stat": { "enum": ["ze", "kai", "hara"] },
+        "operator": { "enum": ["lt", "lte", "eq", "gte", "gt"] },
+        "value": {}
+      }
+    }
+  }
+}

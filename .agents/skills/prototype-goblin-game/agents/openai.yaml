@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goblin Game Prototype"
+  short_description: "文字ベース仮画像・Godot演出・Config管理画面の初回開発"
+  default_prompt: "Use $prototype-goblin-game to build the first Godot prototype and its validated Config management UI."

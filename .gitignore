@@ -1,0 +1,30 @@
+# Godot generated files
+.godot/
+
+# Runtime and test caches
+.runtime/
+.pytest_cache/
+**/__pycache__/
+*.py[cod]
+
+# Bundled local runtimes (install Godot/Python separately)
+tools/godot/
+tools/python/
+
+# Local backups and scratch work
+content/backups/
+work/
+*.bak
+*.tmp
+
+# Unprocessed image-generation intermediates
+assets/generated/source/
+*_chroma.png
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+

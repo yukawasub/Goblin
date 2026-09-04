@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "generator": "Pillow",
+  "aiImageEngineUsed": false,
+  "textFirstPlaceholders": true,
+  "assets": [
+    {
+      "id": "character_01",
+      "file": "character_01.png",
+      "width": 512,
+      "height": 512,
+      "purpose": "Character display placeholder",
+      "sha256": "01d294b9f7cb789ccd29328c7a0768414aec0c8dbcc665f0fa28877e8cd90f67"
+    },
+    {
+      "id": "cutin_01",
+      "file": "cutin_01.png",
+      "width": 1280,
+      "height": 360,
+      "purpose": "Battle cut-in placeholder",
+      "sha256": "d483e90dbfbfdae1102d8ba74eefd81d398c18cc92be2a5c714b0723939bd0e4"
+    },
+    {
+      "id": "event_cg_01",
+      "file": "event_cg_01.png",
+      "width": 768,
+      "height": 768,
+      "purpose": "Square event CG placeholder",
+      "sha256": "50bd298af1c9dca0d978eedbdbb01cf09c0efcc7c8c3e7967dcb576aa01b70b9"
+    },
+    {
+      "id": "map_01",
+      "file": "map_01.png",
+      "width": 1280,
+      "height": 720,
+      "purpose": "World map placeholder",
+      "sha256": "884ddd4d67039d0e0926837f49e4cff6769053e3ec67599890cbae222495ded0"
+    }
+  ]
+}

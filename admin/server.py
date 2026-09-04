@@ -1,0 +1,324 @@
+from __future__ import annotations
+
+import argparse
+import io
+import json
+import mimetypes
+import os
+import re
+import shutil
+import tempfile
+import threading
+import time
+import urllib.parse
+import webbrowser
+from datetime import datetime, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from typing import Any
+
+from PIL import Image
+
+from validator import validate_data
+
+ADMIN_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = ADMIN_DIR.parent
+STATIC_DIR = ADMIN_DIR / "static"
+DATA_FILE = PROJECT_ROOT / "content" / "game_data.json"
+BACKUP_DIR = PROJECT_ROOT / "content" / "backups"
+UPLOAD_DIR = PROJECT_ROOT / "assets" / "uploads"
+MAX_UPLOAD_BYTES = 15_000_000
+ALLOWED_IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+
+
+def normalize_character_schema(data: dict[str, Any]) -> dict[str, Any]:
+    """Publish the character-owned schema while retaining runtime compatibility fields."""
+    events = {str(item.get("id", "")): item for item in data.get("events", [])}
+    encounters = {str(item.get("characterId", "")): item for item in data.get("explorationEvents", []) if item.get("characterId")}
+    default_actions = [
+        {"id": "action_a", "displayName": "行動A", "default": {"eventId": "event_action_a_default", "conditionDeltas": {"ze": 30, "kai": 10, "hara": 10}}, "zeMax": {"eventId": "event_action_a_ze_max", "conditionDeltas": {"ze": 0, "kai": 20, "hara": 10}}, "kaiMax": {"eventId": "event_action_a_kai_max", "conditionDeltas": {"ze": 20, "kai": 0, "hara": 10}}},
+        {"id": "action_b", "displayName": "行動B", "default": {"eventId": "event_action_b_default", "conditionDeltas": {"ze": 10, "kai": 30, "hara": 10}}, "zeMax": {"eventId": "event_action_b_ze_max", "conditionDeltas": {"ze": 0, "kai": 25, "hara": 12}}, "kaiMax": {"eventId": "event_action_b_kai_max", "conditionDeltas": {"ze": 25, "kai": 0, "hara": 12}}},
+        {"id": "action_c", "displayName": "行動C", "default": {"eventId": "event_action_c_default", "conditionDeltas": {"ze": 10, "kai": 10, "hara": 35}}, "zeMax": {"eventId": "event_action_c_ze_max", "conditionDeltas": {"ze": 0, "kai": 15, "hara": 40}}, "kaiMax": {"eventId": "event_action_c_kai_max", "conditionDeltas": {"ze": 15, "kai": 0, "hara": 40}}},
+    ]
+    for character in data.get("characters", []):
+        presentation = character.setdefault("presentation", {
+            "standingImageId": character.get("imageId", "character_01"),
+            "battleImageId": character.get("battleImageId", character.get("imageId", "character_01")),
+            "halfHpImageId": character.get("damagedBattleImageId", ""),
+            "cutinImageId": character.get("cutinImageId", "cutin_01"),
+        })
+        character["imageId"] = presentation.get("standingImageId", character.get("imageId", "character_01"))
+        character["battleImageId"] = presentation.get("battleImageId", character["imageId"])
+        character["damagedBattleImageId"] = presentation.get("halfHpImageId", "")
+        character["cutinImageId"] = presentation.get("cutinImageId", "cutin_01")
+        if not character.get("eventScenes"):
+            owned_ids = list(dict.fromkeys([
+                *character.get("eventIds", []),
+                *[event_id for event_id, event in events.items() if event.get("characterId") == character.get("id")],
+            ]))
+            character["eventScenes"] = [{
+                "id": f"scene_{event_id}",
+                "eventId": event_id,
+                "displayName": events[event_id].get("displayName", event_id),
+                "eventImageId": next((node.get("eventCgId", "") for node in events[event_id].get("nodes", []) if node.get("eventCgId")), ""),
+                "lines": [{"speaker": node.get("speaker", "システム"), "text": node.get("text", "")} for node in events[event_id].get("nodes", [])],
+            } for event_id in owned_ids if event_id in events]
+        if "encounter" not in character:
+            source = encounters.get(str(character.get("id", "")))
+            character["encounter"] = ({
+                "enabled": True,
+                "stageId": source.get("stageId", ""),
+                "condition": source.get("condition", {}),
+                "eventId": source.get("eventId", ""),
+                "battleId": source.get("battleId", ""),
+            } if source else {"enabled": False, "stageId": "", "condition": {}, "eventId": "", "battleId": ""})
+        if character.get("characterType") == "recruitable_character":
+            actions = character.get("characterActions")
+            if not isinstance(actions, list) or len(actions) != 3:
+                actions = json.loads(json.dumps(default_actions, ensure_ascii=False))
+                character["characterActions"] = actions
+            for action_index, action in enumerate(actions):
+                action_id = ("action_a", "action_b", "action_c")[action_index]
+                action["id"] = action_id
+                action.setdefault("displayName", f"行動{'ABC'[action_index]}")
+                for variant, variant_label in (("default", "通常"), ("zeMax", "ZE最大"), ("kaiMax", "KAI最大")):
+                    variant_data = action.setdefault(variant, {"eventId": "", "conditionDeltas": {"ze": 0, "kai": 0, "hara": 0}})
+                    variant_data.setdefault("conditionDeltas", {"ze": 0, "kai": 0, "hara": 0})
+                    previous_id = str(variant_data.get("eventId", ""))
+                    variant_slug = {"default": "default", "zeMax": "ze_max", "kaiMax": "kai_max"}[variant]
+                    owned_id = f"room_{character.get('id')}_{action_id}_{variant_slug}"
+                    scene = next((item for item in character["eventScenes"] if item.get("eventId") == owned_id), None)
+                    source_scene = next((item for item in character["eventScenes"] if item.get("eventId") == previous_id), None)
+                    source_event = events.get(previous_id, {})
+                    if scene is None:
+                        scene = json.loads(json.dumps(source_scene, ensure_ascii=False)) if source_scene else {
+                            "displayName": source_event.get("displayName", f"{character.get('displayName')} / {action.get('displayName')} / {variant_label}"),
+                            "eventImageId": next((node.get("eventCgId", "") for node in source_event.get("nodes", []) if node.get("eventCgId")), "event_cg_01"),
+                            "lines": [{"speaker": node.get("speaker", character.get("displayName")), "text": node.get("text", "")} for node in source_event.get("nodes", [])],
+                        }
+                        scene.update({"id": f"scene_{owned_id}", "eventId": owned_id})
+                        if not scene.get("lines"):
+                            scene["lines"] = [{"speaker": character.get("displayName"), "text": f"{action.get('displayName')}のイベント"}]
+                        character["eventScenes"].append(scene)
+                    variant_data["eventId"] = owned_id
+                    owned_event = events.get(owned_id)
+                    if owned_event is None:
+                        owned_event = {
+                            "id": owned_id, "displayName": scene.get("displayName", owned_id), "type": "character_event",
+                            "characterId": character.get("id"), "priority": 10, "condition": {"type": "flag", "id": "tutorial_completed", "value": True},
+                            "effects": {"conditionDeltas": variant_data.get("conditionDeltas", {})},
+                            "nodes": [{"id": f"node_{index + 1:02d}", "speaker": line.get("speaker", character.get("displayName")), "text": line.get("text", ""), "eventCgId": scene.get("eventImageId", "")} for index, line in enumerate(scene.get("lines", []))],
+                        }
+                        data.setdefault("events", []).append(owned_event)
+                        events[owned_id] = owned_event
+                    else:
+                        owned_event["displayName"] = scene.get("displayName", owned_event.get("displayName", owned_id))
+                        owned_event["type"] = "character_event"
+                        owned_event["characterId"] = character.get("id")
+                        if not owned_event.get("condition"):
+                            owned_event["condition"] = {"type": "flag", "id": "tutorial_completed", "value": True}
+                        owned_event.setdefault("effects", {})["conditionDeltas"] = variant_data.get("conditionDeltas", {})
+                        owned_event["nodes"] = [{"id": f"node_{index + 1:02d}", "speaker": line.get("speaker", character.get("displayName")), "text": line.get("text", ""), "eventCgId": scene.get("eventImageId", "")} for index, line in enumerate(scene.get("lines", []))]
+    return data
+
+
+def load_data() -> dict[str, Any]:
+    return normalize_character_schema(json.loads(DATA_FILE.read_text(encoding="utf-8")))
+
+
+def json_bytes(payload: Any) -> bytes:
+    return json.dumps(payload, ensure_ascii=False, indent=2).encode("utf-8")
+
+
+class Handler(BaseHTTPRequestHandler):
+    server_version = "GoblinConfig/1.0"
+
+    def log_message(self, fmt: str, *args: Any) -> None:
+        print(f"[CONFIG] {self.address_string()} {fmt % args}", flush=True)
+
+    def send_json(self, status: int, payload: Any) -> None:
+        body = json_bytes(payload)
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def send_file(self, path: Path) -> None:
+        if not path.is_file():
+            self.send_error(404)
+            return
+        body = path.read_bytes()
+        mime, _ = mimetypes.guess_type(path.name)
+        self.send_response(200)
+        self.send_header("Content-Type", mime or "application/octet-stream")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def read_json(self) -> Any:
+        length = int(self.headers.get("Content-Length", "0"))
+        if length > 5_000_000:
+            raise ValueError("リクエストが大きすぎます")
+        return json.loads(self.rfile.read(length).decode("utf-8"))
+
+    def read_image_upload(self) -> tuple[bytes, str, str, int, int]:
+        length = int(self.headers.get("Content-Length", "0"))
+        if length <= 0 or length > MAX_UPLOAD_BYTES:
+            raise ValueError("画像は1バイト以上15MB以下にしてください")
+        original_name = urllib.parse.unquote(self.headers.get("X-Filename", "upload.png"))
+        extension = Path(original_name).suffix.lower()
+        if extension not in ALLOWED_IMAGE_EXTENSIONS:
+            raise ValueError("PNG / JPG / WEBP / GIFのみ追加できます")
+        body = self.rfile.read(length)
+        with Image.open(io.BytesIO(body)) as image:
+            image.verify()
+        with Image.open(io.BytesIO(body)) as image:
+            width, height = image.size
+        base = re.sub(r"[^a-zA-Z0-9_-]+", "_", Path(original_name).stem).strip("_").lower() or "image"
+        asset_id = re.sub(r"[^a-zA-Z0-9_-]+", "_", self.headers.get("X-Asset-Id", base)).strip("_").lower() or base
+        return body, extension, asset_id, width, height
+
+    def do_GET(self) -> None:  # noqa: N802
+        parsed = urllib.parse.urlparse(self.path)
+        if parsed.path == "/api/health":
+            self.send_json(200, {"ok": True, "dataFile": str(DATA_FILE), "pid": os.getpid()})
+            return
+        if parsed.path == "/api/data":
+            try:
+                self.send_json(200, {"ok": True, "data": load_data()})
+            except Exception as exc:  # pragma: no cover - surfaced to UI
+                self.send_json(500, {"ok": False, "error": str(exc)})
+            return
+        if parsed.path.startswith("/asset/"):
+            relative = urllib.parse.unquote(parsed.path[len("/asset/"):])
+            candidate = (PROJECT_ROOT / relative).resolve()
+            try:
+                candidate.relative_to(PROJECT_ROOT.resolve())
+            except ValueError:
+                self.send_error(403)
+                return
+            self.send_file(candidate)
+            return
+        static_name = "index.html" if parsed.path in ("", "/") else parsed.path.lstrip("/")
+        candidate = (STATIC_DIR / static_name).resolve()
+        try:
+            candidate.relative_to(STATIC_DIR.resolve())
+        except ValueError:
+            self.send_error(403)
+            return
+        self.send_file(candidate)
+
+    def do_POST(self) -> None:  # noqa: N802
+        if self.path == "/api/assets/upload":
+            try:
+                body, extension, requested_id, width, height = self.read_image_upload()
+                existing_ids = {str(item.get("id", "")) for item in load_data().get("assets", [])}
+                asset_id = requested_id
+                suffix = 2
+                while asset_id in existing_ids or (UPLOAD_DIR / f"{asset_id}{extension}").exists():
+                    asset_id = f"{requested_id}_{suffix}"
+                    suffix += 1
+                UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
+                destination = UPLOAD_DIR / f"{asset_id}{extension}"
+                fd, temp_name = tempfile.mkstemp(prefix="upload.", suffix=".tmp", dir=str(UPLOAD_DIR))
+                try:
+                    with os.fdopen(fd, "wb") as stream:
+                        stream.write(body)
+                        stream.flush()
+                        os.fsync(stream.fileno())
+                    os.replace(temp_name, destination)
+                finally:
+                    if os.path.exists(temp_name):
+                        os.unlink(temp_name)
+                asset_type = self.headers.get("X-Asset-Type", "character")
+                if asset_type not in {"character", "map", "event_cg", "cutin", "ui_mockup"}:
+                    asset_type = "character"
+                self.send_json(201, {"ok": True, "asset": {
+                    "id": asset_id,
+                    "displayName": urllib.parse.unquote(self.headers.get("X-Display-Name", asset_id)),
+                    "type": asset_type,
+                    "path": destination.relative_to(PROJECT_ROOT).as_posix(),
+                    "width": width,
+                    "height": height,
+                    "alt": asset_id,
+                }})
+            except Exception as exc:
+                self.send_json(400, {"ok": False, "error": str(exc)})
+            return
+        if self.path == "/api/validate":
+            try:
+                payload = self.read_json()
+                errors = validate_data(payload, PROJECT_ROOT)
+                self.send_json(200, {"ok": not errors, "errors": errors})
+            except Exception as exc:
+                self.send_json(400, {"ok": False, "errors": [{"path": "$", "message": str(exc), "id": ""}]})
+            return
+        if self.path == "/api/shutdown":
+            self.send_json(200, {"ok": True})
+            threading.Thread(target=self.server.shutdown, daemon=True).start()
+            return
+        self.send_error(404)
+
+    def do_PUT(self) -> None:  # noqa: N802
+        if self.path != "/api/data":
+            self.send_error(404)
+            return
+        try:
+            payload = self.read_json()
+            payload = normalize_character_schema(payload)
+            errors = validate_data(payload, PROJECT_ROOT)
+            if errors:
+                self.send_json(422, {"ok": False, "errors": errors})
+                return
+            payload.setdefault("meta", {})["updatedAt"] = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
+            BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+            stamp = datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+            backup = BACKUP_DIR / f"game_data.{stamp}.json"
+            if DATA_FILE.exists():
+                shutil.copy2(DATA_FILE, backup)
+            encoded = json_bytes(payload) + b"\n"
+            fd, temp_name = tempfile.mkstemp(prefix="game_data.", suffix=".tmp", dir=str(DATA_FILE.parent))
+            try:
+                with os.fdopen(fd, "wb") as stream:
+                    stream.write(encoded)
+                    stream.flush()
+                    os.fsync(stream.fileno())
+                os.replace(temp_name, DATA_FILE)
+            finally:
+                if os.path.exists(temp_name):
+                    os.unlink(temp_name)
+            verified = load_data()
+            verify_errors = validate_data(verified, PROJECT_ROOT)
+            if verify_errors:
+                raise RuntimeError("保存後の再検証に失敗しました")
+            self.send_json(200, {"ok": True, "data": verified, "backup": str(backup.relative_to(PROJECT_ROOT))})
+        except Exception as exc:
+            self.send_json(500, {"ok": False, "errors": [{"path": "$", "message": str(exc), "id": ""}]})
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Gobiln Game Config management server")
+    parser.add_argument("--host", default="127.0.0.1")
+    parser.add_argument("--port", type=int, default=4173)
+    parser.add_argument("--no-browser", action="store_true")
+    args = parser.parse_args()
+    server = ThreadingHTTPServer((args.host, args.port), Handler)
+    url = f"http://{args.host}:{args.port}/"
+    print(f"CONFIG_READY {url}", flush=True)
+    if not args.no_browser:
+        threading.Thread(target=lambda: (time.sleep(0.5), webbrowser.open(url)), daemon=True).start()
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
+    print("CONFIG_STOPPED", flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
