@@ -885,7 +885,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動A・対話が通常状態に応じて進行した。"
+              "text": "「あの……私、ミナって言います。畑仕事なら任せてください。……ゴブリンさんって、思ったより目が優しいんですね」"
             }
           ]
         },
@@ -898,7 +898,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「も、もう平気です……たぶん。姉さんが言ってました、怖い時こそ深呼吸だって。……ねえ、村のみんな、無事だといいな」"
             }
           ]
         },
@@ -911,7 +911,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「お料理、できました！　畑のジャガイモとハーブのスープです。……あの、味見、してくれますか？」"
             }
           ]
         },
@@ -924,7 +924,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動B・訓練が通常状態に応じて進行した。"
+              "text": "「わ、私も鍬の振り方は知ってます……！　えいっ！　……あれ、思ったより重い……。でも、畑を守る練習だと思えば頑張れます」"
             }
           ]
         },
@@ -937,7 +937,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「足が震えちゃう……。でも、逃げてばかりじゃ村は守れないですよね。……もう一回、構え直します！」"
             }
           ]
         },
@@ -950,7 +950,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「見てください、構えが前より様になってきたって姉さんに褒められました！　……へへ、ちょっと嬉しいです」"
             }
           ]
         },
@@ -963,7 +963,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「お洗濯と掃除、終わりました。お水も汲んできましたよ。……巣穴って、意外と居心地がいいんですね」"
             }
           ]
         },
@@ -976,7 +976,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「……姉さん、元気かな。手紙は書けないけど、私はここで頑張ってます。……ううん、泣いてません。目にゴミが入っただけです」"
             }
           ]
         },
@@ -989,7 +989,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「みんなの分の夕ごはん、腕によりをかけて作りますね。食べた人が笑顔になるのが、私の魔法ですから」"
             }
           ]
         },
@@ -1000,9 +1000,9 @@
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "ミナ",
+              "speaker": "システム",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1のHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "ミナの瞳に、小さくも確かな決意の光が宿った。「私、もう逃げません。みんなと一緒に、この場所を守ります」その言葉に、巣穴の空気が少しだけ温かくなった。"
             }
           ]
         },
@@ -1015,7 +1015,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「お料理、できました！　畑のジャガイモとハーブのスープです。……あの、味見、してくれますか？」"
             }
           ]
         },
@@ -1028,7 +1028,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「お料理、できました！　畑のジャガイモとハーブのスープです。……あの、味見、してくれますか？」"
             }
           ]
         },
@@ -1041,7 +1041,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「見てください、構えが前より様になってきたって姉さんに褒められました！　……へへ、ちょっと嬉しいです」"
             }
           ]
         },
@@ -1054,7 +1054,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「見てください、構えが前より様になってきたって姉さんに褒められました！　……へへ、ちょっと嬉しいです」"
             }
           ]
         },
@@ -1067,7 +1067,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「みんなの分の夕ごはん、腕によりをかけて作りますね。食べた人が笑顔になるのが、私の魔法ですから」"
             }
           ]
         },
@@ -1080,7 +1080,7 @@
             {
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "村娘1の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「みんなの分の夕ごはん、腕によりをかけて作りますね。食べた人が笑顔になるのが、私の魔法ですから」"
             }
           ]
         }
@@ -1261,7 +1261,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動A・対話が通常状態に応じて進行した。"
+              "text": "「私はリタ。ミナの姉です。……妹に危害を加えないと約束できるなら、私は協力します。話を聞きましょう」"
             }
           ]
         },
@@ -1274,7 +1274,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「正直に言えば、最初は恐ろしかった。でも、あなたたちは村を焼いたりしなかった。それは……認めます」"
             }
           ]
         },
@@ -1287,7 +1287,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「畑の作付け計画を立てました。食料が安定すれば、皆の不安も減ります。……こういう仕事、私は好きなんです」"
             }
           ]
         },
@@ -1300,7 +1300,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練というより、村の自警団の真似事ですね。……ふふ、悪くない。ミナ、姿勢はこう。背筋を伸ばして」"
             }
           ]
         },
@@ -1313,7 +1313,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「震える手で武器は持てません。……大丈夫、私は立っていられます。妹の前では、姉は弱く見せられないんです」"
             }
           ]
         },
@@ -1326,7 +1326,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「皆の動きが揃ってきましたね。この調子なら、村の祭りの踊りより上達が早いかもしれません」"
             }
           ]
         },
@@ -1339,7 +1339,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「食料の在庫を数え直しました。三日分は余裕があります。……無駄遣いはしませんよ、私が目を光らせますから」"
             }
           ]
         },
@@ -1352,7 +1352,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「ミナが眠れない夜は、私が子守唄を歌います。……昔からそうでした。姉妹って、そういうものです」"
             }
           ]
         },
@@ -1365,7 +1365,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆の表情が、少しずつ柔らかくなってきました。……ここも、悪くない場所かもしれませんね」"
             }
           ]
         },
@@ -1376,9 +1376,9 @@
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "リタ",
+              "speaker": "システム",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2のHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "リタは静かに目を閉じ、やがて頷いた。「分かりました。私の知恵と手は、この巣穴のために使います。――妹共々、よろしくお願いします」"
             }
           ]
         },
@@ -1391,7 +1391,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「畑の作付け計画を立てました。食料が安定すれば、皆の不安も減ります。……こういう仕事、私は好きなんです」"
             }
           ]
         },
@@ -1404,7 +1404,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「畑の作付け計画を立てました。食料が安定すれば、皆の不安も減ります。……こういう仕事、私は好きなんです」"
             }
           ]
         },
@@ -1417,7 +1417,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「皆の動きが揃ってきましたね。この調子なら、村の祭りの踊りより上達が早いかもしれません」"
             }
           ]
         },
@@ -1430,7 +1430,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「皆の動きが揃ってきましたね。この調子なら、村の祭りの踊りより上達が早いかもしれません」"
             }
           ]
         },
@@ -1443,7 +1443,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「巣穴の皆の表情が、少しずつ柔らかくなってきました。……ここも、悪くない場所かもしれませんね」"
             }
           ]
         },
@@ -1456,7 +1456,7 @@
             {
               "speaker": "リタ",
               "speakerImageId": "village_adult_02",
-              "text": "村娘2の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆の表情が、少しずつ柔らかくなってきました。……ここも、悪くない場所かもしれませんね」"
             }
           ]
         }
@@ -1641,9 +1641,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動A・対話が通常状態に応じて進行した。"
+              "text": "「あたしルルナ！　魔法使い見習いだよ。ねえねえ、この巣穴の結界って誰が張ったの？　魔力の流れがすっごく面白い形してる！」"
             }
           ]
         },
@@ -1654,9 +1654,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「うぅ……実験失敗してローブ焦がしちゃった……。でも見て！　焦げ跡が星の形！　これはこれで大発見だと思うの！」"
             }
           ]
         },
@@ -1667,9 +1667,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「今日は魔力の調子がすっごくいいの！　小さい結界なら一人で張れるようになったんだ。エルミナ様に報告しなきゃ！」"
             }
           ]
         },
@@ -1680,9 +1680,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練開始！　杖の構えはこう！　……あれ、今の詠唱、逆から読んでた？　……き、気のせいだよ！」"
             }
           ]
         },
@@ -1693,9 +1693,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「魔力が暴れそうで怖い……。でも、エルミナ様は言ってた。怖さを知る魔法使いだけが、本当に強くなるって」"
             }
           ]
         },
@@ -1706,9 +1706,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「やった、結界の展開速度が上がった！　この調子なら、礼拝堂の結界だって……あたしが解いてみせる！」"
             }
           ]
         },
@@ -1719,9 +1719,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「魔導書の整理おわったよ！　ついでに巣穴の隅に小さな明かり結界を付けといた。これで夜も足元が安心だね」"
             }
           ]
         },
@@ -1732,9 +1732,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「……あたし、まだ見習いなのに、こんな大仕事していいのかな。……ううん、やるって決めたのはあたしだもん」"
             }
           ]
         },
@@ -1745,9 +1745,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「みんなの笑顔を見ると、魔力がふわって湧いてくるの。魔法って、こういう気持ちから生まれるのかもしれないね」"
             }
           ]
         },
@@ -1758,9 +1758,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "システム",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いのHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "ルルナの杖の宝玉が、これまで見たことのない強さで輝いた。「結界破りはあたしに任せて！　……今のあたしなら、絶対に解ける！」"
             }
           ]
         },
@@ -1771,9 +1771,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「今日は魔力の調子がすっごくいいの！　小さい結界なら一人で張れるようになったんだ。エルミナ様に報告しなきゃ！」"
             }
           ]
         },
@@ -1784,9 +1784,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「今日は魔力の調子がすっごくいいの！　小さい結界なら一人で張れるようになったんだ。エルミナ様に報告しなきゃ！」"
             }
           ]
         },
@@ -1797,9 +1797,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「やった、結界の展開速度が上がった！　この調子なら、礼拝堂の結界だって……あたしが解いてみせる！」"
             }
           ]
         },
@@ -1810,9 +1810,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「やった、結界の展開速度が上がった！　この調子なら、礼拝堂の結界だって……あたしが解いてみせる！」"
             }
           ]
         },
@@ -1823,9 +1823,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「みんなの笑顔を見ると、魔力がふわって湧いてくるの。魔法って、こういう気持ちから生まれるのかもしれないね」"
             }
           ]
         },
@@ -1836,9 +1836,9 @@
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
-              "speaker": "街の魔法使い見習い",
+              "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice",
-              "text": "魔法使い見習いの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「みんなの笑顔を見ると、魔力がふわって湧いてくるの。魔法って、こういう気持ちから生まれるのかもしれないね」"
             }
           ]
         }
@@ -2037,7 +2037,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動A・対話が通常状態に応じて進行した。"
+              "text": "「サラ・ミントです。街で薬草店を手伝っています。……ゴブリンの巣穴に薬草学の本があるなんて、少し驚きました」"
             }
           ]
         },
@@ -2050,7 +2050,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「この香り……鎮静作用のあるハーブですね。皆さんが落ち着かない夜には、お茶にしてお出しします。……私も、少し頂きます」"
             }
           ]
         },
@@ -2063,7 +2063,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の湿気と温度、薬草の育成に最適だと気づきました。ここに小さな薬草園を作りましょう。皆の健康を守れます」"
             }
           ]
         },
@@ -2076,7 +2076,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練は苦手ですが、観察なら任せてください。相手の動きの癖、本で読んだ剣術書の通りでした。……次は避けられます」"
             }
           ]
         },
@@ -2089,7 +2089,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「手が震えます……。でも、薬草を取りに行く山道よりは安全です。……もう少しだけ、頑張らせてください」"
             }
           ]
         },
@@ -2102,7 +2102,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「皆の疲労度を記録しました。休むべき時に休むのも戦術です。……ほら、お茶が入りましたよ」"
             }
           ]
         },
@@ -2115,7 +2115,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「薬草の在庫と効能を一覧にしました。怪我の手当てなら私に。……巣穴の皆さんは、思いのほか健康に気を遣うんですね」"
             }
           ]
         },
@@ -2128,7 +2128,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「店のことが心配で……。でも、父は言っていました。『薬草は必要な人のところへ届く』と。私も、ここで必要とされているなら」"
             }
           ]
         },
@@ -2141,7 +2141,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「薬草園の芽が出ました！　……小さな命が育つのを見るのは、いつでも嬉しいものです」"
             }
           ]
         },
@@ -2152,9 +2152,9 @@
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "サラ",
+              "speaker": "システム",
               "speakerImageId": "town_adult",
-              "text": "街娘1のHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "サラは分厚い薬草図鑑を静かに閉じた。「私の知識は、ここで生きる皆のために使います。それが薬草店の娘としての、私の答えです」"
             }
           ]
         },
@@ -2167,7 +2167,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「巣穴の湿気と温度、薬草の育成に最適だと気づきました。ここに小さな薬草園を作りましょう。皆の健康を守れます」"
             }
           ]
         },
@@ -2180,7 +2180,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の湿気と温度、薬草の育成に最適だと気づきました。ここに小さな薬草園を作りましょう。皆の健康を守れます」"
             }
           ]
         },
@@ -2193,7 +2193,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「皆の疲労度を記録しました。休むべき時に休むのも戦術です。……ほら、お茶が入りましたよ」"
             }
           ]
         },
@@ -2206,7 +2206,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「皆の疲労度を記録しました。休むべき時に休むのも戦術です。……ほら、お茶が入りましたよ」"
             }
           ]
         },
@@ -2219,7 +2219,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「薬草園の芽が出ました！　……小さな命が育つのを見るのは、いつでも嬉しいものです」"
             }
           ]
         },
@@ -2232,7 +2232,7 @@
             {
               "speaker": "サラ",
               "speakerImageId": "town_adult",
-              "text": "街娘1の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「薬草園の芽が出ました！　……小さな命が育つのを見るのは、いつでも嬉しいものです」"
             }
           ]
         }
@@ -2431,7 +2431,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動A・対話が通常状態に応じて進行した。"
+              "text": "「あたしティア！　仕立て屋の看板娘だよ。……ねえ、そのマント、裾がほつれてる！　直してあげるから脱いで脱いで！」"
             }
           ]
         },
@@ -2444,7 +2444,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「うぅ、慣れない場所だと眠れなくて……。あたしの部屋、ドレスのトルソーが3体もあったのになぁ。……なんて、冗談だよ」"
             }
           ]
         },
@@ -2457,7 +2457,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「見て見て！　余り布でみんなの旗を作ったの。巣穴の紋章入り！　……どう？　センスいいでしょ？」"
             }
           ]
         },
@@ -2470,7 +2470,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練って汗かくよね……でも！　動きやすい服に仕立て直せば効率アップだよ。まずその服、丈を詰めさせて！」"
             }
           ]
         },
@@ -2483,7 +2483,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「足、もつれちゃった……。あたし、運動は得意じゃないの。……でも、逃げ足だけは速くなった気がする！」"
             }
           ]
         },
@@ -2496,7 +2496,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「みんなの動き、前よりキレがいい！　あたしの仕立てた戦闘服のおかげ……ってことにしといて？」"
             }
           ]
         },
@@ -2509,7 +2509,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「洗濯物、全部干し終わったよ！　ついでに皆の服のほつれも直しといた。……仕立て屋の娘の意地だね」"
             }
           ]
         },
@@ -2522,7 +2522,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「お店のお客さん、元気かな……。あたしの作ったドレス、誰かが着て笑ってるといいな。……よし、感傷はおしまい！」"
             }
           ]
         },
@@ -2535,7 +2535,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴のパーティー用に、布の花飾りを作ったの。暗い場所こそ、彩りが大事なんだよ」"
             }
           ]
         },
@@ -2546,9 +2546,9 @@
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "ティア",
+              "speaker": "システム",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2のHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "ティアは針と糸をくるりと回して笑った。「決めた！　この巣穴の皆の服は、あたしが世界一かっこよく仕立てる。約束だよ！」"
             }
           ]
         },
@@ -2561,7 +2561,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「見て見て！　余り布でみんなの旗を作ったの。巣穴の紋章入り！　……どう？　センスいいでしょ？」"
             }
           ]
         },
@@ -2574,7 +2574,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「見て見て！　余り布でみんなの旗を作ったの。巣穴の紋章入り！　……どう？　センスいいでしょ？」"
             }
           ]
         },
@@ -2587,7 +2587,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「みんなの動き、前よりキレがいい！　あたしの仕立てた戦闘服のおかげ……ってことにしといて？」"
             }
           ]
         },
@@ -2600,7 +2600,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「みんなの動き、前よりキレがいい！　あたしの仕立てた戦闘服のおかげ……ってことにしといて？」"
             }
           ]
         },
@@ -2613,7 +2613,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「巣穴のパーティー用に、布の花飾りを作ったの。暗い場所こそ、彩りが大事なんだよ」"
             }
           ]
         },
@@ -2626,7 +2626,7 @@
             {
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
-              "text": "街娘2の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴のパーティー用に、布の花飾りを作ったの。暗い場所こそ、彩りが大事なんだよ」"
             }
           ]
         }
@@ -2807,7 +2807,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動A・対話が通常状態に応じて進行した。"
+              "text": "「カノン・レイ、駆け出し冒険者だ！　……捕まったのは不覚だけど、巣穴の探索ならあたしが一番役に立つ。覚えといて！」"
             }
           ]
         },
@@ -2820,7 +2820,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「くっ……冒険者失格だ、あたし……。地図も読めずに捕まるなんて。……でも、ここから這い上がるのが冒険者だろ！」"
             }
           ]
         },
@@ -2833,7 +2833,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「街道の地図、頭に入ってるよ。近道も、危ない場所も。……探索の相棒には、あたしを選んで損はないって！」"
             }
           ]
         },
@@ -2846,7 +2846,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練だな！　素振り百回、まずはあたしが見本を見せる。……はっ！　やっ！　どうだ、様になってるだろ？」"
             }
           ]
         },
@@ -2859,7 +2859,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「足が重い……昨日の行軍が効いてる。……でもレイラはこんなの平気な顔でこなすんだろ。負けてられない！」"
             }
           ]
         },
@@ -2872,7 +2872,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「見たか、今の連携！　あたしの合図で完璧だった。……ふふん、隊長気分も悪くないな」"
             }
           ]
         },
@@ -2885,7 +2885,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「炊事当番、終わり！　冒険者の野営飯は任せろ。……味？　保証はしない。でも腹は膨れる！」"
             }
           ]
         },
@@ -2898,7 +2898,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「ギルドのみんな、今頃あたしを探してるかな……。……心配かけてる分、ここで一人前になって帰るんだ」"
             }
           ]
         },
@@ -2911,7 +2911,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆、最初より顔つきが変わった。……あたしもだって？　……そ、そうかもな」"
             }
           ]
         },
@@ -2922,9 +2922,9 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "カノン",
+              "speaker": "システム",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いのHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "カノンは拳を天に突き上げた。「あたしの冒険はここからが本番だ！　街道の先、全部制覇してやる。ついて来い！」"
             }
           ]
         },
@@ -2937,7 +2937,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「街道の地図、頭に入ってるよ。近道も、危ない場所も。……探索の相棒には、あたしを選んで損はないって！」"
             }
           ]
         },
@@ -2950,7 +2950,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「街道の地図、頭に入ってるよ。近道も、危ない場所も。……探索の相棒には、あたしを選んで損はないって！」"
             }
           ]
         },
@@ -2963,7 +2963,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「見たか、今の連携！　あたしの合図で完璧だった。……ふふん、隊長気分も悪くないな」"
             }
           ]
         },
@@ -2976,7 +2976,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「見たか、今の連携！　あたしの合図で完璧だった。……ふふん、隊長気分も悪くないな」"
             }
           ]
         },
@@ -2989,7 +2989,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「巣穴の皆、最初より顔つきが変わった。……あたしもだって？　……そ、そうかもな」"
             }
           ]
         },
@@ -3002,7 +3002,7 @@
             {
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
-              "text": "冒険者見習いの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆、最初より顔つきが変わった。……あたしもだって？　……そ、そうかもな」"
             }
           ]
         }
@@ -3201,7 +3201,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動A・対話が通常状態に応じて進行した。"
+              "text": "「……レイラ。流れの剣士だ。……多くは語らない。だが、剣の腕は貸そう。それでいいなら」"
             }
           ]
         },
@@ -3214,7 +3214,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「……手が、震えているな。……すまない。剣士が恐怖を語るのは、らしくない。……少し、休む」"
             }
           ]
         },
@@ -3227,7 +3227,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「……巣穴の空気は悪くない。剣を置ける場所は、そう多くない。……ここは、その一つだ」"
             }
           ]
         },
@@ -3240,7 +3240,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練を始める。……構えは低く。目は相手の肩を見ろ。……そうだ。才能は、悪くない」"
             }
           ]
         },
@@ -3253,7 +3253,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「……無理はするな。折れた剣は、二度と戻らない。人の心も同じだ。……今日は型の確認だけにしよう」"
             }
           ]
         },
@@ -3266,7 +3266,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「……今の太刀筋、悪くなかった。……ふ。教えるのも、悪くないものだな」"
             }
           ]
         },
@@ -3279,7 +3279,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「……炊事場の包丁を研いでおいた。ついでに、皆の武器もな。……礼は要らない」"
             }
           ]
         },
@@ -3292,7 +3292,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「……故郷の砦を思い出していた。……もう戻れない場所だ。……すまない、忘れてくれ」"
             }
           ]
         },
@@ -3305,7 +3305,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「……子どもゴブリンが剣の真似をしていた。……危ないが、芽は悪くない。……見守るとしよう」"
             }
           ]
         },
@@ -3316,9 +3316,9 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "レイラ",
+              "speaker": "システム",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士のHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "レイラは静かに剣を抜き、地に突き立てた。「……私の剣は、この巣穴を守るためにある。それが、今の私の居場所だ」"
             }
           ]
         },
@@ -3331,7 +3331,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「……巣穴の空気は悪くない。剣を置ける場所は、そう多くない。……ここは、その一つだ」"
             }
           ]
         },
@@ -3344,7 +3344,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「……巣穴の空気は悪くない。剣を置ける場所は、そう多くない。……ここは、その一つだ」"
             }
           ]
         },
@@ -3357,7 +3357,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「……今の太刀筋、悪くなかった。……ふ。教えるのも、悪くないものだな」"
             }
           ]
         },
@@ -3370,7 +3370,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「……今の太刀筋、悪くなかった。……ふ。教えるのも、悪くないものだな」"
             }
           ]
         },
@@ -3383,7 +3383,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「……子どもゴブリンが剣の真似をしていた。……危ないが、芽は悪くない。……見守るとしよう」"
             }
           ]
         },
@@ -3396,7 +3396,7 @@
             {
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
-              "text": "剣士の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「……子どもゴブリンが剣の真似をしていた。……危ないが、芽は悪くない。……見守るとしよう」"
             }
           ]
         }
@@ -3595,7 +3595,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動A・対話が通常状態に応じて進行した。"
+              "text": "「セレスと申します。礼拝堂で祈りを捧げておりました。……ゴブリンの方々も、神の光の届く場所にいらっしゃるのですね」"
             }
           ]
         },
@@ -3608,7 +3608,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「怖くないと言えば、嘘になります。けれど……祈りは、どんな暗闇でも届くと信じています。……皆様の分も、お祈りしますね」"
             }
           ]
         },
@@ -3621,7 +3621,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆様の怪我が、だいぶ癒えてきました。回復魔法の調子も上々です。……神に感謝を」"
             }
           ]
         },
@@ -3634,7 +3634,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練ですか……。私は戦う者ではありませんが、守るための術なら。……どうか、皆様に加護がありますように」"
             }
           ]
         },
@@ -3647,7 +3647,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「手が震えて、杖が上手く持てません……。情けないですね。……でも、逃げ出すわけにはいきません」"
             }
           ]
         },
@@ -3660,7 +3660,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「防御結界の展開、成功です！　……ふふ、私にも守れるものがあるのですね」"
             }
           ]
         },
@@ -3673,7 +3673,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「お食事の前の祈りと、配膳を済ませました。……質素ですが、温かい食事です。どうぞ召し上がれ」"
             }
           ]
         },
@@ -3686,7 +3686,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「礼拝堂の鐘の音が、聞こえる気がしました……。……気のせいですね。今は、ここで祈ります」"
             }
           ]
         },
@@ -3699,7 +3699,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の片隅に、小さな祈りの場所を作りました。……誰でも、静かに座れる場所です」"
             }
           ]
         },
@@ -3710,9 +3710,9 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "セレス",
+              "speaker": "システム",
               "speakerImageId": "sister_adult",
-              "text": "シスターのHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "セレスは両手を組み、静かに微笑んだ。「私の祈りは、この巣穴の皆様のために。――結界のことも、私にお任せください」"
             }
           ]
         },
@@ -3725,7 +3725,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「巣穴の皆様の怪我が、だいぶ癒えてきました。回復魔法の調子も上々です。……神に感謝を」"
             }
           ]
         },
@@ -3738,7 +3738,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆様の怪我が、だいぶ癒えてきました。回復魔法の調子も上々です。……神に感謝を」"
             }
           ]
         },
@@ -3751,7 +3751,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「防御結界の展開、成功です！　……ふふ、私にも守れるものがあるのですね」"
             }
           ]
         },
@@ -3764,7 +3764,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「防御結界の展開、成功です！　……ふふ、私にも守れるものがあるのですね」"
             }
           ]
         },
@@ -3777,7 +3777,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「巣穴の片隅に、小さな祈りの場所を作りました。……誰でも、静かに座れる場所です」"
             }
           ]
         },
@@ -3790,7 +3790,7 @@
             {
               "speaker": "セレス",
               "speakerImageId": "sister_adult",
-              "text": "シスターの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の片隅に、小さな祈りの場所を作りました。……誰でも、静かに座れる場所です」"
             }
           ]
         }
@@ -3995,7 +3995,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動A・対話が通常状態に応じて進行した。"
+              "text": "「エルミナ・ヴェール。王国魔術師団が一人、エルミナよ。……ふふ、最弱のゴブリンが国を獲る？　面白い話を聞かせてちょうだい」"
             }
           ]
         },
@@ -4008,7 +4008,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「あら……私の手が震えているなんて、珍しいこともあるものね。……認めるわ、少しだけ怖かった。満足？」"
             }
           ]
         },
@@ -4021,7 +4021,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「魔力の巡りが絶好調。古代語の解読も進んだわ。……城の鍵？　ええ、解けるわよ。私にかかればね」"
             }
           ]
         },
@@ -4034,7 +4034,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練の指導？　いいわ、特別にね。……魔術は力じゃない、理解よ。まず、その杖の握り方から直しましょう」"
             }
           ]
         },
@@ -4047,7 +4047,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「ふふ、魔力が乱れているわね、私としたことが。……深呼吸。知識は裏切らない。……さあ、もう一度」"
             }
           ]
         },
@@ -4060,7 +4060,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「上達したじゃない。……ルルナにも見せてあげたいわね。あの子、きっと目を輝かせるわ」"
             }
           ]
         },
@@ -4073,7 +4073,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「巣穴の魔力流を整えておいたわ。これで皆、よく眠れるはず。……礼は知識で払ってちょうだい。面白い本とかね」"
             }
           ]
         },
@@ -4086,7 +4086,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「塔の書庫が恋しいわ……。でも、ここにはここで貴重な資料がある。……ゴブリンの生態、ね。ふふ」"
             }
           ]
         },
@@ -4099,7 +4099,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「皆の魔力の色が、少しずつ変わってきた。……面白い。観察のしがいがあるわ」"
             }
           ]
         },
@@ -4110,9 +4110,9 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "エルミナ",
+              "speaker": "システム",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いのHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "エルミナの大杖の宝玉が、古代の文字を浮かび上がらせた。「開錠の秘術、見せてあげる。――城の扉は、私が開くわ」"
             }
           ]
         },
@@ -4125,7 +4125,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「魔力の巡りが絶好調。古代語の解読も進んだわ。……城の鍵？　ええ、解けるわよ。私にかかればね」"
             }
           ]
         },
@@ -4138,7 +4138,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「魔力の巡りが絶好調。古代語の解読も進んだわ。……城の鍵？　ええ、解けるわよ。私にかかればね」"
             }
           ]
         },
@@ -4151,7 +4151,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「上達したじゃない。……ルルナにも見せてあげたいわね。あの子、きっと目を輝かせるわ」"
             }
           ]
         },
@@ -4164,7 +4164,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「上達したじゃない。……ルルナにも見せてあげたいわね。あの子、きっと目を輝かせるわ」"
             }
           ]
         },
@@ -4177,7 +4177,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「皆の魔力の色が、少しずつ変わってきた。……面白い。観察のしがいがあるわ」"
             }
           ]
         },
@@ -4190,7 +4190,7 @@
             {
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
-              "text": "魔法使いの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「皆の魔力の色が、少しずつ変わってきた。……面白い。観察のしがいがあるわ」"
             }
           ]
         }
@@ -4389,7 +4389,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動A・対話が通常状態に応じて進行した。"
+              "text": "「王国騎士アーディス・ガラン。……敗れた身で言うことではないが、部下たちの無事は約束してもらいたい。……それが、私の願いだ」"
             }
           ]
         },
@@ -4402,7 +4402,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「騎士が恐怖に震えるとは……。だが、震える手でも剣は握れる。……私はまだ、折れてはいない」"
             }
           ]
         },
@@ -4415,7 +4415,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の規律は悪くない。訓練の成果も出ている。……ふむ、敵ながら見事な統率だ」"
             }
           ]
         },
@@ -4428,7 +4428,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練の相手をしよう。遠慮は無用だ。……来い、私の剣は本物だぞ。……ただし、部下の前では手加減しない」"
             }
           ]
         },
@@ -4441,7 +4441,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「足が竦む……。だが、騎士は退けない場面を知っている。……今がそうだ。構え直す！」"
             }
           ]
         },
@@ -4454,7 +4454,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「良い動きだ。……最初に戦った頃とは別人のようだな。……成長を認めるのは、敵でも嬉しいものだ」"
             }
           ]
         },
@@ -4467,7 +4467,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「馬の世話と鎧の手入れなら任せろ。……巣穴の警備配置も見直しておいた。無駄のない配置だと思う」"
             }
           ]
         },
@@ -4480,7 +4480,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「部下たちの顔が浮かぶ……。無事でいてくれればいいが。……騎士団の絆は、距離では切れない」"
             }
           ]
         },
@@ -4493,7 +4493,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の子どもゴブリンに剣術ごっこをせがまれた。……ふ、悪い気はしなかった」"
             }
           ]
         },
@@ -4504,9 +4504,9 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "アーディス",
+              "speaker": "システム",
               "speakerImageId": "campaign_knight",
-              "text": "騎士のHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "アーディスは剣を掲げ、静かに誓った。「私の剣は、守るべきもののためにある。今はこの巣穴の皆が、その対象だ。――共に戦おう」"
             }
           ]
         },
@@ -4519,7 +4519,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「巣穴の規律は悪くない。訓練の成果も出ている。……ふむ、敵ながら見事な統率だ」"
             }
           ]
         },
@@ -4532,7 +4532,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の規律は悪くない。訓練の成果も出ている。……ふむ、敵ながら見事な統率だ」"
             }
           ]
         },
@@ -4545,7 +4545,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「良い動きだ。……最初に戦った頃とは別人のようだな。……成長を認めるのは、敵でも嬉しいものだ」"
             }
           ]
         },
@@ -4558,7 +4558,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「良い動きだ。……最初に戦った頃とは別人のようだな。……成長を認めるのは、敵でも嬉しいものだ」"
             }
           ]
         },
@@ -4571,7 +4571,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「巣穴の子どもゴブリンに剣術ごっこをせがまれた。……ふ、悪い気はしなかった」"
             }
           ]
         },
@@ -4584,7 +4584,7 @@
             {
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
-              "text": "騎士の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の子どもゴブリンに剣術ごっこをせがまれた。……ふ、悪い気はしなかった」"
             }
           ]
         }
@@ -4783,7 +4783,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動A・対話が通常状態に応じて進行した。"
+              "text": "「メイファ・リンと申します。王城でメイドをしております。……巣穴のお掃除、拝見しました。……少々、物申しても？」"
             }
           ]
         },
@@ -4796,7 +4796,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「……失礼、取り乱しました。メイドたる者、いかなる場所でも凛としていなければ。……深呼吸、よし。大丈夫です」"
             }
           ]
         },
@@ -4809,7 +4809,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の動線を改善しました。食事の運搬が三割速くなります。……ふふ、城の台所仕込みです」"
             }
           ]
         },
@@ -4822,7 +4822,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練の立ち会いですね。姿勢を正して、顎を引いて。……そう、その姿勢。戦いも礼儀作法も、基本は同じです」"
             }
           ]
         },
@@ -4835,7 +4835,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「手が震えて、お盆が持てませんね……。情けない。……でも、逃げるのはメイドの仕事ではありません」"
             }
           ]
         },
@@ -4848,7 +4848,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「皆様、動きに無駄がなくなりました。……お世話のしがいがありますね」"
             }
           ]
         },
@@ -4861,7 +4861,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「お掃除と洗濯、完了しました。城の鍵の管理方法もお教えします。……鍵は、城そのものへの信頼ですから」"
             }
           ]
         },
@@ -4874,7 +4874,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「リーリア様はお元気かしら……。お茶のお湯加減が心配です。……あの方の好みは、少しぬるめで……」"
             }
           ]
         },
@@ -4887,7 +4887,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆様の好みを覚えました。お茶の濃さ、食事の量。……お世話係として、当然のことです」"
             }
           ]
         },
@@ -4898,9 +4898,9 @@
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "メイファ",
+              "speaker": "システム",
               "speakerImageId": "campaign_maid",
-              "text": "メイドのHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "メイファは鍵束を静かに鳴らした。「城の鍵は、私が管理しております。……開けるべき扉は、私が必ず開けます。お任せください」"
             }
           ]
         },
@@ -4913,7 +4913,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「巣穴の動線を改善しました。食事の運搬が三割速くなります。……ふふ、城の台所仕込みです」"
             }
           ]
         },
@@ -4926,7 +4926,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の動線を改善しました。食事の運搬が三割速くなります。……ふふ、城の台所仕込みです」"
             }
           ]
         },
@@ -4939,7 +4939,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「皆様、動きに無駄がなくなりました。……お世話のしがいがありますね」"
             }
           ]
         },
@@ -4952,7 +4952,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「皆様、動きに無駄がなくなりました。……お世話のしがいがありますね」"
             }
           ]
         },
@@ -4965,7 +4965,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「巣穴の皆様の好みを覚えました。お茶の濃さ、食事の量。……お世話係として、当然のことです」"
             }
           ]
         },
@@ -4978,7 +4978,7 @@
             {
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
-              "text": "メイドの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆様の好みを覚えました。お茶の濃さ、食事の量。……お世話係として、当然のことです」"
             }
           ]
         }
@@ -5172,12 +5172,12 @@
           "id": "scene_room_thief_action_a_default",
           "eventId": "room_thief_action_a_default",
           "displayName": "シルヴィ・行動A・対話・通常",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動A・対話が通常状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「シルヴィ。姫様直属の近衛……って言っても、私は影の担当だけどね。……おっと、見つかっちゃった？　隠れるの下手になったかな」"
             }
           ]
         },
@@ -5185,12 +5185,12 @@
           "id": "scene_room_thief_action_a_zemax",
           "eventId": "room_thief_action_a_zemax",
           "displayName": "シルヴィ・行動A・対話・ZE最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動A・対話がZE最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「……ふふ、柄にもなく震えちゃった。影の仕事は怖さと隣り合わせなのにね。……見なかったことにして？」"
             }
           ]
         },
@@ -5198,12 +5198,12 @@
           "id": "scene_room_thief_action_a_kaimax",
           "eventId": "room_thief_action_a_kaimax",
           "displayName": "シルヴィ・行動A・対話・KAI最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動A・対話がKAI最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「城の見取り図、頭に入ってるよ。抜け道も、警備の巡回も。……情報は命より重い、ってね」"
             }
           ]
         },
@@ -5211,12 +5211,12 @@
           "id": "scene_room_thief_action_b_default",
           "eventId": "room_thief_action_b_default",
           "displayName": "シルヴィ・行動B・訓練・通常",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動B・訓練が通常状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「訓練？　いいよ、相手になる。……ただし私は正面からは戦わない。後ろに目をつけておくことだね」"
             }
           ]
         },
@@ -5224,12 +5224,12 @@
           "id": "scene_room_thief_action_b_zemax",
           "eventId": "room_thief_action_b_zemax",
           "displayName": "シルヴィ・行動B・訓練・ZE最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動B・訓練がZE最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「足音が大きいって？　……緊張してる証拠だよ。……深呼吸。影は静かに、だ」"
             }
           ]
         },
@@ -5237,12 +5237,12 @@
           "id": "scene_room_thief_action_b_kaimax",
           "eventId": "room_thief_action_b_kaimax",
           "displayName": "シルヴィ・行動B・訓練・KAI最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動B・訓練がKAI最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「皆、気配の消し方が上手くなった。……教えた私が言うのもなんだけど、ちょっと怖いくらい」"
             }
           ]
         },
@@ -5250,12 +5250,12 @@
           "id": "scene_room_thief_action_c_default",
           "eventId": "room_thief_action_c_default",
           "displayName": "シルヴィ・行動C・生活支援・通常",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動C・生活支援が通常状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「食料庫の鍵、かかりが悪かったから直しといた。……開錠は本職だからね。あ、怪しいことには使ってないよ？」"
             }
           ]
         },
@@ -5263,12 +5263,12 @@
           "id": "scene_room_thief_action_c_zemax",
           "eventId": "room_thief_action_c_zemax",
           "displayName": "シルヴィ・行動C・生活支援・ZE最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動C・生活支援がZE最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「姫様、今頃どうしてるかな。……私がいないと、あの方、また無茶をする。……早く、迎えに行かなきゃ」"
             }
           ]
         },
@@ -5276,12 +5276,12 @@
           "id": "scene_room_thief_action_c_kaimax",
           "eventId": "room_thief_action_c_kaimax",
           "displayName": "シルヴィ・行動C・生活支援・KAI最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「巣穴の噂話、だいぶ集まったよ。……情報網って、どこでも作れるもんだね」"
             }
           ]
         },
@@ -5289,12 +5289,12 @@
           "id": "scene_hara_max_thief",
           "eventId": "hara_max_thief",
           "displayName": "シルヴィ・HARA MAXイベント",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフのHARA値が最大になり、Unit Generation Eventが発生した。"
+              "speaker": "システム",
+              "speakerImageId": "campaign_knight",
+              "text": "シルヴィは短剣を指先で回し、悪戯っぽく笑った。「姫様への道は、私が開く。――近衛の名にかけて、ね」"
             }
           ]
         },
@@ -5302,12 +5302,12 @@
           "id": "scene_room_thief_action_a_ze_max",
           "eventId": "room_thief_action_a_ze_max",
           "displayName": "シルヴィ・行動A・対話・ZE最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動A・対話がZE最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「城の見取り図、頭に入ってるよ。抜け道も、警備の巡回も。……情報は命より重い、ってね」"
             }
           ]
         },
@@ -5315,12 +5315,12 @@
           "id": "scene_room_thief_action_a_kai_max",
           "eventId": "room_thief_action_a_kai_max",
           "displayName": "シルヴィ・行動A・対話・KAI最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動A・対話がKAI最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「城の見取り図、頭に入ってるよ。抜け道も、警備の巡回も。……情報は命より重い、ってね」"
             }
           ]
         },
@@ -5328,12 +5328,12 @@
           "id": "scene_room_thief_action_b_ze_max",
           "eventId": "room_thief_action_b_ze_max",
           "displayName": "シルヴィ・行動B・訓練・ZE最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動B・訓練がZE最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「皆、気配の消し方が上手くなった。……教えた私が言うのもなんだけど、ちょっと怖いくらい」"
             }
           ]
         },
@@ -5341,12 +5341,12 @@
           "id": "scene_room_thief_action_b_kai_max",
           "eventId": "room_thief_action_b_kai_max",
           "displayName": "シルヴィ・行動B・訓練・KAI最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動B・訓練がKAI最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「皆、気配の消し方が上手くなった。……教えた私が言うのもなんだけど、ちょっと怖いくらい」"
             }
           ]
         },
@@ -5354,12 +5354,12 @@
           "id": "scene_room_thief_action_c_ze_max",
           "eventId": "room_thief_action_c_ze_max",
           "displayName": "シルヴィ・行動C・生活支援・ZE最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動C・生活支援がZE最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「巣穴の噂話、だいぶ集まったよ。……情報網って、どこでも作れるもんだね」"
             }
           ]
         },
@@ -5367,12 +5367,12 @@
           "id": "scene_room_thief_action_c_kai_max",
           "eventId": "room_thief_action_c_kai_max",
           "displayName": "シルヴィ・行動C・生活支援・KAI最大",
-          "eventImageId": "campaign_thief",
+          "eventImageId": "campaign_knight",
           "lines": [
             {
               "speaker": "シルヴィ",
-              "speakerImageId": "campaign_thief",
-              "text": "シーフの行動C・生活支援がKAI最大状態に応じて進行した。"
+              "speakerImageId": "campaign_knight",
+              "text": "「巣穴の噂話、だいぶ集まったよ。……情報網って、どこでも作れるもんだね」"
             }
           ]
         }
@@ -5571,7 +5571,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動A・対話が通常状態に応じて進行した。"
+              "text": "「リーリア・アルセリア。王国の第一王女です。……捕らわれの身でも、王族の誇りは捨てません。……お話を、聞かせてください」"
             }
           ]
         },
@@ -5584,7 +5584,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「……怖くない、と言えば嘘になります。でも、民の前で泣くわけにはいきません。……少しだけ、手を握っていても？」"
             }
           ]
         },
@@ -5597,7 +5597,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆様は、思っていたよりずっと温かい。……国の外にも、国は作れるのですね」"
             }
           ]
         },
@@ -5610,7 +5610,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動B・訓練が通常状態に応じて進行した。"
+              "text": "「訓練の見学をさせてください。……剣は持てませんが、戦う者の背中は覚えておきたいのです」"
             }
           ]
         },
@@ -5623,7 +5623,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「足が震えます……。でも、目を逸らしたくありません。……戦うとはどういうことか、この目で見ます」"
             }
           ]
         },
@@ -5636,7 +5636,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「皆様の連携、見事でした。……王国の騎士団にも、引けを取りません」"
             }
           ]
         },
@@ -5649,7 +5649,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動C・生活支援が通常状態に応じて進行した。"
+              "text": "「お食事の配膳をお手伝いしました。……王宮では許されないことですが、ここでは私も一人の働き手です」"
             }
           ]
         },
@@ -5662,7 +5662,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「国のことが心配で、眠れぬ夜もあります。……でも、嘆いてばかりでは何も変わりませんね」"
             }
           ]
         },
@@ -5675,7 +5675,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆様と食卓を囲むのが、楽しみになりました。……身分を超えた食卓、悪くありません」"
             }
           ]
         },
@@ -5686,9 +5686,9 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "リーリア",
+              "speaker": "システム",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様のHARA値が最大になり、Unit Generation Eventが発生した。"
+              "text": "リーリアは王冠にそっと触れ、真っ直ぐに前を見た。「わたくしは、この国の未来を諦めません。――新しい国を、共に作りましょう」"
             }
           ]
         },
@@ -5701,7 +5701,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動A・対話がZE最大状態に応じて進行した。"
+              "text": "「巣穴の皆様は、思っていたよりずっと温かい。……国の外にも、国は作れるのですね」"
             }
           ]
         },
@@ -5714,7 +5714,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動A・対話がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆様は、思っていたよりずっと温かい。……国の外にも、国は作れるのですね」"
             }
           ]
         },
@@ -5727,7 +5727,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動B・訓練がZE最大状態に応じて進行した。"
+              "text": "「皆様の連携、見事でした。……王国の騎士団にも、引けを取りません」"
             }
           ]
         },
@@ -5740,7 +5740,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動B・訓練がKAI最大状態に応じて進行した。"
+              "text": "「皆様の連携、見事でした。……王国の騎士団にも、引けを取りません」"
             }
           ]
         },
@@ -5753,7 +5753,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動C・生活支援がZE最大状態に応じて進行した。"
+              "text": "「巣穴の皆様と食卓を囲むのが、楽しみになりました。……身分を超えた食卓、悪くありません」"
             }
           ]
         },
@@ -5766,7 +5766,7 @@
             {
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
-              "text": "お姫様の行動C・生活支援がKAI最大状態に応じて進行した。"
+              "text": "「巣穴の皆様と食卓を囲むのが、楽しみになりました。……身分を超えた食卓、悪くありません」"
             }
           ]
         }
@@ -5807,7 +5807,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「あの……私、ミナって言います。畑仕事なら任せてください。……ゴブリンさんって、思ったより目が優しいんですね」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -5831,9 +5832,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "村娘1の行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「も、もう平気です……たぶん。姉さんが言ってました、怖い時こそ深呼吸だって。……ねえ、村のみんな、無事だといいな」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -5857,9 +5858,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "村娘1の行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「お料理、できました！　畑のジャガイモとハーブのスープです。……あの、味見、してくれますか？」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -5884,7 +5885,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「わ、私も鍬の振り方は知ってます……！　えいっ！　……あれ、思ったより重い……。でも、畑を守る練習だと思えば頑張れます」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -5908,9 +5910,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "村娘1の行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「足が震えちゃう……。でも、逃げてばかりじゃ村は守れないですよね。……もう一回、構え直します！」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -5934,9 +5936,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "村娘1の行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「見てください、構えが前より様になってきたって姉さんに褒められました！　……へへ、ちょっと嬉しいです」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -5961,7 +5963,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「お洗濯と掃除、終わりました。お水も汲んできましたよ。……巣穴って、意外と居心地がいいんですね」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -5985,9 +5988,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "村娘1の行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「……姉さん、元気かな。手紙は書けないけど、私はここで頑張ってます。……ううん、泣いてません。目にゴミが入っただけです」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -6011,9 +6014,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "村娘1の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「みんなの分の夕ごはん、腕によりをかけて作りますね。食べた人が笑顔になるのが、私の魔法ですから」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -6039,7 +6042,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "village_adult_frightened",
-          "text": "村娘1のHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "ミナの瞳に、小さくも確かな決意の光が宿った。「私、もう逃げません。みんなと一緒に、この場所を守ります」その言葉に、巣穴の空気が少しだけ温かくなった。",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -6064,7 +6067,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「私はリタ。ミナの姉です。……妹に危害を加えないと約束できるなら、私は協力します。話を聞きましょう」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6088,9 +6092,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "村娘2の行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「正直に言えば、最初は恐ろしかった。でも、あなたたちは村を焼いたりしなかった。それは……認めます」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6114,9 +6118,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "村娘2の行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「畑の作付け計画を立てました。食料が安定すれば、皆の不安も減ります。……こういう仕事、私は好きなんです」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6141,7 +6145,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「訓練というより、村の自警団の真似事ですね。……ふふ、悪くない。ミナ、姿勢はこう。背筋を伸ばして」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6165,9 +6170,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "村娘2の行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「震える手で武器は持てません。……大丈夫、私は立っていられます。妹の前では、姉は弱く見せられないんです」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6191,9 +6196,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "村娘2の行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「皆の動きが揃ってきましたね。この調子なら、村の祭りの踊りより上達が早いかもしれません」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6218,7 +6223,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「食料の在庫を数え直しました。三日分は余裕があります。……無駄遣いはしませんよ、私が目を光らせますから」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6242,9 +6248,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "村娘2の行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「ミナが眠れない夜は、私が子守唄を歌います。……昔からそうでした。姉妹って、そういうものです」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6268,9 +6274,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "村娘2の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の皆の表情が、少しずつ柔らかくなってきました。……ここも、悪くない場所かもしれませんね」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6296,7 +6302,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
-          "text": "村娘2のHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "リタは静かに目を閉じ、やがて頷いた。「分かりました。私の知恵と手は、この巣穴のために使います。――妹共々、よろしくお願いします」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6321,7 +6327,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「カノン・レイ、駆け出し冒険者だ！　……捕まったのは不覚だけど、巣穴の探索ならあたしが一番役に立つ。覚えといて！」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6345,9 +6352,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "冒険者見習いの行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「くっ……冒険者失格だ、あたし……。地図も読めずに捕まるなんて。……でも、ここから這い上がるのが冒険者だろ！」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6371,9 +6378,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "冒険者見習いの行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「街道の地図、頭に入ってるよ。近道も、危ない場所も。……探索の相棒には、あたしを選んで損はないって！」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6398,7 +6405,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「訓練だな！　素振り百回、まずはあたしが見本を見せる。……はっ！　やっ！　どうだ、様になってるだろ？」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6422,9 +6430,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "冒険者見習いの行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「足が重い……昨日の行軍が効いてる。……でもレイラはこんなの平気な顔でこなすんだろ。負けてられない！」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6448,9 +6456,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "冒険者見習いの行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「見たか、今の連携！　あたしの合図で完璧だった。……ふふん、隊長気分も悪くないな」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6475,7 +6483,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「炊事当番、終わり！　冒険者の野営飯は任せろ。……味？　保証はしない。でも腹は膨れる！」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6499,9 +6508,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "冒険者見習いの行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「ギルドのみんな、今頃あたしを探してるかな……。……心配かけてる分、ここで一人前になって帰るんだ」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6525,9 +6534,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "冒険者見習いの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の皆、最初より顔つきが変わった。……あたしもだって？　……そ、そうかもな」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6553,7 +6562,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "冒険者見習いのHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "カノンは拳を天に突き上げた。「あたしの冒険はここからが本番だ！　街道の先、全部制覇してやる。ついて来い！」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6577,8 +6586,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動A・対話が通常状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「あたしルルナ！　魔法使い見習いだよ。ねえねえ、この巣穴の結界って誰が張ったの？　魔力の流れがすっごく面白い形してる！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6602,9 +6612,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いの行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「うぅ……実験失敗してローブ焦がしちゃった……。でも見て！　焦げ跡が星の形！　これはこれで大発見だと思うの！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6628,9 +6638,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いの行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「今日は魔力の調子がすっごくいいの！　小さい結界なら一人で張れるようになったんだ。エルミナ様に報告しなきゃ！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6654,8 +6664,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動B・訓練が通常状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「訓練開始！　杖の構えはこう！　……あれ、今の詠唱、逆から読んでた？　……き、気のせいだよ！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6679,9 +6690,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いの行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「魔力が暴れそうで怖い……。でも、エルミナ様は言ってた。怖さを知る魔法使いだけが、本当に強くなるって」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6705,9 +6716,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いの行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「やった、結界の展開速度が上がった！　この調子なら、礼拝堂の結界だって……あたしが解いてみせる！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6731,8 +6742,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動C・生活支援が通常状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「魔導書の整理おわったよ！　ついでに巣穴の隅に小さな明かり結界を付けといた。これで夜も足元が安心だね」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6756,9 +6768,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いの行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「……あたし、まだ見習いなのに、こんな大仕事していいのかな。……ううん、やるって決めたのはあたしだもん」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6782,9 +6794,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「みんなの笑顔を見ると、魔力がふわって湧いてくるの。魔法って、こういう気持ちから生まれるのかもしれないね」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6810,7 +6822,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いのHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "ルルナの杖の宝玉が、これまで見たことのない強さで輝いた。「結界破りはあたしに任せて！　……今のあたしなら、絶対に解ける！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6835,7 +6847,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「サラ・ミントです。街で薬草店を手伝っています。……ゴブリンの巣穴に薬草学の本があるなんて、少し驚きました」",
           "eventCgId": "town_adult"
         }
       ],
@@ -6859,9 +6872,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "街娘1の行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「この香り……鎮静作用のあるハーブですね。皆さんが落ち着かない夜には、お茶にしてお出しします。……私も、少し頂きます」",
           "eventCgId": "town_adult"
         }
       ],
@@ -6885,9 +6898,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "街娘1の行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の湿気と温度、薬草の育成に最適だと気づきました。ここに小さな薬草園を作りましょう。皆の健康を守れます」",
           "eventCgId": "town_adult"
         }
       ],
@@ -6912,7 +6925,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「訓練は苦手ですが、観察なら任せてください。相手の動きの癖、本で読んだ剣術書の通りでした。……次は避けられます」",
           "eventCgId": "town_adult"
         }
       ],
@@ -6936,9 +6950,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "街娘1の行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「手が震えます……。でも、薬草を取りに行く山道よりは安全です。……もう少しだけ、頑張らせてください」",
           "eventCgId": "town_adult"
         }
       ],
@@ -6962,9 +6976,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "街娘1の行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「皆の疲労度を記録しました。休むべき時に休むのも戦術です。……ほら、お茶が入りましたよ」",
           "eventCgId": "town_adult"
         }
       ],
@@ -6989,7 +7003,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「薬草の在庫と効能を一覧にしました。怪我の手当てなら私に。……巣穴の皆さんは、思いのほか健康に気を遣うんですね」",
           "eventCgId": "town_adult"
         }
       ],
@@ -7013,9 +7028,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "街娘1の行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「店のことが心配で……。でも、父は言っていました。『薬草は必要な人のところへ届く』と。私も、ここで必要とされているなら」",
           "eventCgId": "town_adult"
         }
       ],
@@ -7039,9 +7054,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "街娘1の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「薬草園の芽が出ました！　……小さな命が育つのを見るのは、いつでも嬉しいものです」",
           "eventCgId": "town_adult"
         }
       ],
@@ -7067,7 +7082,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "town_adult",
-          "text": "街娘1のHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "サラは分厚い薬草図鑑を静かに閉じた。「私の知識は、ここで生きる皆のために使います。それが薬草店の娘としての、私の答えです」",
           "eventCgId": "town_adult"
         }
       ],
@@ -7092,7 +7107,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「あたしティア！　仕立て屋の看板娘だよ。……ねえ、そのマント、裾がほつれてる！　直してあげるから脱いで脱いで！」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7116,9 +7132,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "街娘2の行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「うぅ、慣れない場所だと眠れなくて……。あたしの部屋、ドレスのトルソーが3体もあったのになぁ。……なんて、冗談だよ」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7142,9 +7158,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "街娘2の行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「見て見て！　余り布でみんなの旗を作ったの。巣穴の紋章入り！　……どう？　センスいいでしょ？」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7169,7 +7185,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「訓練って汗かくよね……でも！　動きやすい服に仕立て直せば効率アップだよ。まずその服、丈を詰めさせて！」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7193,9 +7210,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "街娘2の行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「足、もつれちゃった……。あたし、運動は得意じゃないの。……でも、逃げ足だけは速くなった気がする！」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7219,9 +7236,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "街娘2の行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「みんなの動き、前よりキレがいい！　あたしの仕立てた戦闘服のおかげ……ってことにしといて？」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7246,7 +7263,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「洗濯物、全部干し終わったよ！　ついでに皆の服のほつれも直しといた。……仕立て屋の娘の意地だね」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7270,9 +7288,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "街娘2の行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「お店のお客さん、元気かな……。あたしの作ったドレス、誰かが着て笑ってるといいな。……よし、感傷はおしまい！」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7296,9 +7314,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "街娘2の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「巣穴のパーティー用に、布の花飾りを作ったの。暗い場所こそ、彩りが大事なんだよ」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7324,7 +7342,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "campaign_town_02",
-          "text": "街娘2のHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "ティアは針と糸をくるりと回して笑った。「決めた！　この巣穴の皆の服は、あたしが世界一かっこよく仕立てる。約束だよ！」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7349,7 +7367,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……レイラ。流れの剣士だ。……多くは語らない。だが、剣の腕は貸そう。それでいいなら」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7373,9 +7392,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "剣士の行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「……手が、震えているな。……すまない。剣士が恐怖を語るのは、らしくない。……少し、休む」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7399,9 +7418,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "剣士の行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「……巣穴の空気は悪くない。剣を置ける場所は、そう多くない。……ここは、その一つだ」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7426,7 +7445,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「訓練を始める。……構えは低く。目は相手の肩を見ろ。……そうだ。才能は、悪くない」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7450,9 +7470,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "剣士の行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「……無理はするな。折れた剣は、二度と戻らない。人の心も同じだ。……今日は型の確認だけにしよう」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7476,9 +7496,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "剣士の行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「……今の太刀筋、悪くなかった。……ふ。教えるのも、悪くないものだな」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7503,7 +7523,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……炊事場の包丁を研いでおいた。ついでに、皆の武器もな。……礼は要らない」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7527,9 +7548,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "剣士の行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「……故郷の砦を思い出していた。……もう戻れない場所だ。……すまない、忘れてくれ」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7553,9 +7574,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "剣士の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「……子どもゴブリンが剣の真似をしていた。……危ないが、芽は悪くない。……見守るとしよう」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7581,7 +7602,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "adventurer_adult",
-          "text": "剣士のHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "レイラは静かに剣を抜き、地に突き立てた。「……私の剣は、この巣穴を守るためにある。それが、今の私の居場所だ」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7606,7 +7627,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「エルミナ・ヴェール。王国魔術師団が一人、エルミナよ。……ふふ、最弱のゴブリンが国を獲る？　面白い話を聞かせてちょうだい」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7630,9 +7652,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "魔法使いの行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「あら……私の手が震えているなんて、珍しいこともあるものね。……認めるわ、少しだけ怖かった。満足？」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7656,9 +7678,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "魔法使いの行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「魔力の巡りが絶好調。古代語の解読も進んだわ。……城の鍵？　ええ、解けるわよ。私にかかればね」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7683,7 +7705,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「訓練の指導？　いいわ、特別にね。……魔術は力じゃない、理解よ。まず、その杖の握り方から直しましょう」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7707,9 +7730,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "魔法使いの行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「ふふ、魔力が乱れているわね、私としたことが。……深呼吸。知識は裏切らない。……さあ、もう一度」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7733,9 +7756,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "魔法使いの行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「上達したじゃない。……ルルナにも見せてあげたいわね。あの子、きっと目を輝かせるわ」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7760,7 +7783,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「巣穴の魔力流を整えておいたわ。これで皆、よく眠れるはず。……礼は知識で払ってちょうだい。面白い本とかね」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7784,9 +7808,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "魔法使いの行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「塔の書庫が恋しいわ……。でも、ここにはここで貴重な資料がある。……ゴブリンの生態、ね。ふふ」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7810,9 +7834,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "魔法使いの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「皆の魔力の色が、少しずつ変わってきた。……面白い。観察のしがいがあるわ」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7838,7 +7862,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "campaign_mage",
-          "text": "魔法使いのHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "エルミナの大杖の宝玉が、古代の文字を浮かび上がらせた。「開錠の秘術、見せてあげる。――城の扉は、私が開くわ」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7863,7 +7887,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「セレスと申します。礼拝堂で祈りを捧げておりました。……ゴブリンの方々も、神の光の届く場所にいらっしゃるのですね」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -7887,9 +7912,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "シスターの行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「怖くないと言えば、嘘になります。けれど……祈りは、どんな暗闇でも届くと信じています。……皆様の分も、お祈りしますね」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -7913,9 +7938,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "シスターの行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の皆様の怪我が、だいぶ癒えてきました。回復魔法の調子も上々です。……神に感謝を」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -7940,7 +7965,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「訓練ですか……。私は戦う者ではありませんが、守るための術なら。……どうか、皆様に加護がありますように」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -7964,9 +7990,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "シスターの行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「手が震えて、杖が上手く持てません……。情けないですね。……でも、逃げ出すわけにはいきません」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -7990,9 +8016,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "シスターの行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「防御結界の展開、成功です！　……ふふ、私にも守れるものがあるのですね」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -8017,7 +8043,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「お食事の前の祈りと、配膳を済ませました。……質素ですが、温かい食事です。どうぞ召し上がれ」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -8041,9 +8068,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "シスターの行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「礼拝堂の鐘の音が、聞こえる気がしました……。……気のせいですね。今は、ここで祈ります」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -8067,9 +8094,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "シスターの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の片隅に、小さな祈りの場所を作りました。……誰でも、静かに座れる場所です」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -8095,7 +8122,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "sister_adult",
-          "text": "シスターのHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "セレスは両手を組み、静かに微笑んだ。「私の祈りは、この巣穴の皆様のために。――結界のことも、私にお任せください」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -8120,8 +8147,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動A・対話が通常状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「シルヴィ。姫様直属の近衛……って言っても、私は影の担当だけどね。……おっと、見つかっちゃった？　隠れるの下手になったかな」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8144,10 +8172,10 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "シーフの行動A・対話がZE最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_knight",
+          "text": "「……ふふ、柄にもなく震えちゃった。影の仕事は怖さと隣り合わせなのにね。……見なかったことにして？」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8170,10 +8198,10 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "シーフの行動A・対話がKAI最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_knight",
+          "text": "「城の見取り図、頭に入ってるよ。抜け道も、警備の巡回も。……情報は命より重い、ってね」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8197,8 +8225,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動B・訓練が通常状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「訓練？　いいよ、相手になる。……ただし私は正面からは戦わない。後ろに目をつけておくことだね」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8221,10 +8250,10 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "シーフの行動B・訓練がZE最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_knight",
+          "text": "「足音が大きいって？　……緊張してる証拠だよ。……深呼吸。影は静かに、だ」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8247,10 +8276,10 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "シーフの行動B・訓練がKAI最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_knight",
+          "text": "「皆、気配の消し方が上手くなった。……教えた私が言うのもなんだけど、ちょっと怖いくらい」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8274,8 +8303,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動C・生活支援が通常状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「食料庫の鍵、かかりが悪かったから直しといた。……開錠は本職だからね。あ、怪しいことには使ってないよ？」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8298,10 +8328,10 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "シーフの行動C・生活支援がZE最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_knight",
+          "text": "「姫様、今頃どうしてるかな。……私がいないと、あの方、また無茶をする。……早く、迎えに行かなきゃ」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8324,10 +8354,10 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "シーフの行動C・生活支援がKAI最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_knight",
+          "text": "「巣穴の噂話、だいぶ集まったよ。……情報網って、どこでも作れるもんだね」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8351,9 +8381,9 @@
         {
           "id": "node_01",
           "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "シーフのHARA値が最大になり、Unit Generation Eventが発生した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "シルヴィは短剣を指先で回し、悪戯っぽく笑った。「姫様への道は、私が開く。――近衛の名にかけて、ね」",
+          "eventCgId": "campaign_knight"
         }
       ],
       "characterId": "thief",
@@ -8377,7 +8407,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「メイファ・リンと申します。王城でメイドをしております。……巣穴のお掃除、拝見しました。……少々、物申しても？」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8401,9 +8432,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "メイドの行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「……失礼、取り乱しました。メイドたる者、いかなる場所でも凛としていなければ。……深呼吸、よし。大丈夫です」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8427,9 +8458,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "メイドの行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の動線を改善しました。食事の運搬が三割速くなります。……ふふ、城の台所仕込みです」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8454,7 +8485,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「訓練の立ち会いですね。姿勢を正して、顎を引いて。……そう、その姿勢。戦いも礼儀作法も、基本は同じです」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8478,9 +8510,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "メイドの行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「手が震えて、お盆が持てませんね……。情けない。……でも、逃げるのはメイドの仕事ではありません」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8504,9 +8536,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "メイドの行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「皆様、動きに無駄がなくなりました。……お世話のしがいがありますね」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8531,7 +8563,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「お掃除と洗濯、完了しました。城の鍵の管理方法もお教えします。……鍵は、城そのものへの信頼ですから」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8555,9 +8588,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "メイドの行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「リーリア様はお元気かしら……。お茶のお湯加減が心配です。……あの方の好みは、少しぬるめで……」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8581,9 +8614,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "メイドの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の皆様の好みを覚えました。お茶の濃さ、食事の量。……お世話係として、当然のことです」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8609,7 +8642,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "campaign_maid",
-          "text": "メイドのHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "メイファは鍵束を静かに鳴らした。「城の鍵は、私が管理しております。……開けるべき扉は、私が必ず開けます。お任せください」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8634,7 +8667,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「王国騎士アーディス・ガラン。……敗れた身で言うことではないが、部下たちの無事は約束してもらいたい。……それが、私の願いだ」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8658,9 +8692,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "騎士の行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「騎士が恐怖に震えるとは……。だが、震える手でも剣は握れる。……私はまだ、折れてはいない」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8684,9 +8718,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "騎士の行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の規律は悪くない。訓練の成果も出ている。……ふむ、敵ながら見事な統率だ」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8711,7 +8745,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「訓練の相手をしよう。遠慮は無用だ。……来い、私の剣は本物だぞ。……ただし、部下の前では手加減しない」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8735,9 +8770,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "騎士の行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「足が竦む……。だが、騎士は退けない場面を知っている。……今がそうだ。構え直す！」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8761,9 +8796,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "騎士の行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「良い動きだ。……最初に戦った頃とは別人のようだな。……成長を認めるのは、敵でも嬉しいものだ」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8788,7 +8823,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「馬の世話と鎧の手入れなら任せろ。……巣穴の警備配置も見直しておいた。無駄のない配置だと思う」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8812,9 +8848,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "騎士の行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「部下たちの顔が浮かぶ……。無事でいてくれればいいが。……騎士団の絆は、距離では切れない」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8838,9 +8874,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "騎士の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の子どもゴブリンに剣術ごっこをせがまれた。……ふ、悪い気はしなかった」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8866,7 +8902,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "campaign_knight",
-          "text": "騎士のHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "アーディスは剣を掲げ、静かに誓った。「私の剣は、守るべきもののためにある。今はこの巣穴の皆が、その対象だ。――共に戦おう」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8891,7 +8927,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動A・対話が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「リーリア・アルセリア。王国の第一王女です。……捕らわれの身でも、王族の誇りは捨てません。……お話を、聞かせてください」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -8915,9 +8952,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様の行動A・対話がZE最大状態に応じて進行した。",
+          "text": "「……怖くない、と言えば嘘になります。でも、民の前で泣くわけにはいきません。……少しだけ、手を握っていても？」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -8941,9 +8978,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様の行動A・対話がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の皆様は、思っていたよりずっと温かい。……国の外にも、国は作れるのですね」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -8968,7 +9005,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動B・訓練が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「訓練の見学をさせてください。……剣は持てませんが、戦う者の背中は覚えておきたいのです」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -8992,9 +9030,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様の行動B・訓練がZE最大状態に応じて進行した。",
+          "text": "「足が震えます……。でも、目を逸らしたくありません。……戦うとはどういうことか、この目で見ます」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -9018,9 +9056,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様の行動B・訓練がKAI最大状態に応じて進行した。",
+          "text": "「皆様の連携、見事でした。……王国の騎士団にも、引けを取りません」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -9045,7 +9083,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動C・生活支援が通常状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「お食事の配膳をお手伝いしました。……王宮では許されないことですが、ここでは私も一人の働き手です」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -9069,9 +9108,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様の行動C・生活支援がZE最大状態に応じて進行した。",
+          "text": "「国のことが心配で、眠れぬ夜もあります。……でも、嘆いてばかりでは何も変わりませんね」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -9095,9 +9134,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "text": "「巣穴の皆様と食卓を囲むのが、楽しみになりました。……身分を超えた食卓、悪くありません」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -9123,7 +9162,7 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様のHARA値が最大になり、Unit Generation Eventが発生した。",
+          "text": "リーリアは王冠にそっと触れ、真っ直ぐに前を見た。「わたくしは、この国の未来を諦めません。――新しい国を、共に作りましょう」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -9148,9 +9187,23 @@
         {
           "id": "node_01",
           "speaker": "システム",
-          "speakerImageId": "event_cg_01",
-          "text": "目を覚ますと最弱種のゴブリンになっていた。国を征服するため勢力を築く。",
-          "eventCgId": "event_cg_01"
+          "speakerImageId": "event_cg_intro",
+          "text": "目を覚ますと、見知らぬ森の中だった。身体は小さく、緑色――最弱種、ゴブリンになっていた。",
+          "eventCgId": "event_cg_intro"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "event_cg_intro",
+          "text": "だが頭の中には、人だった頃の知識と、静かな野心が残っている。「この世界で、勢力を築く。そしていつか、あの城を」",
+          "eventCgId": "event_cg_intro"
+        },
+        {
+          "id": "node_03",
+          "speaker": "案内",
+          "speakerImageId": "goblin_warrior",
+          "text": "まずは仲間を増やし、巣穴を拠点にしよう。物語は、最弱の一匹から始まる。",
+          "eventCgId": "goblin_warrior"
         }
       ]
     },
@@ -9161,10 +9214,17 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「ゴブリン風情が、よくぞここまで……。だが、王国の剣はこんなところで折れはしない！」",
+          "eventCgId": "campaign_knight"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
-          "speakerImageId": "adventurer_adult",
-          "text": "騎士への攻撃はほとんど通らず、二撃で敗走した。",
-          "eventCgId": "adventurer_adult"
+          "speakerImageId": "goblin_warrior",
+          "text": "騎士アーディスの反撃に、部隊は壊滅寸前まで追い込まれた。――だが、生き延びた。この敗北を、糧にしよう。",
+          "eventCgId": "goblin_warrior"
         }
       ]
     },
@@ -9176,8 +9236,15 @@
         {
           "id": "node_01",
           "speaker": "システム",
+          "speakerImageId": "village_outskirts",
+          "text": "敗走の途中、煙の立つ小さな村を見つけた。畑仕事をする村娘たちの姿が見える。",
+          "eventCgId": "village_outskirts"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
           "speakerImageId": "village_adult_frightened",
-          "text": "敗走中、怯えた村娘1と遭遇した。",
+          "text": "一人の村娘と目が合った。――彼女が、最初の仲間になる。",
           "eventCgId": "village_adult_frightened"
         }
       ]
@@ -9189,10 +9256,17 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「わ、私はミナ……。村の畑を守りたかっただけなのに……」",
+          "eventCgId": "village_adult_frightened"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
-          "speakerImageId": "village_adult_damaged",
-          "text": "村娘1との戦闘に勝利し、Character Roomへ迎えた。",
-          "eventCgId": "village_adult_damaged"
+          "speakerImageId": "goblin_hideout_dark",
+          "text": "村娘ミナを巣穴へ迎えた。怯える彼女に、まずは食事と寝床を用意しよう。ここから勢力が育っていく。",
+          "eventCgId": "goblin_hideout_dark"
         }
       ]
     },
@@ -9254,7 +9328,14 @@
           "id": "node_01",
           "speaker": "システム",
           "speakerImageId": "npc_rumor_scene",
-          "text": "街人の会話から酒場の看板娘の居場所を知った。",
+          "text": "街の酒場では、看板娘ベルの集める噂が飛び交っているという。",
+          "eventCgId": "npc_rumor_scene"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "npc_rumor_scene",
+          "text": "「騎士団の巡回が減っている」「城の鍵はメイドが管理している」――噂は、攻略の糸口になる。",
           "eventCgId": "npc_rumor_scene"
         }
       ]
@@ -9267,9 +9348,16 @@
         {
           "id": "node_01",
           "speaker": "システム",
-          "speakerImageId": "event_cg_01",
+          "speakerImageId": "world_map_human_kingdom",
           "text": "部下が新しい街を見つけた。栄えた街が開放された。",
-          "eventCgId": "event_cg_01"
+          "eventCgId": "world_map_human_kingdom"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "world_map_human_kingdom",
+          "text": "街には薬草店と仕立て屋、そして魔法使い見習いの噂がある。",
+          "eventCgId": "world_map_human_kingdom"
         }
       ]
     },
@@ -9281,9 +9369,16 @@
         {
           "id": "node_01",
           "speaker": "システム",
-          "speakerImageId": "event_cg_01",
-          "text": "部下が貴族の屋敷を見つけた。",
-          "eventCgId": "event_cg_01"
+          "speakerImageId": "world_map_human_kingdom",
+          "text": "部下が貴族の屋敷を見つけた。屋敷周辺の街道が開放された。",
+          "eventCgId": "world_map_human_kingdom"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "world_map_human_kingdom",
+          "text": "街道には冒険者たちの姿。油断はできない。",
+          "eventCgId": "world_map_human_kingdom"
         }
       ]
     },
@@ -9295,9 +9390,16 @@
         {
           "id": "node_01",
           "speaker": "システム",
-          "speakerImageId": "event_cg_01",
-          "text": "部下がダンジョンを見つけた。",
-          "eventCgId": "event_cg_01"
+          "speakerImageId": "world_map_human_kingdom",
+          "text": "部下がダンジョンを見つけた。剣士の砦への道が開かれた。",
+          "eventCgId": "world_map_human_kingdom"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "world_map_human_kingdom",
+          "text": "砦には流れの剣士がいるという。十分に部隊を育ててから挑もう。",
+          "eventCgId": "world_map_human_kingdom"
         }
       ]
     },
@@ -9308,10 +9410,24 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「……見事です。最弱のゴブリンが、王国を手にするなど、誰が想像したでしょう」",
+          "eventCgId": "campaign_princess"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様を迎え、王国攻略を達成した。",
+          "text": "姫リーリアを迎え、王国攻略を達成した。だがこれは終わりではなく、新しい国の始まりである。",
           "eventCgId": "campaign_princess"
+        },
+        {
+          "id": "node_03",
+          "speaker": "システム",
+          "speakerImageId": "goblin_hideout_dark",
+          "text": "巣穴に集った仲間たちと共に、ゴブリンの治める新しい時代が幕を開けた。―― GOBLIN DOMINION 達成",
+          "eventCgId": "goblin_hideout_dark"
         }
       ]
     },
@@ -9323,9 +9439,23 @@
         {
           "id": "node_01",
           "speaker": "システム",
+          "speakerImageId": "goblin_hideout_dark",
+          "text": "巣穴の全員が、確かな絆で結ばれた夜。",
+          "eventCgId": "goblin_hideout_dark"
+        },
+        {
+          "id": "node_02",
+          "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "全員のHARA MAX履歴を達成して王国攻略を完遂した。",
+          "text": "「身分も種族も超えて、皆が笑っています。……これが、わたくしの望んだ国の姿かもしれません」",
           "eventCgId": "campaign_princess"
+        },
+        {
+          "id": "node_03",
+          "speaker": "システム",
+          "speakerImageId": "goblin_hideout_dark",
+          "text": "全員の心を掴んだ真の支配者として、その名は語り継がれるだろう。―― 完全制覇エンディング",
+          "eventCgId": "goblin_hideout_dark"
         }
       ]
     },
@@ -9336,10 +9466,17 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ノノ",
           "speakerImageId": "campaign_village_03",
-          "text": "村娘3と遭遇。戦闘が始まる。",
+          "text": "「きゃっ……！　ゴブリン！？　ミナの言ってた通りだ……逃げなきゃ！」",
           "eventCgId": "campaign_village_03"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "village_outskirts",
+          "text": "村の娘ノノと遭遇した。戦闘が始まる。",
+          "eventCgId": "village_outskirts"
         }
       ]
     },
@@ -9350,10 +9487,17 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "街娘2と遭遇。戦闘が始まる。",
+          "text": "「ちょっと、こっち見てたでしょ？　……ふふ、仕方ないなぁ。あたしが可愛いのが悪いんだよね！」",
           "eventCgId": "campaign_town_02"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "town_adult",
+          "text": "仕立て屋の看板娘ティアと遭遇した。戦闘が始まる。",
+          "eventCgId": "town_adult"
         }
       ]
     },
@@ -9364,10 +9508,17 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ベル",
           "speakerImageId": "campaign_tavern_hostess",
-          "text": "酒場の看板娘と遭遇。戦闘が始まる。",
+          "text": "「あら、珍しいお客さん。……噂話なら一杯おごってね？」",
           "eventCgId": "campaign_tavern_hostess"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "npc_rumor_scene",
+          "text": "酒場の看板娘ベルと遭遇した。",
+          "eventCgId": "npc_rumor_scene"
         }
       ]
     },
@@ -9378,9 +9529,16 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……また会ったな。……今度は、手加減しない」",
+          "eventCgId": "adventurer_adult"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "adventurer_adult",
-          "text": "剣士と再戦。戦闘が始まる。",
+          "text": "剣士レイラと再戦の時が来た。戦闘が始まる。",
           "eventCgId": "adventurer_adult"
         }
       ]
@@ -9392,9 +9550,16 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid",
+          "text": "「あら、巣穴の方がこんな所まで。……城の用事でなければ、通すわけには参りません」",
+          "eventCgId": "campaign_maid"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "campaign_maid",
-          "text": "メイドと遭遇。戦闘が始まる。",
+          "text": "城のメイド、メイファと遭遇した。戦闘が始まる。",
           "eventCgId": "campaign_maid"
         }
       ]
@@ -9406,9 +9571,16 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「あっ、ゴブリンさん！　あたしの結界実験の、ちょうどいい観察対象……じゃなくて！　ええと、戦うんだよね！」",
+          "eventCgId": "campaign_mage_apprentice"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いと遭遇。戦闘が始まる。",
+          "text": "魔法使い見習いルルナと遭遇した。戦闘が始まる。",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
@@ -9420,9 +9592,16 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief",
+          "text": "「おっと、見つかっちゃった。……姫様の近衛が、こんな所で何をしてるかって？　秘密だよ」",
+          "eventCgId": "campaign_thief"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "campaign_thief",
-          "text": "シーフと遭遇。戦闘が始まる。",
+          "text": "近衛騎士シルヴィと遭遇した。戦闘が始まる。",
           "eventCgId": "campaign_thief"
         }
       ]
@@ -9434,9 +9613,16 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage",
+          "text": "「ふふ、面白いところに来たわね。……私の知識が欲しいのなら、それなりの覚悟を見せてちょうだい」",
+          "eventCgId": "campaign_mage"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "campaign_mage",
-          "text": "魔法使いと遭遇。戦闘が始まる。",
+          "text": "魔術師エルミナと遭遇した。戦闘が始まる。",
           "eventCgId": "campaign_mage"
         }
       ]
@@ -9448,9 +9634,16 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult",
+          "text": "「あら……ゴブリンの方々。礼拝堂にご用でしょうか。……祈りの場で剣は抜きたくありませんが」",
+          "eventCgId": "sister_adult"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "sister_adult",
-          "text": "シスターと遭遇。戦闘が始まる。",
+          "text": "シスター、セレスと遭遇した。戦闘が始まる。",
           "eventCgId": "sister_adult"
         }
       ]
@@ -9462,9 +9655,16 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「また相まみえたな、ゴブリン。……今度こそ、王国の剣の真価を見せよう！」",
+          "eventCgId": "campaign_knight"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "campaign_knight",
-          "text": "騎士と遭遇。戦闘が始まる。",
+          "text": "騎士アーディスと遭遇した。戦闘が始まる。",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -9476,9 +9676,16 @@
       "nodes": [
         {
           "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「わたくしは逃げません。この国の行く末を、自分の目で見届けます」",
+          "eventCgId": "campaign_princess"
+        },
+        {
+          "id": "node_02",
           "speaker": "システム",
           "speakerImageId": "campaign_princess",
-          "text": "お姫様と遭遇。戦闘が始まる。",
+          "text": "第一王女リーリアと対峙した。最終決戦が始まる。",
           "eventCgId": "campaign_princess"
         }
       ]
@@ -9505,7 +9712,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「お料理、できました！　畑のジャガイモとハーブのスープです。……あの、味見、してくれますか？」",
           "eventCgId": "village_adult_frightened"
         }
       ]
@@ -9532,7 +9740,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「お料理、できました！　畑のジャガイモとハーブのスープです。……あの、味見、してくれますか？」",
           "eventCgId": "village_adult_frightened"
         }
       ]
@@ -9559,7 +9768,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「見てください、構えが前より様になってきたって姉さんに褒められました！　……へへ、ちょっと嬉しいです」",
           "eventCgId": "village_adult_frightened"
         }
       ]
@@ -9586,7 +9796,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「見てください、構えが前より様になってきたって姉さんに褒められました！　……へへ、ちょっと嬉しいです」",
           "eventCgId": "village_adult_frightened"
         }
       ]
@@ -9613,7 +9824,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「みんなの分の夕ごはん、腕によりをかけて作りますね。食べた人が笑顔になるのが、私の魔法ですから」",
           "eventCgId": "village_adult_frightened"
         }
       ]
@@ -9640,7 +9852,8 @@
         {
           "id": "node_01",
           "speaker": "ミナ",
-          "text": "村娘1の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「みんなの分の夕ごはん、腕によりをかけて作りますね。食べた人が笑顔になるのが、私の魔法ですから」",
           "eventCgId": "village_adult_frightened"
         }
       ]
@@ -9667,7 +9880,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「畑の作付け計画を立てました。食料が安定すれば、皆の不安も減ります。……こういう仕事、私は好きなんです」",
           "eventCgId": "village_adult_02"
         }
       ]
@@ -9694,7 +9908,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「畑の作付け計画を立てました。食料が安定すれば、皆の不安も減ります。……こういう仕事、私は好きなんです」",
           "eventCgId": "village_adult_02"
         }
       ]
@@ -9721,7 +9936,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「皆の動きが揃ってきましたね。この調子なら、村の祭りの踊りより上達が早いかもしれません」",
           "eventCgId": "village_adult_02"
         }
       ]
@@ -9748,7 +9964,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「皆の動きが揃ってきましたね。この調子なら、村の祭りの踊りより上達が早いかもしれません」",
           "eventCgId": "village_adult_02"
         }
       ]
@@ -9775,7 +9992,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「巣穴の皆の表情が、少しずつ柔らかくなってきました。……ここも、悪くない場所かもしれませんね」",
           "eventCgId": "village_adult_02"
         }
       ]
@@ -9802,7 +10020,8 @@
         {
           "id": "node_01",
           "speaker": "リタ",
-          "text": "村娘2の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "village_adult_02",
+          "text": "「巣穴の皆の表情が、少しずつ柔らかくなってきました。……ここも、悪くない場所かもしれませんね」",
           "eventCgId": "village_adult_02"
         }
       ]
@@ -9829,7 +10048,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「街道の地図、頭に入ってるよ。近道も、危ない場所も。……探索の相棒には、あたしを選んで損はないって！」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
@@ -9856,7 +10076,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「街道の地図、頭に入ってるよ。近道も、危ない場所も。……探索の相棒には、あたしを選んで損はないって！」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
@@ -9883,7 +10104,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「見たか、今の連携！　あたしの合図で完璧だった。……ふふん、隊長気分も悪くないな」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
@@ -9910,7 +10132,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「見たか、今の連携！　あたしの合図で完璧だった。……ふふん、隊長気分も悪くないな」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
@@ -9937,7 +10160,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「巣穴の皆、最初より顔つきが変わった。……あたしもだって？　……そ、そうかもな」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
@@ -9964,7 +10188,8 @@
         {
           "id": "node_01",
           "speaker": "カノン",
-          "text": "冒険者見習いの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「巣穴の皆、最初より顔つきが変わった。……あたしもだって？　……そ、そうかもな」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
@@ -9990,8 +10215,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動A・対話がZE最大状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「今日は魔力の調子がすっごくいいの！　小さい結界なら一人で張れるようになったんだ。エルミナ様に報告しなきゃ！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
@@ -10017,8 +10243,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動A・対話がKAI最大状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「今日は魔力の調子がすっごくいいの！　小さい結界なら一人で張れるようになったんだ。エルミナ様に報告しなきゃ！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
@@ -10044,8 +10271,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動B・訓練がZE最大状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「やった、結界の展開速度が上がった！　この調子なら、礼拝堂の結界だって……あたしが解いてみせる！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
@@ -10071,8 +10299,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動B・訓練がKAI最大状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「やった、結界の展開速度が上がった！　この調子なら、礼拝堂の結界だって……あたしが解いてみせる！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
@@ -10098,8 +10327,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動C・生活支援がZE最大状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「みんなの笑顔を見ると、魔力がふわって湧いてくるの。魔法って、こういう気持ちから生まれるのかもしれないね」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
@@ -10125,8 +10355,9 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街の魔法使い見習い",
-          "text": "魔法使い見習いの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「みんなの笑顔を見ると、魔力がふわって湧いてくるの。魔法って、こういう気持ちから生まれるのかもしれないね」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
@@ -10153,7 +10384,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「巣穴の湿気と温度、薬草の育成に最適だと気づきました。ここに小さな薬草園を作りましょう。皆の健康を守れます」",
           "eventCgId": "town_adult"
         }
       ]
@@ -10180,7 +10412,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「巣穴の湿気と温度、薬草の育成に最適だと気づきました。ここに小さな薬草園を作りましょう。皆の健康を守れます」",
           "eventCgId": "town_adult"
         }
       ]
@@ -10207,7 +10440,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「皆の疲労度を記録しました。休むべき時に休むのも戦術です。……ほら、お茶が入りましたよ」",
           "eventCgId": "town_adult"
         }
       ]
@@ -10234,7 +10468,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「皆の疲労度を記録しました。休むべき時に休むのも戦術です。……ほら、お茶が入りましたよ」",
           "eventCgId": "town_adult"
         }
       ]
@@ -10261,7 +10496,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「薬草園の芽が出ました！　……小さな命が育つのを見るのは、いつでも嬉しいものです」",
           "eventCgId": "town_adult"
         }
       ]
@@ -10288,7 +10524,8 @@
         {
           "id": "node_01",
           "speaker": "サラ",
-          "text": "街娘1の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "town_adult",
+          "text": "「薬草園の芽が出ました！　……小さな命が育つのを見るのは、いつでも嬉しいものです」",
           "eventCgId": "town_adult"
         }
       ]
@@ -10315,7 +10552,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「見て見て！　余り布でみんなの旗を作ったの。巣穴の紋章入り！　……どう？　センスいいでしょ？」",
           "eventCgId": "campaign_town_02"
         }
       ]
@@ -10342,7 +10580,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「見て見て！　余り布でみんなの旗を作ったの。巣穴の紋章入り！　……どう？　センスいいでしょ？」",
           "eventCgId": "campaign_town_02"
         }
       ]
@@ -10369,7 +10608,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「みんなの動き、前よりキレがいい！　あたしの仕立てた戦闘服のおかげ……ってことにしといて？」",
           "eventCgId": "campaign_town_02"
         }
       ]
@@ -10396,7 +10636,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「みんなの動き、前よりキレがいい！　あたしの仕立てた戦闘服のおかげ……ってことにしといて？」",
           "eventCgId": "campaign_town_02"
         }
       ]
@@ -10423,7 +10664,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「巣穴のパーティー用に、布の花飾りを作ったの。暗い場所こそ、彩りが大事なんだよ」",
           "eventCgId": "campaign_town_02"
         }
       ]
@@ -10450,7 +10692,8 @@
         {
           "id": "node_01",
           "speaker": "ティア",
-          "text": "街娘2の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_town_02",
+          "text": "「巣穴のパーティー用に、布の花飾りを作ったの。暗い場所こそ、彩りが大事なんだよ」",
           "eventCgId": "campaign_town_02"
         }
       ]
@@ -10477,7 +10720,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……巣穴の空気は悪くない。剣を置ける場所は、そう多くない。……ここは、その一つだ」",
           "eventCgId": "adventurer_adult"
         }
       ]
@@ -10504,7 +10748,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……巣穴の空気は悪くない。剣を置ける場所は、そう多くない。……ここは、その一つだ」",
           "eventCgId": "adventurer_adult"
         }
       ]
@@ -10531,7 +10776,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……今の太刀筋、悪くなかった。……ふ。教えるのも、悪くないものだな」",
           "eventCgId": "adventurer_adult"
         }
       ]
@@ -10558,7 +10804,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……今の太刀筋、悪くなかった。……ふ。教えるのも、悪くないものだな」",
           "eventCgId": "adventurer_adult"
         }
       ]
@@ -10585,7 +10832,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……子どもゴブリンが剣の真似をしていた。……危ないが、芽は悪くない。……見守るとしよう」",
           "eventCgId": "adventurer_adult"
         }
       ]
@@ -10612,7 +10860,8 @@
         {
           "id": "node_01",
           "speaker": "レイラ",
-          "text": "剣士の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……子どもゴブリンが剣の真似をしていた。……危ないが、芽は悪くない。……見守るとしよう」",
           "eventCgId": "adventurer_adult"
         }
       ]
@@ -10639,7 +10888,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「魔力の巡りが絶好調。古代語の解読も進んだわ。……城の鍵？　ええ、解けるわよ。私にかかればね」",
           "eventCgId": "campaign_mage"
         }
       ]
@@ -10666,7 +10916,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「魔力の巡りが絶好調。古代語の解読も進んだわ。……城の鍵？　ええ、解けるわよ。私にかかればね」",
           "eventCgId": "campaign_mage"
         }
       ]
@@ -10693,7 +10944,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「上達したじゃない。……ルルナにも見せてあげたいわね。あの子、きっと目を輝かせるわ」",
           "eventCgId": "campaign_mage"
         }
       ]
@@ -10720,7 +10972,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「上達したじゃない。……ルルナにも見せてあげたいわね。あの子、きっと目を輝かせるわ」",
           "eventCgId": "campaign_mage"
         }
       ]
@@ -10747,7 +11000,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「皆の魔力の色が、少しずつ変わってきた。……面白い。観察のしがいがあるわ」",
           "eventCgId": "campaign_mage"
         }
       ]
@@ -10774,7 +11028,8 @@
         {
           "id": "node_01",
           "speaker": "エルミナ",
-          "text": "魔法使いの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_mage",
+          "text": "「皆の魔力の色が、少しずつ変わってきた。……面白い。観察のしがいがあるわ」",
           "eventCgId": "campaign_mage"
         }
       ]
@@ -10801,7 +11056,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「巣穴の皆様の怪我が、だいぶ癒えてきました。回復魔法の調子も上々です。……神に感謝を」",
           "eventCgId": "sister_adult"
         }
       ]
@@ -10828,7 +11084,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「巣穴の皆様の怪我が、だいぶ癒えてきました。回復魔法の調子も上々です。……神に感謝を」",
           "eventCgId": "sister_adult"
         }
       ]
@@ -10855,7 +11112,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「防御結界の展開、成功です！　……ふふ、私にも守れるものがあるのですね」",
           "eventCgId": "sister_adult"
         }
       ]
@@ -10882,7 +11140,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「防御結界の展開、成功です！　……ふふ、私にも守れるものがあるのですね」",
           "eventCgId": "sister_adult"
         }
       ]
@@ -10909,7 +11168,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「巣穴の片隅に、小さな祈りの場所を作りました。……誰でも、静かに座れる場所です」",
           "eventCgId": "sister_adult"
         }
       ]
@@ -10936,7 +11196,8 @@
         {
           "id": "node_01",
           "speaker": "セレス",
-          "text": "シスターの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "sister_adult",
+          "text": "「巣穴の片隅に、小さな祈りの場所を作りました。……誰でも、静かに座れる場所です」",
           "eventCgId": "sister_adult"
         }
       ]
@@ -10963,8 +11224,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動A・対話がZE最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「城の見取り図、頭に入ってるよ。抜け道も、警備の巡回も。……情報は命より重い、ってね」",
+          "eventCgId": "campaign_knight"
         }
       ]
     },
@@ -10990,8 +11252,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動A・対話がKAI最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「城の見取り図、頭に入ってるよ。抜け道も、警備の巡回も。……情報は命より重い、ってね」",
+          "eventCgId": "campaign_knight"
         }
       ]
     },
@@ -11017,8 +11280,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動B・訓練がZE最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「皆、気配の消し方が上手くなった。……教えた私が言うのもなんだけど、ちょっと怖いくらい」",
+          "eventCgId": "campaign_knight"
         }
       ]
     },
@@ -11044,8 +11308,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動B・訓練がKAI最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「皆、気配の消し方が上手くなった。……教えた私が言うのもなんだけど、ちょっと怖いくらい」",
+          "eventCgId": "campaign_knight"
         }
       ]
     },
@@ -11071,8 +11336,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動C・生活支援がZE最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「巣穴の噂話、だいぶ集まったよ。……情報網って、どこでも作れるもんだね」",
+          "eventCgId": "campaign_knight"
         }
       ]
     },
@@ -11098,8 +11364,9 @@
         {
           "id": "node_01",
           "speaker": "シルヴィ",
-          "text": "シーフの行動C・生活支援がKAI最大状態に応じて進行した。",
-          "eventCgId": "campaign_thief"
+          "speakerImageId": "campaign_knight",
+          "text": "「巣穴の噂話、だいぶ集まったよ。……情報網って、どこでも作れるもんだね」",
+          "eventCgId": "campaign_knight"
         }
       ]
     },
@@ -11125,7 +11392,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「巣穴の動線を改善しました。食事の運搬が三割速くなります。……ふふ、城の台所仕込みです」",
           "eventCgId": "campaign_maid"
         }
       ]
@@ -11152,7 +11420,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「巣穴の動線を改善しました。食事の運搬が三割速くなります。……ふふ、城の台所仕込みです」",
           "eventCgId": "campaign_maid"
         }
       ]
@@ -11179,7 +11448,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「皆様、動きに無駄がなくなりました。……お世話のしがいがありますね」",
           "eventCgId": "campaign_maid"
         }
       ]
@@ -11206,7 +11476,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「皆様、動きに無駄がなくなりました。……お世話のしがいがありますね」",
           "eventCgId": "campaign_maid"
         }
       ]
@@ -11233,7 +11504,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「巣穴の皆様の好みを覚えました。お茶の濃さ、食事の量。……お世話係として、当然のことです」",
           "eventCgId": "campaign_maid"
         }
       ]
@@ -11260,7 +11532,8 @@
         {
           "id": "node_01",
           "speaker": "メイファ",
-          "text": "メイドの行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_maid",
+          "text": "「巣穴の皆様の好みを覚えました。お茶の濃さ、食事の量。……お世話係として、当然のことです」",
           "eventCgId": "campaign_maid"
         }
       ]
@@ -11287,7 +11560,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「巣穴の規律は悪くない。訓練の成果も出ている。……ふむ、敵ながら見事な統率だ」",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -11314,7 +11588,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「巣穴の規律は悪くない。訓練の成果も出ている。……ふむ、敵ながら見事な統率だ」",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -11341,7 +11616,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「良い動きだ。……最初に戦った頃とは別人のようだな。……成長を認めるのは、敵でも嬉しいものだ」",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -11368,7 +11644,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「良い動きだ。……最初に戦った頃とは別人のようだな。……成長を認めるのは、敵でも嬉しいものだ」",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -11395,7 +11672,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「巣穴の子どもゴブリンに剣術ごっこをせがまれた。……ふ、悪い気はしなかった」",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -11422,7 +11700,8 @@
         {
           "id": "node_01",
           "speaker": "アーディス",
-          "text": "騎士の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_knight",
+          "text": "「巣穴の子どもゴブリンに剣術ごっこをせがまれた。……ふ、悪い気はしなかった」",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -11449,7 +11728,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動A・対話がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「巣穴の皆様は、思っていたよりずっと温かい。……国の外にも、国は作れるのですね」",
           "eventCgId": "campaign_princess"
         }
       ]
@@ -11476,7 +11756,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動A・対話がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「巣穴の皆様は、思っていたよりずっと温かい。……国の外にも、国は作れるのですね」",
           "eventCgId": "campaign_princess"
         }
       ]
@@ -11503,7 +11784,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動B・訓練がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「皆様の連携、見事でした。……王国の騎士団にも、引けを取りません」",
           "eventCgId": "campaign_princess"
         }
       ]
@@ -11530,7 +11812,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動B・訓練がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「皆様の連携、見事でした。……王国の騎士団にも、引けを取りません」",
           "eventCgId": "campaign_princess"
         }
       ]
@@ -11557,7 +11840,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動C・生活支援がZE最大状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「巣穴の皆様と食卓を囲むのが、楽しみになりました。……身分を超えた食卓、悪くありません」",
           "eventCgId": "campaign_princess"
         }
       ]
@@ -11584,7 +11868,8 @@
         {
           "id": "node_01",
           "speaker": "リーリア",
-          "text": "お姫様の行動C・生活支援がKAI最大状態に応じて進行した。",
+          "speakerImageId": "campaign_princess",
+          "text": "「巣穴の皆様と食卓を囲むのが、楽しみになりました。……身分を超えた食卓、悪くありません」",
           "eventCgId": "campaign_princess"
         }
       ]
@@ -11595,9 +11880,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "街の魔法使い見習いと出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「結界の向こうに、ゴブリンさんの巣穴があるって本当？　ねえ、あたしに見せて！　……ダメって言っても、ついて行くけどね！」",
+          "eventCgId": "campaign_mage_apprentice"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "ルルナと対峙した。戦闘が始まる。",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
@@ -11608,9 +11901,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "街娘１と出会った。巣穴に加わることになった。",
+          "id": "node_01",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult",
+          "text": "「その薬草籠……あら、巣穴の近くに生える種類ばかり。……少し、お話を聞かせてもらえますか」",
+          "eventCgId": "town_adult"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "town_adult",
+          "text": "サラと対峙した。戦闘が始まる。",
           "eventCgId": "town_adult"
         }
       ]
@@ -11621,9 +11922,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "冒険者と出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「街道でゴブリン退治の依頼が出てるんだ。……でもあんたたち、他のゴブリンと目が違う。……どういうことだ？」",
+          "eventCgId": "apprentice_adventurer_adult"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "カノンと対峙した。戦闘が始まる。",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
@@ -11634,9 +11943,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "剣士と出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……剣を向けたくない相手もいる。……だが、砦を守るのが私の役目だ。……来い」",
+          "eventCgId": "adventurer_adult"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "adventurer_adult",
+          "text": "レイラと対峙した。戦闘が始まる。",
           "eventCgId": "adventurer_adult"
         }
       ]
@@ -11647,9 +11964,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "シスターと出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult",
+          "text": "「礼拝堂の結界が破られる日が来るとは……。……分かりました。私の祈りが届くか、試させてください」",
+          "eventCgId": "sister_adult"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "sister_adult",
+          "text": "セレスと対峙した。戦闘が始まる。",
           "eventCgId": "sister_adult"
         }
       ]
@@ -11660,9 +11985,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "魔術師と出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage",
+          "text": "「古代の扉を開けたいのでしょう？　……ふふ、その鍵は私の中にある。欲しければ、奪ってみせて」",
+          "eventCgId": "campaign_mage"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "campaign_mage",
+          "text": "エルミナと対峙した。戦闘が始まる。",
           "eventCgId": "campaign_mage"
         }
       ]
@@ -11673,9 +12006,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "騎士と出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「街道の関門は私が守る。……最弱と侮るな、ではないな。お前たちは、もう最弱ではない」",
+          "eventCgId": "campaign_knight"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "campaign_knight",
+          "text": "アーディスと対峙した。戦闘が始まる。",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -11686,9 +12027,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "城のメイドと出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid",
+          "text": "「城への納品の途中です。……通していただけませんか？　……あら、そうはいかない、ですか」",
+          "eventCgId": "campaign_maid"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "campaign_maid",
+          "text": "メイファと対峙した。戦闘が始まる。",
           "eventCgId": "campaign_maid"
         }
       ]
@@ -11699,9 +12048,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "近衛騎士と出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_knight",
+          "text": "「城の裏口の巡回中っと。……おや、珍しい侵入者。姫様に報告する前に、少し遊んでいこうかな」",
+          "eventCgId": "campaign_knight"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "campaign_knight",
+          "text": "シルヴィと対峙した。戦闘が始まる。",
           "eventCgId": "campaign_knight"
         }
       ]
@@ -11712,9 +12069,17 @@
       "type": "scenario",
       "nodes": [
         {
-          "id": "opening",
-          "speaker": "案内",
-          "text": "姫と出会った。部隊の準備を確かめ、戦いに挑もう。",
+          "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「城の庭に、ゴブリンの王が来たという噂は本当でしたか。……わたくしは逃げません。お話を聞きましょう」",
+          "eventCgId": "campaign_princess"
+        },
+        {
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "campaign_princess",
+          "text": "リーリアと対峙した。戦闘が始まる。",
           "eventCgId": "campaign_princess"
         }
       ]
@@ -11726,16 +12091,18 @@
       "characterId": "village_girl_02",
       "nodes": [
         {
-          "id": "arrival",
-          "speaker": "探索報告",
-          "text": "村娘２を伴って、探索隊が巣穴に帰還しました。",
+          "id": "node_01",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02",
+          "text": "「ミナ！　無事だったのね……。……私はリタ。妹と一緒なら、ここで生きていけます」",
           "eventCgId": "village_adult_02"
         },
         {
-          "id": "next_step",
-          "speaker": "案内",
-          "text": "村娘２が巣穴に加わりました。街への道が開きます。",
-          "eventCgId": "village_adult_02"
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "goblin_hideout_dark",
+          "text": "リタが巣穴に加わった。街への道が開かれる。",
+          "eventCgId": "goblin_hideout_dark"
         }
       ],
       "effects": {}
@@ -11747,16 +12114,18 @@
       "characterId": "town_girl_02",
       "nodes": [
         {
-          "id": "arrival",
-          "speaker": "探索報告",
-          "text": "街娘２を伴って、探索隊が巣穴に帰還しました。",
+          "id": "node_01",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02",
+          "text": "「はじめまして！　仕立て屋のティアだよ。……ここ、服がボロボロの子ばっかりじゃん。あたしが直してあげる！」",
           "eventCgId": "campaign_town_02"
         },
         {
-          "id": "next_step",
-          "speaker": "案内",
-          "text": "街娘２が巣穴に加わりました。冒険者の街道を探索できます。",
-          "eventCgId": "campaign_town_02"
+          "id": "node_02",
+          "speaker": "システム",
+          "speakerImageId": "goblin_hideout_dark",
+          "text": "ティアが巣穴に加わった。冒険者の街道を探索できるようになった。",
+          "eventCgId": "goblin_hideout_dark"
         }
       ],
       "effects": {}
