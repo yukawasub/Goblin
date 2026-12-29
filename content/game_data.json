@@ -177,39 +177,39 @@
     },
     {
       "id": "character_01",
-      "displayName": "キャラクター仮画像",
+      "displayName": "ゴブリン戦士",
       "type": "character",
-      "path": "assets/placeholders/generated/character_01.png",
+      "path": "assets/units/goblin_warrior.png",
       "width": 512,
       "height": 512,
-      "alt": "CHARACTER 01 PLACEHOLDER"
+      "alt": "革鎧と斧を装備したゴブリン戦士"
     },
     {
       "id": "map_01",
-      "displayName": "ワールドマップ仮画像",
+      "displayName": "ワールドマップ",
       "type": "map",
-      "path": "assets/placeholders/generated/map_01.png",
+      "path": "assets/generated/backgrounds/layout_refresh/world_map_human_kingdom.png",
       "width": 1280,
       "height": 720,
-      "alt": "MAP 01 PLACEHOLDER"
+      "alt": "人間王国の地図"
     },
     {
       "id": "event_cg_01",
-      "displayName": "イベントCG仮画像",
+      "displayName": "イベントCG・目覚め",
       "type": "event_cg",
-      "path": "assets/placeholders/generated/event_cg_01.png",
-      "width": 768,
-      "height": 768,
-      "alt": "EVENT CG 01 PLACEHOLDER"
+      "path": "assets/generated/event_cg/event_intro.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "森で目覚めるゴブリン"
     },
     {
       "id": "cutin_01",
-      "displayName": "カットイン仮画像",
+      "displayName": "カットイン・騎士",
       "type": "cutin",
-      "path": "assets/placeholders/generated/cutin_01.png",
+      "path": "assets/generated/event_cg/event_tutorial_knight.png",
       "width": 1280,
       "height": 360,
-      "alt": "CUTIN 01 PLACEHOLDER"
+      "alt": "騎士のカットイン"
     },
     {
       "id": "adventurer_adult",
@@ -714,6 +714,33 @@
       "width": 1672,
       "height": 941,
       "alt": "城下町・探索進度3"
+    },
+    {
+      "id": "event_cg_intro",
+      "displayName": "冒頭CG・目覚め",
+      "type": "event_cg",
+      "path": "assets/generated/event_cg/event_intro.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "森で目覚めるゴブリンと遠くの城"
+    },
+    {
+      "id": "event_cg_tutorial_knight",
+      "displayName": "CG・騎士との遭遇",
+      "type": "event_cg",
+      "path": "assets/generated/event_cg/event_tutorial_knight.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "赤毛の騎士と退くゴブリンたち"
+    },
+    {
+      "id": "event_cg_ending",
+      "displayName": "エンディングCG・祝宴",
+      "type": "event_cg",
+      "path": "assets/generated/event_cg/event_ending.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "巣穴の祝宴と姫"
     }
   ],
   "characters": [
@@ -723,8 +750,8 @@
       "characterType": "recruitable_character",
       "imageId": "village_adult_frightened",
       "battleImageId": "village_adult_frightened",
-      "damagedBattleImageId": "village_adult_frightened",
-      "cutinImageId": "village_adult_frightened",
+      "damagedBattleImageId": "village_adult_damaged",
+      "cutinImageId": "village_adult_cutin",
       "level": 1,
       "stats": {
         "hp": 12,
@@ -872,8 +899,8 @@
       "presentation": {
         "standingImageId": "village_adult_frightened",
         "battleImageId": "village_adult_frightened",
-        "halfHpImageId": "village_adult_frightened",
-        "cutinImageId": "village_adult_frightened"
+        "halfHpImageId": "village_adult_damaged",
+        "cutinImageId": "village_adult_cutin"
       },
       "eventScenes": [
         {
@@ -5013,10 +5040,10 @@
       "id": "thief",
       "displayName": "シルヴィ（近衛騎士）",
       "characterType": "recruitable_character",
-      "imageId": "campaign_knight",
-      "battleImageId": "campaign_knight",
-      "damagedBattleImageId": "campaign_knight",
-      "cutinImageId": "campaign_knight",
+      "imageId": "campaign_thief",
+      "battleImageId": "campaign_thief",
+      "damagedBattleImageId": "campaign_thief",
+      "cutinImageId": "campaign_thief",
       "level": 12,
       "stats": {
         "hp": 145,
@@ -5162,10 +5189,10 @@
         "repeatPolicy": "repeatable"
       },
       "presentation": {
-        "standingImageId": "campaign_knight",
-        "battleImageId": "campaign_knight",
-        "halfHpImageId": "campaign_knight",
-        "cutinImageId": "campaign_knight"
+        "standingImageId": "campaign_thief",
+        "battleImageId": "campaign_thief",
+        "halfHpImageId": "campaign_thief",
+        "cutinImageId": "campaign_thief"
       },
       "eventScenes": [
         {
@@ -9217,14 +9244,14 @@
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
           "text": "「ゴブリン風情が、よくぞここまで……。だが、王国の剣はこんなところで折れはしない！」",
-          "eventCgId": "campaign_knight"
+          "eventCgId": "event_cg_tutorial_knight"
         },
         {
           "id": "node_02",
           "speaker": "システム",
-          "speakerImageId": "goblin_warrior",
+          "speakerImageId": "event_cg_tutorial_knight",
           "text": "騎士アーディスの反撃に、部隊は壊滅寸前まで追い込まれた。――だが、生き延びた。この敗北を、糧にしよう。",
-          "eventCgId": "goblin_warrior"
+          "eventCgId": "event_cg_tutorial_knight"
         }
       ]
     },
@@ -9425,9 +9452,9 @@
         {
           "id": "node_03",
           "speaker": "システム",
-          "speakerImageId": "goblin_hideout_dark",
+          "speakerImageId": "event_cg_ending",
           "text": "巣穴に集った仲間たちと共に、ゴブリンの治める新しい時代が幕を開けた。―― GOBLIN DOMINION 達成",
-          "eventCgId": "goblin_hideout_dark"
+          "eventCgId": "event_cg_ending"
         }
       ]
     },
@@ -9453,9 +9480,9 @@
         {
           "id": "node_03",
           "speaker": "システム",
-          "speakerImageId": "goblin_hideout_dark",
+          "speakerImageId": "event_cg_ending",
           "text": "全員の心を掴んだ真の支配者として、その名は語り継がれるだろう。―― 完全制覇エンディング",
-          "eventCgId": "goblin_hideout_dark"
+          "eventCgId": "event_cg_ending"
         }
       ]
     },
@@ -12697,7 +12724,7 @@
     {
       "id": "ability_barrier_break",
       "displayName": "結界破り",
-      "imageId": "character_01",
+      "imageId": "goblin_warrior",
       "description": "礼拝堂の結界を破る特殊能力。",
       "effect": {
         "type": "stage_unlock",
@@ -12707,7 +12734,7 @@
     {
       "id": "ability_hacking",
       "displayName": "開錠",
-      "imageId": "character_01",
+      "imageId": "goblin_warrior",
       "description": "城下町の警備機構を突破する特殊能力。",
       "effect": {
         "type": "stage_unlock",
@@ -12720,7 +12747,7 @@
       "id": "goblin_normal",
       "displayName": "通常ゴブリン",
       "unitType": "normal",
-      "imageId": "character_01",
+      "imageId": "goblin_warrior",
       "hpPerGoblin": 5,
       "attackPerGoblin": 2,
       "abilityIds": []
@@ -12729,7 +12756,7 @@
       "id": "goblin_barrier_breaker",
       "displayName": "結界破りゴブリン",
       "unitType": "special",
-      "imageId": "character_01",
+      "imageId": "goblin_warrior",
       "hpPerGoblin": 6,
       "attackPerGoblin": 3,
       "abilityIds": [
@@ -12740,7 +12767,7 @@
       "id": "goblin_hacker",
       "displayName": "開錠ゴブリン",
       "unitType": "special",
-      "imageId": "character_01",
+      "imageId": "goblin_warrior",
       "hpPerGoblin": 6,
       "attackPerGoblin": 3,
       "abilityIds": [
