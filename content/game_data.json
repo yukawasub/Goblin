@@ -276,7 +276,7 @@
     },
     {
       "id": "apprentice_adventurer_adult",
-      "displayName": "成人冒険者見習い・立ち絵",
+      "displayName": "成人カノン・立ち絵",
       "type": "character",
       "path": "assets/generated/characters/apprentice_adventurer_adult.png",
       "width": 1024,
@@ -294,7 +294,7 @@
     },
     {
       "id": "village_adult_02",
-      "displayName": "成人村娘2・立ち絵",
+      "displayName": "成人リタ・立ち絵",
       "type": "character",
       "path": "assets/generated/characters/village_adult_02.png",
       "width": 1024,
@@ -564,7 +564,7 @@
     },
     {
       "id": "campaign_village_03",
-      "displayName": "村娘3",
+      "displayName": "ノノ",
       "type": "character",
       "path": "assets/generated/characters/campaign/village_03.png",
       "width": 1024,
@@ -573,7 +573,7 @@
     },
     {
       "id": "campaign_mage_apprentice",
-      "displayName": "魔法使い見習い",
+      "displayName": "ルルナ",
       "type": "character",
       "path": "assets/generated/characters/campaign/mage_apprentice.png",
       "width": 1024,
@@ -582,7 +582,7 @@
     },
     {
       "id": "campaign_town_02",
-      "displayName": "街娘2",
+      "displayName": "ティア",
       "type": "character",
       "path": "assets/generated/characters/campaign/town_02.png",
       "width": 1024,
@@ -591,7 +591,7 @@
     },
     {
       "id": "campaign_tavern_hostess",
-      "displayName": "酒場の看板娘",
+      "displayName": "ベル",
       "type": "character",
       "path": "assets/generated/characters/campaign/tavern_hostess.png",
       "width": 1024,
@@ -654,7 +654,7 @@
     },
     {
       "id": "campaign_princess",
-      "displayName": "お姫様",
+      "displayName": "リーリア",
       "type": "character",
       "path": "assets/generated/characters/campaign/princess.png",
       "width": 1024,
@@ -719,7 +719,7 @@
   "characters": [
     {
       "id": "village_girl_01",
-      "displayName": "村娘１",
+      "displayName": "ミナ（村娘）",
       "characterType": "recruitable_character",
       "imageId": "village_adult_frightened",
       "battleImageId": "village_adult_frightened",
@@ -879,11 +879,11 @@
         {
           "id": "scene_room_village_girl_01_action_a_default",
           "eventId": "room_village_girl_01_action_a_default",
-          "displayName": "村娘１・行動A・対話・通常",
+          "displayName": "ミナ・行動A・対話・通常",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動A・対話が通常状態に応じて進行した。"
             }
@@ -892,11 +892,11 @@
         {
           "id": "scene_room_village_girl_01_action_a_zemax",
           "eventId": "room_village_girl_01_action_a_zemax",
-          "displayName": "村娘１・行動A・対話・ZE最大",
+          "displayName": "ミナ・行動A・対話・ZE最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -905,11 +905,11 @@
         {
           "id": "scene_room_village_girl_01_action_a_kaimax",
           "eventId": "room_village_girl_01_action_a_kaimax",
-          "displayName": "村娘１・行動A・対話・KAI最大",
+          "displayName": "ミナ・行動A・対話・KAI最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -918,11 +918,11 @@
         {
           "id": "scene_room_village_girl_01_action_b_default",
           "eventId": "room_village_girl_01_action_b_default",
-          "displayName": "村娘１・行動B・訓練・通常",
+          "displayName": "ミナ・行動B・訓練・通常",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動B・訓練が通常状態に応じて進行した。"
             }
@@ -931,11 +931,11 @@
         {
           "id": "scene_room_village_girl_01_action_b_zemax",
           "eventId": "room_village_girl_01_action_b_zemax",
-          "displayName": "村娘１・行動B・訓練・ZE最大",
+          "displayName": "ミナ・行動B・訓練・ZE最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -944,11 +944,11 @@
         {
           "id": "scene_room_village_girl_01_action_b_kaimax",
           "eventId": "room_village_girl_01_action_b_kaimax",
-          "displayName": "村娘１・行動B・訓練・KAI最大",
+          "displayName": "ミナ・行動B・訓練・KAI最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -957,11 +957,11 @@
         {
           "id": "scene_room_village_girl_01_action_c_default",
           "eventId": "room_village_girl_01_action_c_default",
-          "displayName": "村娘１・行動C・生活支援・通常",
+          "displayName": "ミナ・行動C・生活支援・通常",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -970,11 +970,11 @@
         {
           "id": "scene_room_village_girl_01_action_c_zemax",
           "eventId": "room_village_girl_01_action_c_zemax",
-          "displayName": "村娘１・行動C・生活支援・ZE最大",
+          "displayName": "ミナ・行動C・生活支援・ZE最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -983,11 +983,11 @@
         {
           "id": "scene_room_village_girl_01_action_c_kaimax",
           "eventId": "room_village_girl_01_action_c_kaimax",
-          "displayName": "村娘１・行動C・生活支援・KAI最大",
+          "displayName": "ミナ・行動C・生活支援・KAI最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -996,11 +996,11 @@
         {
           "id": "scene_hara_max_village_girl_01",
           "eventId": "hara_max_village_girl_01",
-          "displayName": "村娘１・HARA MAXイベント",
+          "displayName": "ミナ・HARA MAXイベント",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1のHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -1009,11 +1009,11 @@
         {
           "id": "scene_room_village_girl_01_action_a_ze_max",
           "eventId": "room_village_girl_01_action_a_ze_max",
-          "displayName": "村娘１・行動A・対話・ZE最大",
+          "displayName": "ミナ・行動A・対話・ZE最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -1022,11 +1022,11 @@
         {
           "id": "scene_room_village_girl_01_action_a_kai_max",
           "eventId": "room_village_girl_01_action_a_kai_max",
-          "displayName": "村娘１・行動A・対話・KAI最大",
+          "displayName": "ミナ・行動A・対話・KAI最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -1035,11 +1035,11 @@
         {
           "id": "scene_room_village_girl_01_action_b_ze_max",
           "eventId": "room_village_girl_01_action_b_ze_max",
-          "displayName": "村娘１・行動B・訓練・ZE最大",
+          "displayName": "ミナ・行動B・訓練・ZE最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -1048,11 +1048,11 @@
         {
           "id": "scene_room_village_girl_01_action_b_kai_max",
           "eventId": "room_village_girl_01_action_b_kai_max",
-          "displayName": "村娘１・行動B・訓練・KAI最大",
+          "displayName": "ミナ・行動B・訓練・KAI最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -1061,11 +1061,11 @@
         {
           "id": "scene_room_village_girl_01_action_c_ze_max",
           "eventId": "room_village_girl_01_action_c_ze_max",
-          "displayName": "村娘１・行動C・生活支援・ZE最大",
+          "displayName": "ミナ・行動C・生活支援・ZE最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -1074,11 +1074,11 @@
         {
           "id": "scene_room_village_girl_01_action_c_kai_max",
           "eventId": "room_village_girl_01_action_c_kai_max",
-          "displayName": "村娘１・行動C・生活支援・KAI最大",
+          "displayName": "ミナ・行動C・生活支援・KAI最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
-              "speaker": "村娘１",
+              "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "村娘1の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -1095,7 +1095,7 @@
     },
     {
       "id": "village_girl_02",
-      "displayName": "村娘２",
+      "displayName": "リタ（村娘）",
       "characterType": "recruitable_character",
       "imageId": "village_adult_02",
       "battleImageId": "village_adult_02",
@@ -1255,11 +1255,11 @@
         {
           "id": "scene_room_village_girl_02_action_a_default",
           "eventId": "room_village_girl_02_action_a_default",
-          "displayName": "村娘２・行動A・対話・通常",
+          "displayName": "リタ・行動A・対話・通常",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動A・対話が通常状態に応じて進行した。"
             }
@@ -1268,11 +1268,11 @@
         {
           "id": "scene_room_village_girl_02_action_a_zemax",
           "eventId": "room_village_girl_02_action_a_zemax",
-          "displayName": "村娘２・行動A・対話・ZE最大",
+          "displayName": "リタ・行動A・対話・ZE最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -1281,11 +1281,11 @@
         {
           "id": "scene_room_village_girl_02_action_a_kaimax",
           "eventId": "room_village_girl_02_action_a_kaimax",
-          "displayName": "村娘２・行動A・対話・KAI最大",
+          "displayName": "リタ・行動A・対話・KAI最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -1294,11 +1294,11 @@
         {
           "id": "scene_room_village_girl_02_action_b_default",
           "eventId": "room_village_girl_02_action_b_default",
-          "displayName": "村娘２・行動B・訓練・通常",
+          "displayName": "リタ・行動B・訓練・通常",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動B・訓練が通常状態に応じて進行した。"
             }
@@ -1307,11 +1307,11 @@
         {
           "id": "scene_room_village_girl_02_action_b_zemax",
           "eventId": "room_village_girl_02_action_b_zemax",
-          "displayName": "村娘２・行動B・訓練・ZE最大",
+          "displayName": "リタ・行動B・訓練・ZE最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -1320,11 +1320,11 @@
         {
           "id": "scene_room_village_girl_02_action_b_kaimax",
           "eventId": "room_village_girl_02_action_b_kaimax",
-          "displayName": "村娘２・行動B・訓練・KAI最大",
+          "displayName": "リタ・行動B・訓練・KAI最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -1333,11 +1333,11 @@
         {
           "id": "scene_room_village_girl_02_action_c_default",
           "eventId": "room_village_girl_02_action_c_default",
-          "displayName": "村娘２・行動C・生活支援・通常",
+          "displayName": "リタ・行動C・生活支援・通常",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -1346,11 +1346,11 @@
         {
           "id": "scene_room_village_girl_02_action_c_zemax",
           "eventId": "room_village_girl_02_action_c_zemax",
-          "displayName": "村娘２・行動C・生活支援・ZE最大",
+          "displayName": "リタ・行動C・生活支援・ZE最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -1359,11 +1359,11 @@
         {
           "id": "scene_room_village_girl_02_action_c_kaimax",
           "eventId": "room_village_girl_02_action_c_kaimax",
-          "displayName": "村娘２・行動C・生活支援・KAI最大",
+          "displayName": "リタ・行動C・生活支援・KAI最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -1372,11 +1372,11 @@
         {
           "id": "scene_hara_max_village_girl_02",
           "eventId": "hara_max_village_girl_02",
-          "displayName": "村娘２・HARA MAXイベント",
+          "displayName": "リタ・HARA MAXイベント",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2のHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -1385,11 +1385,11 @@
         {
           "id": "scene_room_village_girl_02_action_a_ze_max",
           "eventId": "room_village_girl_02_action_a_ze_max",
-          "displayName": "村娘２・行動A・対話・ZE最大",
+          "displayName": "リタ・行動A・対話・ZE最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -1398,11 +1398,11 @@
         {
           "id": "scene_room_village_girl_02_action_a_kai_max",
           "eventId": "room_village_girl_02_action_a_kai_max",
-          "displayName": "村娘２・行動A・対話・KAI最大",
+          "displayName": "リタ・行動A・対話・KAI最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -1411,11 +1411,11 @@
         {
           "id": "scene_room_village_girl_02_action_b_ze_max",
           "eventId": "room_village_girl_02_action_b_ze_max",
-          "displayName": "村娘２・行動B・訓練・ZE最大",
+          "displayName": "リタ・行動B・訓練・ZE最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -1424,11 +1424,11 @@
         {
           "id": "scene_room_village_girl_02_action_b_kai_max",
           "eventId": "room_village_girl_02_action_b_kai_max",
-          "displayName": "村娘２・行動B・訓練・KAI最大",
+          "displayName": "リタ・行動B・訓練・KAI最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -1437,11 +1437,11 @@
         {
           "id": "scene_room_village_girl_02_action_c_ze_max",
           "eventId": "room_village_girl_02_action_c_ze_max",
-          "displayName": "村娘２・行動C・生活支援・ZE最大",
+          "displayName": "リタ・行動C・生活支援・ZE最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -1450,11 +1450,11 @@
         {
           "id": "scene_room_village_girl_02_action_c_kai_max",
           "eventId": "room_village_girl_02_action_c_kai_max",
-          "displayName": "村娘２・行動C・生活支援・KAI最大",
+          "displayName": "リタ・行動C・生活支援・KAI最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
-              "speaker": "村娘２",
+              "speaker": "リタ",
               "speakerImageId": "village_adult_02",
               "text": "村娘2の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -1471,7 +1471,7 @@
     },
     {
       "id": "mage_apprentice",
-      "displayName": "街の魔法使い見習い",
+      "displayName": "ルルナ（魔法使い見習い）",
       "characterType": "recruitable_character",
       "imageId": "campaign_mage_apprentice",
       "battleImageId": "campaign_mage_apprentice",
@@ -1637,7 +1637,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_default",
           "eventId": "room_mage_apprentice_action_a_default",
-          "displayName": "街の魔法使い見習い・行動A・対話・通常",
+          "displayName": "ルルナ・行動A・対話・通常",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1650,7 +1650,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_zemax",
           "eventId": "room_mage_apprentice_action_a_zemax",
-          "displayName": "街の魔法使い見習い・行動A・対話・ZE最大",
+          "displayName": "ルルナ・行動A・対話・ZE最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1663,7 +1663,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_kaimax",
           "eventId": "room_mage_apprentice_action_a_kaimax",
-          "displayName": "街の魔法使い見習い・行動A・対話・KAI最大",
+          "displayName": "ルルナ・行動A・対話・KAI最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1676,7 +1676,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_default",
           "eventId": "room_mage_apprentice_action_b_default",
-          "displayName": "街の魔法使い見習い・行動B・訓練・通常",
+          "displayName": "ルルナ・行動B・訓練・通常",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1689,7 +1689,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_zemax",
           "eventId": "room_mage_apprentice_action_b_zemax",
-          "displayName": "街の魔法使い見習い・行動B・訓練・ZE最大",
+          "displayName": "ルルナ・行動B・訓練・ZE最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1702,7 +1702,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_kaimax",
           "eventId": "room_mage_apprentice_action_b_kaimax",
-          "displayName": "街の魔法使い見習い・行動B・訓練・KAI最大",
+          "displayName": "ルルナ・行動B・訓練・KAI最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1715,7 +1715,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_default",
           "eventId": "room_mage_apprentice_action_c_default",
-          "displayName": "街の魔法使い見習い・行動C・生活支援・通常",
+          "displayName": "ルルナ・行動C・生活支援・通常",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1728,7 +1728,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_zemax",
           "eventId": "room_mage_apprentice_action_c_zemax",
-          "displayName": "街の魔法使い見習い・行動C・生活支援・ZE最大",
+          "displayName": "ルルナ・行動C・生活支援・ZE最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1741,7 +1741,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_kaimax",
           "eventId": "room_mage_apprentice_action_c_kaimax",
-          "displayName": "街の魔法使い見習い・行動C・生活支援・KAI最大",
+          "displayName": "ルルナ・行動C・生活支援・KAI最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1754,7 +1754,7 @@
         {
           "id": "scene_hara_max_mage_apprentice",
           "eventId": "hara_max_mage_apprentice",
-          "displayName": "街の魔法使い見習い・HARA MAXイベント",
+          "displayName": "ルルナ・HARA MAXイベント",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1767,7 +1767,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_ze_max",
           "eventId": "room_mage_apprentice_action_a_ze_max",
-          "displayName": "街の魔法使い見習い・行動A・対話・ZE最大",
+          "displayName": "ルルナ・行動A・対話・ZE最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1780,7 +1780,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_kai_max",
           "eventId": "room_mage_apprentice_action_a_kai_max",
-          "displayName": "街の魔法使い見習い・行動A・対話・KAI最大",
+          "displayName": "ルルナ・行動A・対話・KAI最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1793,7 +1793,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_ze_max",
           "eventId": "room_mage_apprentice_action_b_ze_max",
-          "displayName": "街の魔法使い見習い・行動B・訓練・ZE最大",
+          "displayName": "ルルナ・行動B・訓練・ZE最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1806,7 +1806,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_kai_max",
           "eventId": "room_mage_apprentice_action_b_kai_max",
-          "displayName": "街の魔法使い見習い・行動B・訓練・KAI最大",
+          "displayName": "ルルナ・行動B・訓練・KAI最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1819,7 +1819,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_ze_max",
           "eventId": "room_mage_apprentice_action_c_ze_max",
-          "displayName": "街の魔法使い見習い・行動C・生活支援・ZE最大",
+          "displayName": "ルルナ・行動C・生活支援・ZE最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1832,7 +1832,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_kai_max",
           "eventId": "room_mage_apprentice_action_c_kai_max",
-          "displayName": "街の魔法使い見習い・行動C・生活支援・KAI最大",
+          "displayName": "ルルナ・行動C・生活支援・KAI最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1871,7 +1871,7 @@
     },
     {
       "id": "town_girl_01",
-      "displayName": "街娘１",
+      "displayName": "サラ（街娘）",
       "characterType": "recruitable_character",
       "imageId": "town_adult",
       "battleImageId": "town_adult",
@@ -2031,11 +2031,11 @@
         {
           "id": "scene_room_town_girl_01_action_a_default",
           "eventId": "room_town_girl_01_action_a_default",
-          "displayName": "街娘１・行動A・対話・通常",
+          "displayName": "サラ・行動A・対話・通常",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動A・対話が通常状態に応じて進行した。"
             }
@@ -2044,11 +2044,11 @@
         {
           "id": "scene_room_town_girl_01_action_a_zemax",
           "eventId": "room_town_girl_01_action_a_zemax",
-          "displayName": "街娘１・行動A・対話・ZE最大",
+          "displayName": "サラ・行動A・対話・ZE最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -2057,11 +2057,11 @@
         {
           "id": "scene_room_town_girl_01_action_a_kaimax",
           "eventId": "room_town_girl_01_action_a_kaimax",
-          "displayName": "街娘１・行動A・対話・KAI最大",
+          "displayName": "サラ・行動A・対話・KAI最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -2070,11 +2070,11 @@
         {
           "id": "scene_room_town_girl_01_action_b_default",
           "eventId": "room_town_girl_01_action_b_default",
-          "displayName": "街娘１・行動B・訓練・通常",
+          "displayName": "サラ・行動B・訓練・通常",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動B・訓練が通常状態に応じて進行した。"
             }
@@ -2083,11 +2083,11 @@
         {
           "id": "scene_room_town_girl_01_action_b_zemax",
           "eventId": "room_town_girl_01_action_b_zemax",
-          "displayName": "街娘１・行動B・訓練・ZE最大",
+          "displayName": "サラ・行動B・訓練・ZE最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -2096,11 +2096,11 @@
         {
           "id": "scene_room_town_girl_01_action_b_kaimax",
           "eventId": "room_town_girl_01_action_b_kaimax",
-          "displayName": "街娘１・行動B・訓練・KAI最大",
+          "displayName": "サラ・行動B・訓練・KAI最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -2109,11 +2109,11 @@
         {
           "id": "scene_room_town_girl_01_action_c_default",
           "eventId": "room_town_girl_01_action_c_default",
-          "displayName": "街娘１・行動C・生活支援・通常",
+          "displayName": "サラ・行動C・生活支援・通常",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -2122,11 +2122,11 @@
         {
           "id": "scene_room_town_girl_01_action_c_zemax",
           "eventId": "room_town_girl_01_action_c_zemax",
-          "displayName": "街娘１・行動C・生活支援・ZE最大",
+          "displayName": "サラ・行動C・生活支援・ZE最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -2135,11 +2135,11 @@
         {
           "id": "scene_room_town_girl_01_action_c_kaimax",
           "eventId": "room_town_girl_01_action_c_kaimax",
-          "displayName": "街娘１・行動C・生活支援・KAI最大",
+          "displayName": "サラ・行動C・生活支援・KAI最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -2148,11 +2148,11 @@
         {
           "id": "scene_hara_max_town_girl_01",
           "eventId": "hara_max_town_girl_01",
-          "displayName": "街娘１・HARA MAXイベント",
+          "displayName": "サラ・HARA MAXイベント",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1のHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -2161,11 +2161,11 @@
         {
           "id": "scene_room_town_girl_01_action_a_ze_max",
           "eventId": "room_town_girl_01_action_a_ze_max",
-          "displayName": "街娘１・行動A・対話・ZE最大",
+          "displayName": "サラ・行動A・対話・ZE最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -2174,11 +2174,11 @@
         {
           "id": "scene_room_town_girl_01_action_a_kai_max",
           "eventId": "room_town_girl_01_action_a_kai_max",
-          "displayName": "街娘１・行動A・対話・KAI最大",
+          "displayName": "サラ・行動A・対話・KAI最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -2187,11 +2187,11 @@
         {
           "id": "scene_room_town_girl_01_action_b_ze_max",
           "eventId": "room_town_girl_01_action_b_ze_max",
-          "displayName": "街娘１・行動B・訓練・ZE最大",
+          "displayName": "サラ・行動B・訓練・ZE最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -2200,11 +2200,11 @@
         {
           "id": "scene_room_town_girl_01_action_b_kai_max",
           "eventId": "room_town_girl_01_action_b_kai_max",
-          "displayName": "街娘１・行動B・訓練・KAI最大",
+          "displayName": "サラ・行動B・訓練・KAI最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -2213,11 +2213,11 @@
         {
           "id": "scene_room_town_girl_01_action_c_ze_max",
           "eventId": "room_town_girl_01_action_c_ze_max",
-          "displayName": "街娘１・行動C・生活支援・ZE最大",
+          "displayName": "サラ・行動C・生活支援・ZE最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -2226,11 +2226,11 @@
         {
           "id": "scene_room_town_girl_01_action_c_kai_max",
           "eventId": "room_town_girl_01_action_c_kai_max",
-          "displayName": "街娘１・行動C・生活支援・KAI最大",
+          "displayName": "サラ・行動C・生活支援・KAI最大",
           "eventImageId": "town_adult",
           "lines": [
             {
-              "speaker": "街娘１",
+              "speaker": "サラ",
               "speakerImageId": "town_adult",
               "text": "街娘1の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -2265,7 +2265,7 @@
     },
     {
       "id": "town_girl_02",
-      "displayName": "街娘２",
+      "displayName": "ティア（街娘）",
       "characterType": "recruitable_character",
       "imageId": "campaign_town_02",
       "battleImageId": "campaign_town_02",
@@ -2425,11 +2425,11 @@
         {
           "id": "scene_room_town_girl_02_action_a_default",
           "eventId": "room_town_girl_02_action_a_default",
-          "displayName": "街娘２・行動A・対話・通常",
+          "displayName": "ティア・行動A・対話・通常",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動A・対話が通常状態に応じて進行した。"
             }
@@ -2438,11 +2438,11 @@
         {
           "id": "scene_room_town_girl_02_action_a_zemax",
           "eventId": "room_town_girl_02_action_a_zemax",
-          "displayName": "街娘２・行動A・対話・ZE最大",
+          "displayName": "ティア・行動A・対話・ZE最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -2451,11 +2451,11 @@
         {
           "id": "scene_room_town_girl_02_action_a_kaimax",
           "eventId": "room_town_girl_02_action_a_kaimax",
-          "displayName": "街娘２・行動A・対話・KAI最大",
+          "displayName": "ティア・行動A・対話・KAI最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -2464,11 +2464,11 @@
         {
           "id": "scene_room_town_girl_02_action_b_default",
           "eventId": "room_town_girl_02_action_b_default",
-          "displayName": "街娘２・行動B・訓練・通常",
+          "displayName": "ティア・行動B・訓練・通常",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動B・訓練が通常状態に応じて進行した。"
             }
@@ -2477,11 +2477,11 @@
         {
           "id": "scene_room_town_girl_02_action_b_zemax",
           "eventId": "room_town_girl_02_action_b_zemax",
-          "displayName": "街娘２・行動B・訓練・ZE最大",
+          "displayName": "ティア・行動B・訓練・ZE最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -2490,11 +2490,11 @@
         {
           "id": "scene_room_town_girl_02_action_b_kaimax",
           "eventId": "room_town_girl_02_action_b_kaimax",
-          "displayName": "街娘２・行動B・訓練・KAI最大",
+          "displayName": "ティア・行動B・訓練・KAI最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -2503,11 +2503,11 @@
         {
           "id": "scene_room_town_girl_02_action_c_default",
           "eventId": "room_town_girl_02_action_c_default",
-          "displayName": "街娘２・行動C・生活支援・通常",
+          "displayName": "ティア・行動C・生活支援・通常",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -2516,11 +2516,11 @@
         {
           "id": "scene_room_town_girl_02_action_c_zemax",
           "eventId": "room_town_girl_02_action_c_zemax",
-          "displayName": "街娘２・行動C・生活支援・ZE最大",
+          "displayName": "ティア・行動C・生活支援・ZE最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -2529,11 +2529,11 @@
         {
           "id": "scene_room_town_girl_02_action_c_kaimax",
           "eventId": "room_town_girl_02_action_c_kaimax",
-          "displayName": "街娘２・行動C・生活支援・KAI最大",
+          "displayName": "ティア・行動C・生活支援・KAI最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -2542,11 +2542,11 @@
         {
           "id": "scene_hara_max_town_girl_02",
           "eventId": "hara_max_town_girl_02",
-          "displayName": "街娘２・HARA MAXイベント",
+          "displayName": "ティア・HARA MAXイベント",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2のHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -2555,11 +2555,11 @@
         {
           "id": "scene_room_town_girl_02_action_a_ze_max",
           "eventId": "room_town_girl_02_action_a_ze_max",
-          "displayName": "街娘２・行動A・対話・ZE最大",
+          "displayName": "ティア・行動A・対話・ZE最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -2568,11 +2568,11 @@
         {
           "id": "scene_room_town_girl_02_action_a_kai_max",
           "eventId": "room_town_girl_02_action_a_kai_max",
-          "displayName": "街娘２・行動A・対話・KAI最大",
+          "displayName": "ティア・行動A・対話・KAI最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -2581,11 +2581,11 @@
         {
           "id": "scene_room_town_girl_02_action_b_ze_max",
           "eventId": "room_town_girl_02_action_b_ze_max",
-          "displayName": "街娘２・行動B・訓練・ZE最大",
+          "displayName": "ティア・行動B・訓練・ZE最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -2594,11 +2594,11 @@
         {
           "id": "scene_room_town_girl_02_action_b_kai_max",
           "eventId": "room_town_girl_02_action_b_kai_max",
-          "displayName": "街娘２・行動B・訓練・KAI最大",
+          "displayName": "ティア・行動B・訓練・KAI最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -2607,11 +2607,11 @@
         {
           "id": "scene_room_town_girl_02_action_c_ze_max",
           "eventId": "room_town_girl_02_action_c_ze_max",
-          "displayName": "街娘２・行動C・生活支援・ZE最大",
+          "displayName": "ティア・行動C・生活支援・ZE最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -2620,11 +2620,11 @@
         {
           "id": "scene_room_town_girl_02_action_c_kai_max",
           "eventId": "room_town_girl_02_action_c_kai_max",
-          "displayName": "街娘２・行動C・生活支援・KAI最大",
+          "displayName": "ティア・行動C・生活支援・KAI最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
-              "speaker": "街娘２",
+              "speaker": "ティア",
               "speakerImageId": "campaign_town_02",
               "text": "街娘2の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -2641,7 +2641,7 @@
     },
     {
       "id": "adventurer_apprentice",
-      "displayName": "冒険者",
+      "displayName": "カノン（冒険者見習い）",
       "characterType": "recruitable_character",
       "imageId": "apprentice_adventurer_adult",
       "battleImageId": "apprentice_adventurer_adult",
@@ -2805,7 +2805,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動A・対話が通常状態に応じて進行した。"
             }
@@ -2818,7 +2818,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -2831,7 +2831,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -2844,7 +2844,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動B・訓練が通常状態に応じて進行した。"
             }
@@ -2857,7 +2857,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -2870,7 +2870,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -2883,7 +2883,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -2896,7 +2896,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -2909,7 +2909,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -2922,7 +2922,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いのHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -2935,7 +2935,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -2948,7 +2948,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -2961,7 +2961,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -2974,7 +2974,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -2987,7 +2987,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -3000,7 +3000,7 @@
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
-              "speaker": "冒険者",
+              "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult",
               "text": "冒険者見習いの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -3035,7 +3035,7 @@
     },
     {
       "id": "swordswoman",
-      "displayName": "剣士",
+      "displayName": "レイラ（剣士）",
       "characterType": "recruitable_character",
       "imageId": "adventurer_adult",
       "battleImageId": "adventurer_adult",
@@ -3199,7 +3199,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動A・対話が通常状態に応じて進行した。"
             }
@@ -3212,7 +3212,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -3225,7 +3225,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -3238,7 +3238,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動B・訓練が通常状態に応じて進行した。"
             }
@@ -3251,7 +3251,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -3264,7 +3264,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -3277,7 +3277,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -3290,7 +3290,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -3303,7 +3303,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -3316,7 +3316,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士のHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -3329,7 +3329,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -3342,7 +3342,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -3355,7 +3355,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -3368,7 +3368,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -3381,7 +3381,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -3394,7 +3394,7 @@
           "eventImageId": "adventurer_adult",
           "lines": [
             {
-              "speaker": "剣士",
+              "speaker": "レイラ",
               "speakerImageId": "adventurer_adult",
               "text": "剣士の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -3429,7 +3429,7 @@
     },
     {
       "id": "sister",
-      "displayName": "シスター",
+      "displayName": "セレス（シスター）",
       "characterType": "recruitable_character",
       "imageId": "sister_adult",
       "battleImageId": "sister_adult",
@@ -3593,7 +3593,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動A・対話が通常状態に応じて進行した。"
             }
@@ -3606,7 +3606,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -3619,7 +3619,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -3632,7 +3632,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動B・訓練が通常状態に応じて進行した。"
             }
@@ -3645,7 +3645,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -3658,7 +3658,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -3671,7 +3671,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -3684,7 +3684,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -3697,7 +3697,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -3710,7 +3710,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターのHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -3723,7 +3723,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -3736,7 +3736,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -3749,7 +3749,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -3762,7 +3762,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -3775,7 +3775,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -3788,7 +3788,7 @@
           "eventImageId": "sister_adult",
           "lines": [
             {
-              "speaker": "シスター",
+              "speaker": "セレス",
               "speakerImageId": "sister_adult",
               "text": "シスターの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -3823,7 +3823,7 @@
     },
     {
       "id": "mage",
-      "displayName": "魔術師",
+      "displayName": "エルミナ（魔術師）",
       "characterType": "recruitable_character",
       "imageId": "campaign_mage",
       "battleImageId": "campaign_mage",
@@ -3993,7 +3993,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動A・対話が通常状態に応じて進行した。"
             }
@@ -4006,7 +4006,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -4019,7 +4019,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -4032,7 +4032,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動B・訓練が通常状態に応じて進行した。"
             }
@@ -4045,7 +4045,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -4058,7 +4058,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -4071,7 +4071,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -4084,7 +4084,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -4097,7 +4097,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -4110,7 +4110,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いのHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -4123,7 +4123,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -4136,7 +4136,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -4149,7 +4149,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -4162,7 +4162,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -4175,7 +4175,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -4188,7 +4188,7 @@
           "eventImageId": "campaign_mage",
           "lines": [
             {
-              "speaker": "魔術師",
+              "speaker": "エルミナ",
               "speakerImageId": "campaign_mage",
               "text": "魔法使いの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -4223,7 +4223,7 @@
     },
     {
       "id": "knight",
-      "displayName": "騎士",
+      "displayName": "アーディス（騎士）",
       "characterType": "recruitable_character",
       "imageId": "campaign_knight",
       "battleImageId": "campaign_knight",
@@ -4387,7 +4387,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動A・対話が通常状態に応じて進行した。"
             }
@@ -4400,7 +4400,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -4413,7 +4413,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -4426,7 +4426,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動B・訓練が通常状態に応じて進行した。"
             }
@@ -4439,7 +4439,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -4452,7 +4452,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -4465,7 +4465,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -4478,7 +4478,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -4491,7 +4491,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -4504,7 +4504,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士のHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -4517,7 +4517,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -4530,7 +4530,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -4543,7 +4543,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -4556,7 +4556,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -4569,7 +4569,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -4582,7 +4582,7 @@
           "eventImageId": "campaign_knight",
           "lines": [
             {
-              "speaker": "騎士",
+              "speaker": "アーディス",
               "speakerImageId": "campaign_knight",
               "text": "騎士の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -4617,7 +4617,7 @@
     },
     {
       "id": "maid",
-      "displayName": "城のメイド",
+      "displayName": "メイファ（城のメイド）",
       "characterType": "recruitable_character",
       "imageId": "campaign_maid",
       "battleImageId": "campaign_maid",
@@ -4777,11 +4777,11 @@
         {
           "id": "scene_room_maid_action_a_default",
           "eventId": "room_maid_action_a_default",
-          "displayName": "城のメイド・行動A・対話・通常",
+          "displayName": "メイファ・行動A・対話・通常",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動A・対話が通常状態に応じて進行した。"
             }
@@ -4790,11 +4790,11 @@
         {
           "id": "scene_room_maid_action_a_zemax",
           "eventId": "room_maid_action_a_zemax",
-          "displayName": "城のメイド・行動A・対話・ZE最大",
+          "displayName": "メイファ・行動A・対話・ZE最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -4803,11 +4803,11 @@
         {
           "id": "scene_room_maid_action_a_kaimax",
           "eventId": "room_maid_action_a_kaimax",
-          "displayName": "城のメイド・行動A・対話・KAI最大",
+          "displayName": "メイファ・行動A・対話・KAI最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -4816,11 +4816,11 @@
         {
           "id": "scene_room_maid_action_b_default",
           "eventId": "room_maid_action_b_default",
-          "displayName": "城のメイド・行動B・訓練・通常",
+          "displayName": "メイファ・行動B・訓練・通常",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動B・訓練が通常状態に応じて進行した。"
             }
@@ -4829,11 +4829,11 @@
         {
           "id": "scene_room_maid_action_b_zemax",
           "eventId": "room_maid_action_b_zemax",
-          "displayName": "城のメイド・行動B・訓練・ZE最大",
+          "displayName": "メイファ・行動B・訓練・ZE最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -4842,11 +4842,11 @@
         {
           "id": "scene_room_maid_action_b_kaimax",
           "eventId": "room_maid_action_b_kaimax",
-          "displayName": "城のメイド・行動B・訓練・KAI最大",
+          "displayName": "メイファ・行動B・訓練・KAI最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -4855,11 +4855,11 @@
         {
           "id": "scene_room_maid_action_c_default",
           "eventId": "room_maid_action_c_default",
-          "displayName": "城のメイド・行動C・生活支援・通常",
+          "displayName": "メイファ・行動C・生活支援・通常",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -4868,11 +4868,11 @@
         {
           "id": "scene_room_maid_action_c_zemax",
           "eventId": "room_maid_action_c_zemax",
-          "displayName": "城のメイド・行動C・生活支援・ZE最大",
+          "displayName": "メイファ・行動C・生活支援・ZE最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -4881,11 +4881,11 @@
         {
           "id": "scene_room_maid_action_c_kaimax",
           "eventId": "room_maid_action_c_kaimax",
-          "displayName": "城のメイド・行動C・生活支援・KAI最大",
+          "displayName": "メイファ・行動C・生活支援・KAI最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -4894,11 +4894,11 @@
         {
           "id": "scene_hara_max_maid",
           "eventId": "hara_max_maid",
-          "displayName": "城のメイド・HARA MAXイベント",
+          "displayName": "メイファ・HARA MAXイベント",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドのHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -4907,11 +4907,11 @@
         {
           "id": "scene_room_maid_action_a_ze_max",
           "eventId": "room_maid_action_a_ze_max",
-          "displayName": "城のメイド・行動A・対話・ZE最大",
+          "displayName": "メイファ・行動A・対話・ZE最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -4920,11 +4920,11 @@
         {
           "id": "scene_room_maid_action_a_kai_max",
           "eventId": "room_maid_action_a_kai_max",
-          "displayName": "城のメイド・行動A・対話・KAI最大",
+          "displayName": "メイファ・行動A・対話・KAI最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -4933,11 +4933,11 @@
         {
           "id": "scene_room_maid_action_b_ze_max",
           "eventId": "room_maid_action_b_ze_max",
-          "displayName": "城のメイド・行動B・訓練・ZE最大",
+          "displayName": "メイファ・行動B・訓練・ZE最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -4946,11 +4946,11 @@
         {
           "id": "scene_room_maid_action_b_kai_max",
           "eventId": "room_maid_action_b_kai_max",
-          "displayName": "城のメイド・行動B・訓練・KAI最大",
+          "displayName": "メイファ・行動B・訓練・KAI最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -4959,11 +4959,11 @@
         {
           "id": "scene_room_maid_action_c_ze_max",
           "eventId": "room_maid_action_c_ze_max",
-          "displayName": "城のメイド・行動C・生活支援・ZE最大",
+          "displayName": "メイファ・行動C・生活支援・ZE最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -4972,11 +4972,11 @@
         {
           "id": "scene_room_maid_action_c_kai_max",
           "eventId": "room_maid_action_c_kai_max",
-          "displayName": "城のメイド・行動C・生活支援・KAI最大",
+          "displayName": "メイファ・行動C・生活支援・KAI最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
-              "speaker": "城のメイド",
+              "speaker": "メイファ",
               "speakerImageId": "campaign_maid",
               "text": "メイドの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -5011,7 +5011,7 @@
     },
     {
       "id": "thief",
-      "displayName": "近衛騎士",
+      "displayName": "シルヴィ（近衛騎士）",
       "characterType": "recruitable_character",
       "imageId": "campaign_knight",
       "battleImageId": "campaign_knight",
@@ -5171,11 +5171,11 @@
         {
           "id": "scene_room_thief_action_a_default",
           "eventId": "room_thief_action_a_default",
-          "displayName": "近衛騎士・行動A・対話・通常",
+          "displayName": "シルヴィ・行動A・対話・通常",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動A・対話が通常状態に応じて進行した。"
             }
@@ -5184,11 +5184,11 @@
         {
           "id": "scene_room_thief_action_a_zemax",
           "eventId": "room_thief_action_a_zemax",
-          "displayName": "近衛騎士・行動A・対話・ZE最大",
+          "displayName": "シルヴィ・行動A・対話・ZE最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -5197,11 +5197,11 @@
         {
           "id": "scene_room_thief_action_a_kaimax",
           "eventId": "room_thief_action_a_kaimax",
-          "displayName": "近衛騎士・行動A・対話・KAI最大",
+          "displayName": "シルヴィ・行動A・対話・KAI最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -5210,11 +5210,11 @@
         {
           "id": "scene_room_thief_action_b_default",
           "eventId": "room_thief_action_b_default",
-          "displayName": "近衛騎士・行動B・訓練・通常",
+          "displayName": "シルヴィ・行動B・訓練・通常",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動B・訓練が通常状態に応じて進行した。"
             }
@@ -5223,11 +5223,11 @@
         {
           "id": "scene_room_thief_action_b_zemax",
           "eventId": "room_thief_action_b_zemax",
-          "displayName": "近衛騎士・行動B・訓練・ZE最大",
+          "displayName": "シルヴィ・行動B・訓練・ZE最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -5236,11 +5236,11 @@
         {
           "id": "scene_room_thief_action_b_kaimax",
           "eventId": "room_thief_action_b_kaimax",
-          "displayName": "近衛騎士・行動B・訓練・KAI最大",
+          "displayName": "シルヴィ・行動B・訓練・KAI最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -5249,11 +5249,11 @@
         {
           "id": "scene_room_thief_action_c_default",
           "eventId": "room_thief_action_c_default",
-          "displayName": "近衛騎士・行動C・生活支援・通常",
+          "displayName": "シルヴィ・行動C・生活支援・通常",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -5262,11 +5262,11 @@
         {
           "id": "scene_room_thief_action_c_zemax",
           "eventId": "room_thief_action_c_zemax",
-          "displayName": "近衛騎士・行動C・生活支援・ZE最大",
+          "displayName": "シルヴィ・行動C・生活支援・ZE最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -5275,11 +5275,11 @@
         {
           "id": "scene_room_thief_action_c_kaimax",
           "eventId": "room_thief_action_c_kaimax",
-          "displayName": "近衛騎士・行動C・生活支援・KAI最大",
+          "displayName": "シルヴィ・行動C・生活支援・KAI最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -5288,11 +5288,11 @@
         {
           "id": "scene_hara_max_thief",
           "eventId": "hara_max_thief",
-          "displayName": "近衛騎士・HARA MAXイベント",
+          "displayName": "シルヴィ・HARA MAXイベント",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフのHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -5301,11 +5301,11 @@
         {
           "id": "scene_room_thief_action_a_ze_max",
           "eventId": "room_thief_action_a_ze_max",
-          "displayName": "近衛騎士・行動A・対話・ZE最大",
+          "displayName": "シルヴィ・行動A・対話・ZE最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -5314,11 +5314,11 @@
         {
           "id": "scene_room_thief_action_a_kai_max",
           "eventId": "room_thief_action_a_kai_max",
-          "displayName": "近衛騎士・行動A・対話・KAI最大",
+          "displayName": "シルヴィ・行動A・対話・KAI最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -5327,11 +5327,11 @@
         {
           "id": "scene_room_thief_action_b_ze_max",
           "eventId": "room_thief_action_b_ze_max",
-          "displayName": "近衛騎士・行動B・訓練・ZE最大",
+          "displayName": "シルヴィ・行動B・訓練・ZE最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -5340,11 +5340,11 @@
         {
           "id": "scene_room_thief_action_b_kai_max",
           "eventId": "room_thief_action_b_kai_max",
-          "displayName": "近衛騎士・行動B・訓練・KAI最大",
+          "displayName": "シルヴィ・行動B・訓練・KAI最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -5353,11 +5353,11 @@
         {
           "id": "scene_room_thief_action_c_ze_max",
           "eventId": "room_thief_action_c_ze_max",
-          "displayName": "近衛騎士・行動C・生活支援・ZE最大",
+          "displayName": "シルヴィ・行動C・生活支援・ZE最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -5366,11 +5366,11 @@
         {
           "id": "scene_room_thief_action_c_kai_max",
           "eventId": "room_thief_action_c_kai_max",
-          "displayName": "近衛騎士・行動C・生活支援・KAI最大",
+          "displayName": "シルヴィ・行動C・生活支援・KAI最大",
           "eventImageId": "campaign_thief",
           "lines": [
             {
-              "speaker": "近衛騎士",
+              "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief",
               "text": "シーフの行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -5405,7 +5405,7 @@
     },
     {
       "id": "princess",
-      "displayName": "姫",
+      "displayName": "リーリア（姫）",
       "characterType": "recruitable_character",
       "imageId": "campaign_princess",
       "battleImageId": "campaign_princess",
@@ -5569,7 +5569,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動A・対話が通常状態に応じて進行した。"
             }
@@ -5582,7 +5582,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -5595,7 +5595,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -5608,7 +5608,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動B・訓練が通常状態に応じて進行した。"
             }
@@ -5621,7 +5621,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -5634,7 +5634,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -5647,7 +5647,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動C・生活支援が通常状態に応じて進行した。"
             }
@@ -5660,7 +5660,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -5673,7 +5673,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -5686,7 +5686,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様のHARA値が最大になり、Unit Generation Eventが発生した。"
             }
@@ -5699,7 +5699,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動A・対話がZE最大状態に応じて進行した。"
             }
@@ -5712,7 +5712,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動A・対話がKAI最大状態に応じて進行した。"
             }
@@ -5725,7 +5725,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動B・訓練がZE最大状態に応じて進行した。"
             }
@@ -5738,7 +5738,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動B・訓練がKAI最大状態に応じて進行した。"
             }
@@ -5751,7 +5751,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動C・生活支援がZE最大状態に応じて進行した。"
             }
@@ -5764,7 +5764,7 @@
           "eventImageId": "campaign_princess",
           "lines": [
             {
-              "speaker": "姫",
+              "speaker": "リーリア",
               "speakerImageId": "campaign_princess",
               "text": "お姫様の行動C・生活支援がKAI最大状態に応じて進行した。"
             }
@@ -5801,12 +5801,12 @@
   "events": [
     {
       "id": "room_village_girl_01_action_a_default",
-      "displayName": "村娘１・行動A・対話・通常",
+      "displayName": "ミナ・行動A・対話・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -5826,7 +5826,7 @@
     },
     {
       "id": "room_village_girl_01_action_a_zemax",
-      "displayName": "村娘１・行動A・対話・ZE最大",
+      "displayName": "ミナ・行動A・対話・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -5852,7 +5852,7 @@
     },
     {
       "id": "room_village_girl_01_action_a_kaimax",
-      "displayName": "村娘１・行動A・対話・KAI最大",
+      "displayName": "ミナ・行動A・対話・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -5878,12 +5878,12 @@
     },
     {
       "id": "room_village_girl_01_action_b_default",
-      "displayName": "村娘１・行動B・訓練・通常",
+      "displayName": "ミナ・行動B・訓練・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -5903,7 +5903,7 @@
     },
     {
       "id": "room_village_girl_01_action_b_zemax",
-      "displayName": "村娘１・行動B・訓練・ZE最大",
+      "displayName": "ミナ・行動B・訓練・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -5929,7 +5929,7 @@
     },
     {
       "id": "room_village_girl_01_action_b_kaimax",
-      "displayName": "村娘１・行動B・訓練・KAI最大",
+      "displayName": "ミナ・行動B・訓練・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -5955,12 +5955,12 @@
     },
     {
       "id": "room_village_girl_01_action_c_default",
-      "displayName": "村娘１・行動C・生活支援・通常",
+      "displayName": "ミナ・行動C・生活支援・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -5980,7 +5980,7 @@
     },
     {
       "id": "room_village_girl_01_action_c_zemax",
-      "displayName": "村娘１・行動C・生活支援・ZE最大",
+      "displayName": "ミナ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6006,7 +6006,7 @@
     },
     {
       "id": "room_village_girl_01_action_c_kaimax",
-      "displayName": "村娘１・行動C・生活支援・KAI最大",
+      "displayName": "ミナ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6032,7 +6032,7 @@
     },
     {
       "id": "hara_max_village_girl_01",
-      "displayName": "村娘１・HARA MAXイベント",
+      "displayName": "ミナ・HARA MAXイベント",
       "type": "character_event",
       "nodes": [
         {
@@ -6058,12 +6058,12 @@
     },
     {
       "id": "room_village_girl_02_action_a_default",
-      "displayName": "村娘２・行動A・対話・通常",
+      "displayName": "リタ・行動A・対話・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -6083,7 +6083,7 @@
     },
     {
       "id": "room_village_girl_02_action_a_zemax",
-      "displayName": "村娘２・行動A・対話・ZE最大",
+      "displayName": "リタ・行動A・対話・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6109,7 +6109,7 @@
     },
     {
       "id": "room_village_girl_02_action_a_kaimax",
-      "displayName": "村娘２・行動A・対話・KAI最大",
+      "displayName": "リタ・行動A・対話・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6135,12 +6135,12 @@
     },
     {
       "id": "room_village_girl_02_action_b_default",
-      "displayName": "村娘２・行動B・訓練・通常",
+      "displayName": "リタ・行動B・訓練・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -6160,7 +6160,7 @@
     },
     {
       "id": "room_village_girl_02_action_b_zemax",
-      "displayName": "村娘２・行動B・訓練・ZE最大",
+      "displayName": "リタ・行動B・訓練・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6186,7 +6186,7 @@
     },
     {
       "id": "room_village_girl_02_action_b_kaimax",
-      "displayName": "村娘２・行動B・訓練・KAI最大",
+      "displayName": "リタ・行動B・訓練・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6212,12 +6212,12 @@
     },
     {
       "id": "room_village_girl_02_action_c_default",
-      "displayName": "村娘２・行動C・生活支援・通常",
+      "displayName": "リタ・行動C・生活支援・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -6237,7 +6237,7 @@
     },
     {
       "id": "room_village_girl_02_action_c_zemax",
-      "displayName": "村娘２・行動C・生活支援・ZE最大",
+      "displayName": "リタ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6263,7 +6263,7 @@
     },
     {
       "id": "room_village_girl_02_action_c_kaimax",
-      "displayName": "村娘２・行動C・生活支援・KAI最大",
+      "displayName": "リタ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6289,7 +6289,7 @@
     },
     {
       "id": "hara_max_village_girl_02",
-      "displayName": "村娘２・HARA MAXイベント",
+      "displayName": "リタ・HARA MAXイベント",
       "type": "character_event",
       "nodes": [
         {
@@ -6320,7 +6320,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -6397,7 +6397,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -6474,7 +6474,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -6572,7 +6572,7 @@
     },
     {
       "id": "room_mage_apprentice_action_a_default",
-      "displayName": "街の魔法使い見習い・行動A・対話・通常",
+      "displayName": "ルルナ・行動A・対話・通常",
       "type": "character_event",
       "nodes": [
         {
@@ -6597,7 +6597,7 @@
     },
     {
       "id": "room_mage_apprentice_action_a_zemax",
-      "displayName": "街の魔法使い見習い・行動A・対話・ZE最大",
+      "displayName": "ルルナ・行動A・対話・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6623,7 +6623,7 @@
     },
     {
       "id": "room_mage_apprentice_action_a_kaimax",
-      "displayName": "街の魔法使い見習い・行動A・対話・KAI最大",
+      "displayName": "ルルナ・行動A・対話・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6649,7 +6649,7 @@
     },
     {
       "id": "room_mage_apprentice_action_b_default",
-      "displayName": "街の魔法使い見習い・行動B・訓練・通常",
+      "displayName": "ルルナ・行動B・訓練・通常",
       "type": "character_event",
       "nodes": [
         {
@@ -6674,7 +6674,7 @@
     },
     {
       "id": "room_mage_apprentice_action_b_zemax",
-      "displayName": "街の魔法使い見習い・行動B・訓練・ZE最大",
+      "displayName": "ルルナ・行動B・訓練・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6700,7 +6700,7 @@
     },
     {
       "id": "room_mage_apprentice_action_b_kaimax",
-      "displayName": "街の魔法使い見習い・行動B・訓練・KAI最大",
+      "displayName": "ルルナ・行動B・訓練・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6726,7 +6726,7 @@
     },
     {
       "id": "room_mage_apprentice_action_c_default",
-      "displayName": "街の魔法使い見習い・行動C・生活支援・通常",
+      "displayName": "ルルナ・行動C・生活支援・通常",
       "type": "character_event",
       "nodes": [
         {
@@ -6751,7 +6751,7 @@
     },
     {
       "id": "room_mage_apprentice_action_c_zemax",
-      "displayName": "街の魔法使い見習い・行動C・生活支援・ZE最大",
+      "displayName": "ルルナ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6777,7 +6777,7 @@
     },
     {
       "id": "room_mage_apprentice_action_c_kaimax",
-      "displayName": "街の魔法使い見習い・行動C・生活支援・KAI最大",
+      "displayName": "ルルナ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6803,7 +6803,7 @@
     },
     {
       "id": "hara_max_mage_apprentice",
-      "displayName": "街の魔法使い見習い・HARA MAXイベント",
+      "displayName": "ルルナ・HARA MAXイベント",
       "type": "character_event",
       "nodes": [
         {
@@ -6829,12 +6829,12 @@
     },
     {
       "id": "room_town_girl_01_action_a_default",
-      "displayName": "街娘１・行動A・対話・通常",
+      "displayName": "サラ・行動A・対話・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -6854,7 +6854,7 @@
     },
     {
       "id": "room_town_girl_01_action_a_zemax",
-      "displayName": "街娘１・行動A・対話・ZE最大",
+      "displayName": "サラ・行動A・対話・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6880,7 +6880,7 @@
     },
     {
       "id": "room_town_girl_01_action_a_kaimax",
-      "displayName": "街娘１・行動A・対話・KAI最大",
+      "displayName": "サラ・行動A・対話・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6906,12 +6906,12 @@
     },
     {
       "id": "room_town_girl_01_action_b_default",
-      "displayName": "街娘１・行動B・訓練・通常",
+      "displayName": "サラ・行動B・訓練・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -6931,7 +6931,7 @@
     },
     {
       "id": "room_town_girl_01_action_b_zemax",
-      "displayName": "街娘１・行動B・訓練・ZE最大",
+      "displayName": "サラ・行動B・訓練・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6957,7 +6957,7 @@
     },
     {
       "id": "room_town_girl_01_action_b_kaimax",
-      "displayName": "街娘１・行動B・訓練・KAI最大",
+      "displayName": "サラ・行動B・訓練・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -6983,12 +6983,12 @@
     },
     {
       "id": "room_town_girl_01_action_c_default",
-      "displayName": "街娘１・行動C・生活支援・通常",
+      "displayName": "サラ・行動C・生活支援・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -7008,7 +7008,7 @@
     },
     {
       "id": "room_town_girl_01_action_c_zemax",
-      "displayName": "街娘１・行動C・生活支援・ZE最大",
+      "displayName": "サラ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -7034,7 +7034,7 @@
     },
     {
       "id": "room_town_girl_01_action_c_kaimax",
-      "displayName": "街娘１・行動C・生活支援・KAI最大",
+      "displayName": "サラ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -7060,7 +7060,7 @@
     },
     {
       "id": "hara_max_town_girl_01",
-      "displayName": "街娘１・HARA MAXイベント",
+      "displayName": "サラ・HARA MAXイベント",
       "type": "character_event",
       "nodes": [
         {
@@ -7086,12 +7086,12 @@
     },
     {
       "id": "room_town_girl_02_action_a_default",
-      "displayName": "街娘２・行動A・対話・通常",
+      "displayName": "ティア・行動A・対話・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -7111,7 +7111,7 @@
     },
     {
       "id": "room_town_girl_02_action_a_zemax",
-      "displayName": "街娘２・行動A・対話・ZE最大",
+      "displayName": "ティア・行動A・対話・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -7137,7 +7137,7 @@
     },
     {
       "id": "room_town_girl_02_action_a_kaimax",
-      "displayName": "街娘２・行動A・対話・KAI最大",
+      "displayName": "ティア・行動A・対話・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -7163,12 +7163,12 @@
     },
     {
       "id": "room_town_girl_02_action_b_default",
-      "displayName": "街娘２・行動B・訓練・通常",
+      "displayName": "ティア・行動B・訓練・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -7188,7 +7188,7 @@
     },
     {
       "id": "room_town_girl_02_action_b_zemax",
-      "displayName": "街娘２・行動B・訓練・ZE最大",
+      "displayName": "ティア・行動B・訓練・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -7214,7 +7214,7 @@
     },
     {
       "id": "room_town_girl_02_action_b_kaimax",
-      "displayName": "街娘２・行動B・訓練・KAI最大",
+      "displayName": "ティア・行動B・訓練・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -7240,12 +7240,12 @@
     },
     {
       "id": "room_town_girl_02_action_c_default",
-      "displayName": "街娘２・行動C・生活支援・通常",
+      "displayName": "ティア・行動C・生活支援・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -7265,7 +7265,7 @@
     },
     {
       "id": "room_town_girl_02_action_c_zemax",
-      "displayName": "街娘２・行動C・生活支援・ZE最大",
+      "displayName": "ティア・行動C・生活支援・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -7291,7 +7291,7 @@
     },
     {
       "id": "room_town_girl_02_action_c_kaimax",
-      "displayName": "街娘２・行動C・生活支援・KAI最大",
+      "displayName": "ティア・行動C・生活支援・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -7317,7 +7317,7 @@
     },
     {
       "id": "hara_max_town_girl_02",
-      "displayName": "街娘２・HARA MAXイベント",
+      "displayName": "ティア・HARA MAXイベント",
       "type": "character_event",
       "nodes": [
         {
@@ -7348,7 +7348,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -7425,7 +7425,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -7502,7 +7502,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -7605,7 +7605,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -7682,7 +7682,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -7759,7 +7759,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -7862,7 +7862,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -7939,7 +7939,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -8016,7 +8016,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -8114,12 +8114,12 @@
     },
     {
       "id": "room_thief_action_a_default",
-      "displayName": "近衛騎士・行動A・対話・通常",
+      "displayName": "シルヴィ・行動A・対話・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -8139,7 +8139,7 @@
     },
     {
       "id": "room_thief_action_a_zemax",
-      "displayName": "近衛騎士・行動A・対話・ZE最大",
+      "displayName": "シルヴィ・行動A・対話・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8165,7 +8165,7 @@
     },
     {
       "id": "room_thief_action_a_kaimax",
-      "displayName": "近衛騎士・行動A・対話・KAI最大",
+      "displayName": "シルヴィ・行動A・対話・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8191,12 +8191,12 @@
     },
     {
       "id": "room_thief_action_b_default",
-      "displayName": "近衛騎士・行動B・訓練・通常",
+      "displayName": "シルヴィ・行動B・訓練・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -8216,7 +8216,7 @@
     },
     {
       "id": "room_thief_action_b_zemax",
-      "displayName": "近衛騎士・行動B・訓練・ZE最大",
+      "displayName": "シルヴィ・行動B・訓練・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8242,7 +8242,7 @@
     },
     {
       "id": "room_thief_action_b_kaimax",
-      "displayName": "近衛騎士・行動B・訓練・KAI最大",
+      "displayName": "シルヴィ・行動B・訓練・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8268,12 +8268,12 @@
     },
     {
       "id": "room_thief_action_c_default",
-      "displayName": "近衛騎士・行動C・生活支援・通常",
+      "displayName": "シルヴィ・行動C・生活支援・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -8293,7 +8293,7 @@
     },
     {
       "id": "room_thief_action_c_zemax",
-      "displayName": "近衛騎士・行動C・生活支援・ZE最大",
+      "displayName": "シルヴィ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8319,7 +8319,7 @@
     },
     {
       "id": "room_thief_action_c_kaimax",
-      "displayName": "近衛騎士・行動C・生活支援・KAI最大",
+      "displayName": "シルヴィ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8345,7 +8345,7 @@
     },
     {
       "id": "hara_max_thief",
-      "displayName": "近衛騎士・HARA MAXイベント",
+      "displayName": "シルヴィ・HARA MAXイベント",
       "type": "character_event",
       "nodes": [
         {
@@ -8371,12 +8371,12 @@
     },
     {
       "id": "room_maid_action_a_default",
-      "displayName": "城のメイド・行動A・対話・通常",
+      "displayName": "メイファ・行動A・対話・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -8396,7 +8396,7 @@
     },
     {
       "id": "room_maid_action_a_zemax",
-      "displayName": "城のメイド・行動A・対話・ZE最大",
+      "displayName": "メイファ・行動A・対話・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8422,7 +8422,7 @@
     },
     {
       "id": "room_maid_action_a_kaimax",
-      "displayName": "城のメイド・行動A・対話・KAI最大",
+      "displayName": "メイファ・行動A・対話・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8448,12 +8448,12 @@
     },
     {
       "id": "room_maid_action_b_default",
-      "displayName": "城のメイド・行動B・訓練・通常",
+      "displayName": "メイファ・行動B・訓練・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -8473,7 +8473,7 @@
     },
     {
       "id": "room_maid_action_b_zemax",
-      "displayName": "城のメイド・行動B・訓練・ZE最大",
+      "displayName": "メイファ・行動B・訓練・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8499,7 +8499,7 @@
     },
     {
       "id": "room_maid_action_b_kaimax",
-      "displayName": "城のメイド・行動B・訓練・KAI最大",
+      "displayName": "メイファ・行動B・訓練・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8525,12 +8525,12 @@
     },
     {
       "id": "room_maid_action_c_default",
-      "displayName": "城のメイド・行動C・生活支援・通常",
+      "displayName": "メイファ・行動C・生活支援・通常",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -8550,7 +8550,7 @@
     },
     {
       "id": "room_maid_action_c_zemax",
-      "displayName": "城のメイド・行動C・生活支援・ZE最大",
+      "displayName": "メイファ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8576,7 +8576,7 @@
     },
     {
       "id": "room_maid_action_c_kaimax",
-      "displayName": "城のメイド・行動C・生活支援・KAI最大",
+      "displayName": "メイファ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "nodes": [
         {
@@ -8602,7 +8602,7 @@
     },
     {
       "id": "hara_max_maid",
-      "displayName": "城のメイド・HARA MAXイベント",
+      "displayName": "メイファ・HARA MAXイベント",
       "type": "character_event",
       "nodes": [
         {
@@ -8633,7 +8633,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -8710,7 +8710,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -8787,7 +8787,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -8890,7 +8890,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動A・対話が通常状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -8967,7 +8967,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動B・訓練が通常状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -9044,7 +9044,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動C・生活支援が通常状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -9184,7 +9184,7 @@
     },
     {
       "id": "event_village_captured",
-      "displayName": "村娘1の加入",
+      "displayName": "ミナの加入",
       "type": "scenario",
       "nodes": [
         {
@@ -9247,7 +9247,7 @@
     },
     {
       "id": "event_rumor_tavern",
-      "displayName": "酒場の看板娘の噂",
+      "displayName": "ベルの噂",
       "type": "scenario",
       "nodes": [
         {
@@ -9331,7 +9331,7 @@
     },
     {
       "id": "event_encounter_village_03",
-      "displayName": "村娘3と遭遇",
+      "displayName": "ノノと遭遇",
       "type": "scenario",
       "nodes": [
         {
@@ -9345,7 +9345,7 @@
     },
     {
       "id": "event_encounter_town_02",
-      "displayName": "街娘2と遭遇",
+      "displayName": "ティアと遭遇",
       "type": "scenario",
       "nodes": [
         {
@@ -9359,7 +9359,7 @@
     },
     {
       "id": "event_encounter_tavern",
-      "displayName": "酒場の看板娘と遭遇",
+      "displayName": "ベルと遭遇",
       "type": "scenario",
       "nodes": [
         {
@@ -9401,7 +9401,7 @@
     },
     {
       "id": "event_encounter_mage_apprentice",
-      "displayName": "魔法使い見習いと遭遇",
+      "displayName": "ルルナと遭遇",
       "type": "scenario",
       "nodes": [
         {
@@ -9471,7 +9471,7 @@
     },
     {
       "id": "event_encounter_princess",
-      "displayName": "お姫様と遭遇",
+      "displayName": "リーリアと遭遇",
       "type": "scenario",
       "nodes": [
         {
@@ -9485,7 +9485,7 @@
     },
     {
       "id": "room_village_girl_01_action_a_ze_max",
-      "displayName": "村娘１・行動A・対話・ZE最大",
+      "displayName": "ミナ・行動A・対話・ZE最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -9504,7 +9504,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -9512,7 +9512,7 @@
     },
     {
       "id": "room_village_girl_01_action_a_kai_max",
-      "displayName": "村娘１・行動A・対話・KAI最大",
+      "displayName": "ミナ・行動A・対話・KAI最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -9531,7 +9531,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -9539,7 +9539,7 @@
     },
     {
       "id": "room_village_girl_01_action_b_ze_max",
-      "displayName": "村娘１・行動B・訓練・ZE最大",
+      "displayName": "ミナ・行動B・訓練・ZE最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -9558,7 +9558,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -9566,7 +9566,7 @@
     },
     {
       "id": "room_village_girl_01_action_b_kai_max",
-      "displayName": "村娘１・行動B・訓練・KAI最大",
+      "displayName": "ミナ・行動B・訓練・KAI最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -9585,7 +9585,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -9593,7 +9593,7 @@
     },
     {
       "id": "room_village_girl_01_action_c_ze_max",
-      "displayName": "村娘１・行動C・生活支援・ZE最大",
+      "displayName": "ミナ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -9612,7 +9612,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -9620,7 +9620,7 @@
     },
     {
       "id": "room_village_girl_01_action_c_kai_max",
-      "displayName": "村娘１・行動C・生活支援・KAI最大",
+      "displayName": "ミナ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -9639,7 +9639,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘１",
+          "speaker": "ミナ",
           "text": "村娘1の行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "village_adult_frightened"
         }
@@ -9647,7 +9647,7 @@
     },
     {
       "id": "room_village_girl_02_action_a_ze_max",
-      "displayName": "村娘２・行動A・対話・ZE最大",
+      "displayName": "リタ・行動A・対話・ZE最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -9666,7 +9666,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -9674,7 +9674,7 @@
     },
     {
       "id": "room_village_girl_02_action_a_kai_max",
-      "displayName": "村娘２・行動A・対話・KAI最大",
+      "displayName": "リタ・行動A・対話・KAI最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -9693,7 +9693,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -9701,7 +9701,7 @@
     },
     {
       "id": "room_village_girl_02_action_b_ze_max",
-      "displayName": "村娘２・行動B・訓練・ZE最大",
+      "displayName": "リタ・行動B・訓練・ZE最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -9720,7 +9720,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -9728,7 +9728,7 @@
     },
     {
       "id": "room_village_girl_02_action_b_kai_max",
-      "displayName": "村娘２・行動B・訓練・KAI最大",
+      "displayName": "リタ・行動B・訓練・KAI最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -9747,7 +9747,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -9755,7 +9755,7 @@
     },
     {
       "id": "room_village_girl_02_action_c_ze_max",
-      "displayName": "村娘２・行動C・生活支援・ZE最大",
+      "displayName": "リタ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -9774,7 +9774,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -9782,7 +9782,7 @@
     },
     {
       "id": "room_village_girl_02_action_c_kai_max",
-      "displayName": "村娘２・行動C・生活支援・KAI最大",
+      "displayName": "リタ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -9801,7 +9801,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "村娘２",
+          "speaker": "リタ",
           "text": "村娘2の行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "village_adult_02"
         }
@@ -9828,7 +9828,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -9855,7 +9855,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -9882,7 +9882,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -9909,7 +9909,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -9936,7 +9936,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -9963,7 +9963,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "冒険者",
+          "speaker": "カノン",
           "text": "冒険者見習いの行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "apprentice_adventurer_adult"
         }
@@ -9971,7 +9971,7 @@
     },
     {
       "id": "room_mage_apprentice_action_a_ze_max",
-      "displayName": "街の魔法使い見習い・行動A・対話・ZE最大",
+      "displayName": "ルルナ・行動A・対話・ZE最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -9998,7 +9998,7 @@
     },
     {
       "id": "room_mage_apprentice_action_a_kai_max",
-      "displayName": "街の魔法使い見習い・行動A・対話・KAI最大",
+      "displayName": "ルルナ・行動A・対話・KAI最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -10025,7 +10025,7 @@
     },
     {
       "id": "room_mage_apprentice_action_b_ze_max",
-      "displayName": "街の魔法使い見習い・行動B・訓練・ZE最大",
+      "displayName": "ルルナ・行動B・訓練・ZE最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -10052,7 +10052,7 @@
     },
     {
       "id": "room_mage_apprentice_action_b_kai_max",
-      "displayName": "街の魔法使い見習い・行動B・訓練・KAI最大",
+      "displayName": "ルルナ・行動B・訓練・KAI最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -10079,7 +10079,7 @@
     },
     {
       "id": "room_mage_apprentice_action_c_ze_max",
-      "displayName": "街の魔法使い見習い・行動C・生活支援・ZE最大",
+      "displayName": "ルルナ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -10106,7 +10106,7 @@
     },
     {
       "id": "room_mage_apprentice_action_c_kai_max",
-      "displayName": "街の魔法使い見習い・行動C・生活支援・KAI最大",
+      "displayName": "ルルナ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -10133,7 +10133,7 @@
     },
     {
       "id": "room_town_girl_01_action_a_ze_max",
-      "displayName": "街娘１・行動A・対話・ZE最大",
+      "displayName": "サラ・行動A・対話・ZE最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -10152,7 +10152,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -10160,7 +10160,7 @@
     },
     {
       "id": "room_town_girl_01_action_a_kai_max",
-      "displayName": "街娘１・行動A・対話・KAI最大",
+      "displayName": "サラ・行動A・対話・KAI最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -10179,7 +10179,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -10187,7 +10187,7 @@
     },
     {
       "id": "room_town_girl_01_action_b_ze_max",
-      "displayName": "街娘１・行動B・訓練・ZE最大",
+      "displayName": "サラ・行動B・訓練・ZE最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -10206,7 +10206,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -10214,7 +10214,7 @@
     },
     {
       "id": "room_town_girl_01_action_b_kai_max",
-      "displayName": "街娘１・行動B・訓練・KAI最大",
+      "displayName": "サラ・行動B・訓練・KAI最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -10233,7 +10233,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -10241,7 +10241,7 @@
     },
     {
       "id": "room_town_girl_01_action_c_ze_max",
-      "displayName": "街娘１・行動C・生活支援・ZE最大",
+      "displayName": "サラ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -10260,7 +10260,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -10268,7 +10268,7 @@
     },
     {
       "id": "room_town_girl_01_action_c_kai_max",
-      "displayName": "街娘１・行動C・生活支援・KAI最大",
+      "displayName": "サラ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -10287,7 +10287,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘１",
+          "speaker": "サラ",
           "text": "街娘1の行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "town_adult"
         }
@@ -10295,7 +10295,7 @@
     },
     {
       "id": "room_town_girl_02_action_a_ze_max",
-      "displayName": "街娘２・行動A・対話・ZE最大",
+      "displayName": "ティア・行動A・対話・ZE最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -10314,7 +10314,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -10322,7 +10322,7 @@
     },
     {
       "id": "room_town_girl_02_action_a_kai_max",
-      "displayName": "街娘２・行動A・対話・KAI最大",
+      "displayName": "ティア・行動A・対話・KAI最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -10341,7 +10341,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -10349,7 +10349,7 @@
     },
     {
       "id": "room_town_girl_02_action_b_ze_max",
-      "displayName": "街娘２・行動B・訓練・ZE最大",
+      "displayName": "ティア・行動B・訓練・ZE最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -10368,7 +10368,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -10376,7 +10376,7 @@
     },
     {
       "id": "room_town_girl_02_action_b_kai_max",
-      "displayName": "街娘２・行動B・訓練・KAI最大",
+      "displayName": "ティア・行動B・訓練・KAI最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -10395,7 +10395,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -10403,7 +10403,7 @@
     },
     {
       "id": "room_town_girl_02_action_c_ze_max",
-      "displayName": "街娘２・行動C・生活支援・ZE最大",
+      "displayName": "ティア・行動C・生活支援・ZE最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -10422,7 +10422,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -10430,7 +10430,7 @@
     },
     {
       "id": "room_town_girl_02_action_c_kai_max",
-      "displayName": "街娘２・行動C・生活支援・KAI最大",
+      "displayName": "ティア・行動C・生活支援・KAI最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -10449,7 +10449,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "街娘２",
+          "speaker": "ティア",
           "text": "街娘2の行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_town_02"
         }
@@ -10476,7 +10476,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -10503,7 +10503,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -10530,7 +10530,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -10557,7 +10557,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -10584,7 +10584,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -10611,7 +10611,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "剣士",
+          "speaker": "レイラ",
           "text": "剣士の行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "adventurer_adult"
         }
@@ -10638,7 +10638,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -10665,7 +10665,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -10692,7 +10692,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -10719,7 +10719,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -10746,7 +10746,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -10773,7 +10773,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "魔術師",
+          "speaker": "エルミナ",
           "text": "魔法使いの行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_mage"
         }
@@ -10800,7 +10800,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -10827,7 +10827,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -10854,7 +10854,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -10881,7 +10881,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -10908,7 +10908,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -10935,7 +10935,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "シスター",
+          "speaker": "セレス",
           "text": "シスターの行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "sister_adult"
         }
@@ -10943,7 +10943,7 @@
     },
     {
       "id": "room_thief_action_a_ze_max",
-      "displayName": "近衛騎士・行動A・対話・ZE最大",
+      "displayName": "シルヴィ・行動A・対話・ZE最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -10962,7 +10962,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -10970,7 +10970,7 @@
     },
     {
       "id": "room_thief_action_a_kai_max",
-      "displayName": "近衛騎士・行動A・対話・KAI最大",
+      "displayName": "シルヴィ・行動A・対話・KAI最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -10989,7 +10989,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -10997,7 +10997,7 @@
     },
     {
       "id": "room_thief_action_b_ze_max",
-      "displayName": "近衛騎士・行動B・訓練・ZE最大",
+      "displayName": "シルヴィ・行動B・訓練・ZE最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -11016,7 +11016,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -11024,7 +11024,7 @@
     },
     {
       "id": "room_thief_action_b_kai_max",
-      "displayName": "近衛騎士・行動B・訓練・KAI最大",
+      "displayName": "シルヴィ・行動B・訓練・KAI最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -11043,7 +11043,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -11051,7 +11051,7 @@
     },
     {
       "id": "room_thief_action_c_ze_max",
-      "displayName": "近衛騎士・行動C・生活支援・ZE最大",
+      "displayName": "シルヴィ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -11070,7 +11070,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -11078,7 +11078,7 @@
     },
     {
       "id": "room_thief_action_c_kai_max",
-      "displayName": "近衛騎士・行動C・生活支援・KAI最大",
+      "displayName": "シルヴィ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -11097,7 +11097,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "近衛騎士",
+          "speaker": "シルヴィ",
           "text": "シーフの行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_thief"
         }
@@ -11105,7 +11105,7 @@
     },
     {
       "id": "room_maid_action_a_ze_max",
-      "displayName": "城のメイド・行動A・対話・ZE最大",
+      "displayName": "メイファ・行動A・対話・ZE最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -11124,7 +11124,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -11132,7 +11132,7 @@
     },
     {
       "id": "room_maid_action_a_kai_max",
-      "displayName": "城のメイド・行動A・対話・KAI最大",
+      "displayName": "メイファ・行動A・対話・KAI最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -11151,7 +11151,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -11159,7 +11159,7 @@
     },
     {
       "id": "room_maid_action_b_ze_max",
-      "displayName": "城のメイド・行動B・訓練・ZE最大",
+      "displayName": "メイファ・行動B・訓練・ZE最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -11178,7 +11178,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -11186,7 +11186,7 @@
     },
     {
       "id": "room_maid_action_b_kai_max",
-      "displayName": "城のメイド・行動B・訓練・KAI最大",
+      "displayName": "メイファ・行動B・訓練・KAI最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -11205,7 +11205,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -11213,7 +11213,7 @@
     },
     {
       "id": "room_maid_action_c_ze_max",
-      "displayName": "城のメイド・行動C・生活支援・ZE最大",
+      "displayName": "メイファ・行動C・生活支援・ZE最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -11232,7 +11232,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -11240,7 +11240,7 @@
     },
     {
       "id": "room_maid_action_c_kai_max",
-      "displayName": "城のメイド・行動C・生活支援・KAI最大",
+      "displayName": "メイファ・行動C・生活支援・KAI最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -11259,7 +11259,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "城のメイド",
+          "speaker": "メイファ",
           "text": "メイドの行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_maid"
         }
@@ -11286,7 +11286,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -11313,7 +11313,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -11340,7 +11340,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -11367,7 +11367,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -11394,7 +11394,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -11421,7 +11421,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "騎士",
+          "speaker": "アーディス",
           "text": "騎士の行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_knight"
         }
@@ -11448,7 +11448,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動A・対話がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -11475,7 +11475,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動A・対話がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -11502,7 +11502,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動B・訓練がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -11529,7 +11529,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動B・訓練がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -11556,7 +11556,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動C・生活支援がZE最大状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -11583,7 +11583,7 @@
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "姫",
+          "speaker": "リーリア",
           "text": "お姫様の行動C・生活支援がKAI最大状態に応じて進行した。",
           "eventCgId": "campaign_princess"
         }
@@ -11591,7 +11591,7 @@
     },
     {
       "id": "v4_encounter_mage_apprentice",
-      "displayName": "街の魔法使い見習いとの出会い",
+      "displayName": "ルルナとの出会い",
       "type": "scenario",
       "nodes": [
         {
@@ -11604,7 +11604,7 @@
     },
     {
       "id": "v4_encounter_town_girl_01",
-      "displayName": "街娘１との出会い",
+      "displayName": "サラとの出会い",
       "type": "scenario",
       "nodes": [
         {
@@ -11682,7 +11682,7 @@
     },
     {
       "id": "v4_encounter_maid",
-      "displayName": "城のメイドとの出会い",
+      "displayName": "メイファとの出会い",
       "type": "scenario",
       "nodes": [
         {
@@ -11695,7 +11695,7 @@
     },
     {
       "id": "v4_encounter_thief",
-      "displayName": "近衛騎士との出会い",
+      "displayName": "シルヴィとの出会い",
       "type": "scenario",
       "nodes": [
         {
@@ -11721,7 +11721,7 @@
     },
     {
       "id": "event_dispatch_arrival_village_girl_02",
-      "displayName": "村娘２・探索帰還",
+      "displayName": "リタ・探索帰還",
       "type": "scenario",
       "characterId": "village_girl_02",
       "nodes": [
@@ -11742,7 +11742,7 @@
     },
     {
       "id": "event_dispatch_arrival_town_girl_02",
-      "displayName": "街娘２・探索帰還",
+      "displayName": "ティア・探索帰還",
       "type": "scenario",
       "characterId": "town_girl_02",
       "nodes": [
@@ -11765,33 +11765,33 @@
   "dispatchCharacters": [
     {
       "id": "dispatch_village_02",
-      "displayName": "村娘２の報告",
+      "displayName": "リタの報告",
       "dispatchCount": 1,
       "characterId": "village_girl_02",
       "condition": {
         "type": "character_captured",
         "id": "village_girl_01"
       },
-      "reportText": "村娘２が巣穴に加わりました。街への道が開きます。",
+      "reportText": "リタが巣穴に加わりました。街への道が開きます。",
       "eventId": "event_dispatch_arrival_village_girl_02"
     },
     {
       "id": "dispatch_town_02",
-      "displayName": "街娘２の報告",
+      "displayName": "ティアの報告",
       "dispatchCount": 4,
       "characterId": "town_girl_02",
       "condition": {
         "type": "character_captured",
         "id": "town_girl_01"
       },
-      "reportText": "街娘２が巣穴に加わりました。冒険者の街道を探索できます。",
+      "reportText": "ティアが巣穴に加わりました。冒険者の街道を探索できます。",
       "eventId": "event_dispatch_arrival_town_girl_02"
     }
   ],
   "explorationEvents": [
     {
       "id": "v4_encounter_mage_apprentice",
-      "displayName": "街の魔法使い見習いとの出会い",
+      "displayName": "ルルナとの出会い",
       "stageId": "stage_thriving_town",
       "eventType": "character_encounter",
       "priority": 100,
@@ -11821,7 +11821,7 @@
     },
     {
       "id": "v4_encounter_town_girl_01",
-      "displayName": "街娘１との出会い",
+      "displayName": "サラとの出会い",
       "stageId": "stage_thriving_town",
       "eventType": "character_encounter",
       "priority": 100,
@@ -12001,7 +12001,7 @@
     },
     {
       "id": "v4_encounter_maid",
-      "displayName": "城のメイドとの出会い",
+      "displayName": "メイファとの出会い",
       "stageId": "stage_castle",
       "eventType": "character_encounter",
       "priority": 100,
@@ -12031,7 +12031,7 @@
     },
     {
       "id": "v4_encounter_thief",
-      "displayName": "近衛騎士との出会い",
+      "displayName": "シルヴィとの出会い",
       "stageId": "stage_castle",
       "eventType": "character_encounter",
       "priority": 100,
@@ -12397,7 +12397,7 @@
     },
     {
       "id": "battle_tutorial_village_01",
-      "displayName": "村娘１戦",
+      "displayName": "ミナ戦",
       "enemyCharacterId": "village_girl_01",
       "fixedLoss": false,
       "recruitable": true,
@@ -12413,7 +12413,7 @@
     },
     {
       "id": "battle_mage_apprentice",
-      "displayName": "街の魔法使い見習い戦",
+      "displayName": "ルルナ戦",
       "enemyCharacterId": "mage_apprentice",
       "fixedLoss": false,
       "recruitable": true,
@@ -12509,7 +12509,7 @@
     },
     {
       "id": "battle_maid",
-      "displayName": "城のメイド戦",
+      "displayName": "メイファ戦",
       "enemyCharacterId": "maid",
       "fixedLoss": false,
       "recruitable": true,
@@ -12525,7 +12525,7 @@
     },
     {
       "id": "battle_thief",
-      "displayName": "近衛騎士戦",
+      "displayName": "シルヴィ戦",
       "enemyCharacterId": "thief",
       "fixedLoss": false,
       "recruitable": true,
