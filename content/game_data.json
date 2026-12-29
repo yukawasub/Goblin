@@ -188,7 +188,7 @@
       "id": "map_01",
       "displayName": "ワールドマップ",
       "type": "map",
-      "path": "assets/generated/backgrounds/layout_refresh/world_map_human_kingdom.png",
+      "path": "assets/generated/backgrounds/world_map_1280.png",
       "width": 1280,
       "height": 720,
       "alt": "人間王国の地図"
@@ -746,7 +746,7 @@
   "characters": [
     {
       "id": "village_girl_01",
-      "displayName": "ミナ（村娘）",
+      "displayName": "ミナ",
       "characterType": "recruitable_character",
       "imageId": "village_adult_frightened",
       "battleImageId": "village_adult_frightened",
@@ -1122,7 +1122,7 @@
     },
     {
       "id": "village_girl_02",
-      "displayName": "リタ（村娘）",
+      "displayName": "リタ",
       "characterType": "recruitable_character",
       "imageId": "village_adult_02",
       "battleImageId": "village_adult_02",
@@ -1498,7 +1498,7 @@
     },
     {
       "id": "mage_apprentice",
-      "displayName": "ルルナ（魔法使い見習い）",
+      "displayName": "ルルナ",
       "characterType": "recruitable_character",
       "imageId": "campaign_mage_apprentice",
       "battleImageId": "campaign_mage_apprentice",
@@ -1898,7 +1898,7 @@
     },
     {
       "id": "town_girl_01",
-      "displayName": "サラ（街娘）",
+      "displayName": "サラ",
       "characterType": "recruitable_character",
       "imageId": "town_adult",
       "battleImageId": "town_adult",
@@ -2292,7 +2292,7 @@
     },
     {
       "id": "town_girl_02",
-      "displayName": "ティア（街娘）",
+      "displayName": "ティア",
       "characterType": "recruitable_character",
       "imageId": "campaign_town_02",
       "battleImageId": "campaign_town_02",
@@ -2668,7 +2668,7 @@
     },
     {
       "id": "adventurer_apprentice",
-      "displayName": "カノン（冒険者見習い）",
+      "displayName": "カノン",
       "characterType": "recruitable_character",
       "imageId": "apprentice_adventurer_adult",
       "battleImageId": "apprentice_adventurer_adult",
@@ -3062,7 +3062,7 @@
     },
     {
       "id": "swordswoman",
-      "displayName": "レイラ（剣士）",
+      "displayName": "レイラ",
       "characterType": "recruitable_character",
       "imageId": "adventurer_adult",
       "battleImageId": "adventurer_adult",
@@ -3456,7 +3456,7 @@
     },
     {
       "id": "sister",
-      "displayName": "セレス（シスター）",
+      "displayName": "セレス",
       "characterType": "recruitable_character",
       "imageId": "sister_adult",
       "battleImageId": "sister_adult",
@@ -3850,7 +3850,7 @@
     },
     {
       "id": "mage",
-      "displayName": "エルミナ（魔術師）",
+      "displayName": "エルミナ",
       "characterType": "recruitable_character",
       "imageId": "campaign_mage",
       "battleImageId": "campaign_mage",
@@ -4250,7 +4250,7 @@
     },
     {
       "id": "knight",
-      "displayName": "アーディス（騎士）",
+      "displayName": "アーディス",
       "characterType": "recruitable_character",
       "imageId": "campaign_knight",
       "battleImageId": "campaign_knight",
@@ -4644,7 +4644,7 @@
     },
     {
       "id": "maid",
-      "displayName": "メイファ（城のメイド）",
+      "displayName": "メイファ",
       "characterType": "recruitable_character",
       "imageId": "campaign_maid",
       "battleImageId": "campaign_maid",
@@ -5038,7 +5038,7 @@
     },
     {
       "id": "thief",
-      "displayName": "シルヴィ（近衛騎士）",
+      "displayName": "シルヴィ",
       "characterType": "recruitable_character",
       "imageId": "campaign_thief",
       "battleImageId": "campaign_thief",
@@ -5432,7 +5432,7 @@
     },
     {
       "id": "princess",
-      "displayName": "リーリア（姫）",
+      "displayName": "リーリア",
       "characterType": "recruitable_character",
       "imageId": "campaign_princess",
       "battleImageId": "campaign_princess",

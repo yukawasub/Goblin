@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+MVP_FULL_PROGRESSION_TEST_BEGIN
+V4_BATTLE {"actions":["attack","attack"],"battle":"battle_tutorial_swordswoman","goblins":3,"hpAfter":0}
+V4_BATTLE {"actions":["attack","attack"],"battle":"battle_tutorial_village_01","goblins":3,"hpAfter":13}
+V4_GROWTH village_girl_01 3 -> 5
+V4_GROWTH village_girl_02 5 -> 7
+V4_BATTLE {"actions":["attack","attack","attack"],"battle":"battle_mage_apprentice","goblins":7,"hpAfter":15}
+V4_GROWTH town_girl_02 7 -> 10
+V4_BATTLE {"actions":["attack","attack","attack","attack"],"battle":"battle_adventurer_apprentice","goblins":10,"hpAfter":13}
+V4_GROWTH mage_apprentice 10 -> 13
+V4_BATTLE {"actions":["attack","attack","attack"],"battle":"battle_swordswoman","goblins":13,"hpAfter":25}
+V4_BATTLE {"actions":["attack","guard","attack","attack"],"battle":"battle_sister","goblins":13,"hpAfter":25}
+V4_GROWTH sister 13 -> 17
+V4_BATTLE {"actions":["attack","attack","attack"],"battle":"battle_mage","goblins":17,"hpAfter":30}
+V4_GROWTH mage 17 -> 21
+V4_BATTLE {"actions":["attack","attack","attack"],"battle":"battle_knight","goblins":21,"hpAfter":42}
+V4_BATTLE {"actions":["attack","guard","attack","attack","attack"],"battle":"battle_maid","goblins":21,"hpAfter":15}
+V4_GROWTH maid 21 -> 25
+V4_GROWTH maid 25 -> 29
+V4_BATTLE {"actions":["attack","guard","attack","attack","attack"],"battle":"battle_thief","goblins":29,"hpAfter":29}
+V4_GROWTH thief 29 -> 34
+V4_BATTLE {"actions":["attack","guard","attack","attack","attack"],"battle":"battle_princess","goblins":34,"hpAfter":36}
+FULL_PROGRESSION_NO_DEBUG_API_PASS
+FULL_PROGRESSION_ALL_CHARACTERS_PASS count=13
+FULL_PROGRESSION_ALL_STAGES_PASS
+FULL_PROGRESSION_FINAL_CLEAR_PASS ending=standard
+MVP_FULL_PROGRESSION_TEST_PASS turn=24 food=40 goblins=34
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
