@@ -107,24 +107,33 @@ func load_texture(asset_id: String) -> Texture2D:
 		_texture_cache[asset_id] = cached
 		return cached
 	var path := _asset_file_path(asset_id)
-	if path.is_empty() or not FileAccess.file_exists(path):
+	if path.is_empty():
 		return null
-	# Read source images directly so a freshly copied prototype can run before
-	# Godot has created its project-local .godot import cache.
-	var image := Image.new()
-	var bytes := FileAccess.get_file_as_bytes(path)
-	var extension := path.get_extension().to_lower()
-	var error := ERR_FILE_UNRECOGNIZED
-	match extension:
-		"png": error = image.load_png_from_buffer(bytes)
-		"jpg", "jpeg": error = image.load_jpg_from_buffer(bytes)
-		"webp": error = image.load_webp_from_buffer(bytes)
-		"gif":
-			image = GIF_LOADER.load_first_frame(bytes)
-			error = OK if image != null else ERR_FILE_CORRUPT
-	if error != OK:
-		return null
-	var texture := ImageTexture.create_from_image(image)
+	var texture: Texture2D = null
+	if path.begins_with("res://") and path.get_extension().to_lower() != "gif":
+		# Inside exported builds the raw image bytes are not shipped in the
+		# PCK; only the imported texture is. GIF has no imported form, so it
+		# keeps using the raw decode below (as do data_user override files).
+		texture = load(path) as Texture2D
+	if texture == null:
+		if not FileAccess.file_exists(path):
+			return null
+		# Read source images directly so a freshly copied prototype can run before
+		# Godot has created its project-local .godot import cache.
+		var image := Image.new()
+		var bytes := FileAccess.get_file_as_bytes(path)
+		var extension := path.get_extension().to_lower()
+		var error := ERR_FILE_UNRECOGNIZED
+		match extension:
+			"png": error = image.load_png_from_buffer(bytes)
+			"jpg", "jpeg": error = image.load_jpg_from_buffer(bytes)
+			"webp": error = image.load_webp_from_buffer(bytes)
+			"gif":
+				image = GIF_LOADER.load_first_frame(bytes)
+				error = OK if image != null else ERR_FILE_CORRUPT
+		if error != OK or image == null or image.is_empty():
+			return null
+		texture = ImageTexture.create_from_image(image)
 	# Dialogue and battle status updates reuse decoded images. Reloading content
 	# invalidates the bounded cache so human-edited assets become visible again.
 	if _texture_cache.size() >= TEXTURE_CACHE_LIMIT:

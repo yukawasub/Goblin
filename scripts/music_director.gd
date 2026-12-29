@@ -32,6 +32,15 @@ static func _resolve_audio(rel_path: String) -> String:
 	return "res://" + rel_path
 
 
+static func _load_wav(path: String) -> AudioStreamWAV:
+	# res:// audio only exists as an imported .sample inside exported builds,
+	# so it must go through the resource loader; real filesystem paths (the
+	# data_user override) are decoded directly from the file.
+	if path.begins_with("res://"):
+		return load(path) as AudioStreamWAV
+	return AudioStreamWAV.load_from_file(path)
+
+
 func setup(game: Node) -> void:
 	host = game
 	layer = 30
@@ -46,7 +55,7 @@ func setup(game: Node) -> void:
 		var fallback := "assets/audio/%s.wav" % defaults[key]
 		var path := String(settings.get(key + "Path", fallback))
 		if not path.begins_with("assets/") or ".." in path or not path.ends_with(".wav"): continue
-		var stream := AudioStreamWAV.load_from_file(_resolve_audio(path))
+		var stream := _load_wav(_resolve_audio(path))
 		if stream != null:
 			stream.loop_mode = AudioStreamWAV.LOOP_FORWARD
 			stream.loop_begin = 0

@@ -6,16 +6,24 @@ const GOLD := Color("c8ac70")
 const TEXT := Color("f0eadb")
 const MUTED := Color("b4b8a2")
 const ICONS = preload("res://scripts/ui/engraved_icons.gd")
+# Exported builds do not ship the raw .svg source inside the PCK (it is imported
+# as a texture), so FileAccess on res:// returns "". Keep the frame artwork
+# embedded here so the recolorable nine-patch works in every build flavour.
+const BUTTON_FRAME_SVG := "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"64\" viewBox=\"0 0 96 64\">\n<defs><linearGradient id=\"leather\" x2=\"0\" y2=\"1\"><stop stop-color=\"#35402b\"/><stop offset=\".48\" stop-color=\"#232b1f\"/><stop offset=\"1\" stop-color=\"#171e16\"/></linearGradient></defs>\n<path d=\"M7 1H89L95 7V57L89 63H7L1 57V7Z\" fill=\"url(#leather)\" stroke=\"#9e8656\" stroke-width=\"2\"/>\n<path d=\"M9 5H87L91 9V55L87 59H9L5 55V9Z\" fill=\"none\" stroke=\"#574d35\"/>\n<path d=\"M13 8H83M13 56H83\" stroke=\"#b8a276\" stroke-opacity=\".28\"/>\n<path d=\"M16 18l13-1M53 25l20 1M22 45l21-1M63 48l14-1\" stroke=\"#b4aa89\" stroke-opacity=\".06\"/>\n<g fill=\"#b9a16a\" stroke=\"#1c2016\"><circle cx=\"9\" cy=\"10\" r=\"2\"/><circle cx=\"87\" cy=\"10\" r=\"2\"/><circle cx=\"9\" cy=\"54\" r=\"2\"/><circle cx=\"87\" cy=\"54\" r=\"2\"/></g>\n</svg>\n"
 static var frames: Dictionary = {}
 
-static func button_frame(primary: bool, state: String = "normal") -> StyleBoxTexture:
+static func button_frame(primary: bool, state: String = "normal") -> StyleBox:
 	var key := str(primary) + state
 	if frames.has(key): return frames[key]
-	var source := FileAccess.get_file_as_string("res://assets/ui/engraved/button_frame.svg")
+	var source := BUTTON_FRAME_SVG
 	if primary:
 		source = source.replace("#35402b", "#d1bb80").replace("#232b1f", "#b89e65").replace("#171e16", "#99824f")
 	var image := Image.new()
-	image.load_svg_from_string(source)
+	if image.load_svg_from_string(source) != OK or image.is_empty():
+		# Never hand the renderer an empty nine-patch texture: fall back to a flat box.
+		var fallback := panel(Color("232b1f") if not primary else Color("b89e65"), GOLD)
+		frames[key] = fallback
+		return fallback
 	var style := StyleBoxTexture.new()
 	style.texture = ImageTexture.create_from_image(image)
 	for side in range(4): style.set_texture_margin(side, 12)

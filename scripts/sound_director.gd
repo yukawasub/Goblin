@@ -29,6 +29,15 @@ static func _resolve_audio(rel_path: String) -> String:
 	return "res://" + rel_path
 
 
+static func _load_wav(path: String) -> AudioStreamWAV:
+	# res:// audio only exists as an imported .sample inside exported builds,
+	# so it must go through the resource loader; real filesystem paths (the
+	# data_user override) are decoded directly from the file.
+	if path.begins_with("res://"):
+		return load(path) as AudioStreamWAV
+	return AudioStreamWAV.load_from_file(path)
+
+
 func setup(default_volume: float) -> void:
 	bus_index = AudioServer.get_bus_index("GoblinSE")
 	if bus_index < 0:
@@ -36,7 +45,7 @@ func setup(default_volume: float) -> void:
 		bus_index = AudioServer.bus_count - 1
 		AudioServer.set_bus_name(bus_index, "GoblinSE")
 	for key in ["click","attack","power","block","focus","counter","win","lose","page"]:
-		var stream := AudioStreamWAV.load_from_file(_resolve_audio("assets/audio/se/%s.wav" % key))
+		var stream := _load_wav(_resolve_audio("assets/audio/se/%s.wav" % key))
 		if stream != null: clips[key] = stream
 	for index in range(6):
 		var voice := AudioStreamPlayer.new()
