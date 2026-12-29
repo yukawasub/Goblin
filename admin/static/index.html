@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goblin — コンテンツスタジオ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">GOBLIN / CONTENT STUDIO</p>
+        <h1>コンテンツスタジオ</h1>
+      </div>
+      <div class="top-actions">
+        <span id="dirtyBadge" class="status-badge clean">保存済み</span>
+        <button id="undoButton" class="quiet" type="button">元に戻す</button>
+        <button id="redoButton" class="quiet" type="button">やり直す</button>
+        <button id="validateButton" class="secondary" type="button">全体検証</button>
+        <button id="saveButton" class="primary" type="button">検証して保存</button>
+      </div>
+    </header>
+    <div class="layout">
+      <nav id="navigation" class="sidebar" aria-label="Configカテゴリ"></nav>
+      <main class="workspace">
+        <section id="dashboard" class="dashboard hidden"></section>
+        <section id="editorWorkspace" class="editor-workspace">
+          <div class="list-pane">
+            <div class="pane-heading">
+              <div>
+                <p id="sectionEyebrow" class="eyebrow">DATA</p>
+                <h2 id="sectionTitle">データ</h2>
+              </div>
+              <button id="addButton" class="icon-button" type="button" aria-label="新規追加">＋</button>
+            </div>
+            <label class="search-box">
+              <span>検索</span>
+              <input id="searchInput" type="search" placeholder="名前・台詞・IDで検索">
+            </label>
+            <div id="entityList" class="entity-list" role="listbox"></div>
+          </div>
+          <section class="form-pane">
+            <div class="pane-heading sticky">
+              <div>
+                <p class="eyebrow">EDITOR</p>
+                <h2 id="editorTitle">項目を選択</h2>
+              </div>
+              <div class="inline-actions">
+                <button id="duplicateButton" class="quiet" type="button">複製</button>
+                <button id="deleteButton" class="danger" type="button">削除</button>
+              </div>
+            </div>
+            <section id="assetUploadPanel" class="asset-upload-panel hidden">
+              <div id="assetDropZone" class="asset-drop-zone" tabindex="0" role="button" aria-label="画像を追加">
+                <strong>画像をここへドラッグ＆ドロップ</strong>
+                <span>またはクリックして選択（PNG / JPG / WEBP / GIF、最大15MB）</span>
+              </div>
+              <div class="upload-options">
+                <label>画像用途
+                  <select id="uploadAssetType">
+                    <option value="character">キャラクター</option><option value="map">マップ・背景</option>
+                    <option value="event_cg">Event CG</option><option value="cutin">カットイン</option>
+                    <option value="ui_mockup">UIモック</option>
+                  </select>
+                </label>
+                <span id="uploadStatus">複数画像をまとめて追加できます</span>
+              </div>
+              <input id="assetFileInput" class="hidden" type="file" accept="image/png,image/jpeg,image/webp,image/gif" multiple>
+            </section>
+            <form id="editorForm" autocomplete="off"></form>
+          </section>
+          <aside class="preview-pane">
+            <div class="pane-heading sticky">
+              <div>
+                <p class="eyebrow">LIVE PREVIEW</p>
+                <h2>ゲーム内の見え方</h2>
+              </div>
+            </div>
+            <div id="previewPanel" class="preview-panel"></div>
+            <div id="validationPanel" class="validation-panel" aria-live="polite"></div>
+          </aside>
+        </section>
+      </main>
+    </div>
+    <footer class="footerbar">
+      <span id="contentVersion">Content —</span>
+      <span id="saveMessage">Configを読み込み中…</span>
+      <span>Ctrl+S 保存 · 入力中は自動下書き</span>
+    </footer>
+  </div>
+  <input id="importInput" class="hidden" type="file" accept="application/json,.json">
+  <input id="eventViewerFileInput" class="hidden" type="file" accept="image/png,image/jpeg,image/webp,image/gif">
+  <dialog id="eventImageDialog" class="event-image-dialog">
+    <button id="closeEventImageDialog" class="dialog-close" type="button" aria-label="閉じる">×</button>
+    <img id="eventImageDialogImage" alt="イベント画像の拡大表示">
+    <div id="eventImageDialogCaption" class="dialog-caption"></div>
+  </dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

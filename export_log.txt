@@ -1,0 +1,274 @@
+export started 2026/12/29 20:52:30.98 
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started プロジェクトの初期化 (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | ファイル構造をスキャン中...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | グローバルクラス名を読み込み中...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | GDExtensionを検証中...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | 自動読み込みスクリプトを作成中...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | プラグインを初期化中...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | ファイルスキャンを開始...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started グローバルクラスを登録中... (16 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  29% ] [90m[1mupdate_scripts_classes[22m | DataStore[39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  47% ] [90m[1mupdate_scripts_classes[22m | GameModel[39m[0m
+[  52% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1msavepack[22m | Started パック中 (102 steps)[39m[0m
+[   1% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/attack.wav-28bb19cfbfc8e34c7492ee24a18e63b1.sample[39m[0m
+[   1% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/attack.wav.import[39m[0m
+[   1% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/block.wav-7ee60b5003d495ec041038f8f2837572.sample[39m[0m
+[   1% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/block.wav.import[39m[0m
+[   2% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/click.wav-27aa35ee9c42ceac44a9a3bfa711e942.sample[39m[0m
+[   2% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/click.wav.import[39m[0m
+[   3% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/counter.wav-cc9c028f04d4b531a9d55af87275c093.sample[39m[0m
+[   3% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/counter.wav.import[39m[0m
+[   4% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/focus.wav-ee66477d54403a34a5618b9e1516ac36.sample[39m[0m
+[   4% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/focus.wav.import[39m[0m
+[   5% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/lose.wav-170680aa9b4e1bb0e832f27578f8dc26.sample[39m[0m
+[   5% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/lose.wav.import[39m[0m
+[   6% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/page.wav-21300ed9159d4c04a7e2716c86796f1e.sample[39m[0m
+[   6% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/page.wav.import[39m[0m
+[   6% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/power.wav-636ef913c41bec181cc6c470ebb7a025.sample[39m[0m
+[   6% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/power.wav.import[39m[0m
+[   7% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/win.wav-31b6e9eb9d899d7a7a4fe693208c126a.sample[39m[0m
+[   7% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/se/win.wav.import[39m[0m
+[   8% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/embers_and_echoes.wav-4bc694fa85be9908d628becd3744d0ae.sample[39m[0m
+[   8% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/embers_and_echoes.wav.import[39m[0m
+[   9% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/fallen_crown.wav-b34156041b3ddb2563625feb660e8cd5.sample[39m[0m
+[   9% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/fallen_crown.wav.import[39m[0m
+[  10% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/hollow_lantern.wav-4c75991771855c5c91af0bf939283cfd.sample[39m[0m
+[  10% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/hollow_lantern.wav.import[39m[0m
+[  11% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/iron_march.wav-e05cb2f42fa0329d05eb5f621ac8f841.sample[39m[0m
+[  11% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/iron_march.wav.import[39m[0m
+[  11% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/winding_paths.wav-34335e116c4434c8aa5d9c7d699783cf.sample[39m[0m
+[  11% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/audio/winding_paths.wav.import[39m[0m
+[  12% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/castle_town_progress_1.png-e0a54e5140653f155de0cd42da00cdd3.ctex[39m[0m
+[  12% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/campaign/castle_town_progress_1.png.import[39m[0m
+[  13% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/castle_town_progress_2.png-7027b4a25064c0d8fbad13c0a5b396b0.ctex[39m[0m
+[  13% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/campaign/castle_town_progress_2.png.import[39m[0m
+[  14% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/castle_town_progress_3.png-9151ff6a86929309e87c06a064c3b48a.ctex[39m[0m
+[  14% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/campaign/castle_town_progress_3.png.import[39m[0m
+[  15% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/mansion_progress_1.png-6f7e2e9ca98fcd430109a51901443fb8.ctex[39m[0m
+[  15% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/campaign/mansion_progress_1.png.import[39m[0m
+[  16% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/mansion_progress_2.png-b2196e332e155a9016a2f122f38ac4ae.ctex[39m[0m
+[  16% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/campaign/mansion_progress_2.png.import[39m[0m
+[  16% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/mansion_progress_3.png-8da2f9aab5668653d80e84d34f68afe8.ctex[39m[0m
+[  16% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/campaign/mansion_progress_3.png.import[39m[0m
+[  17% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/castle_progress_1.png-1f4cc98d5999870558df40c8d82c2167.ctex[39m[0m
+[  17% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/castle_progress_1.png.import[39m[0m
+[  18% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/castle_progress_2.png-2c378ec78e9ae43a62b8c18c52de45f7.ctex[39m[0m
+[  18% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/castle_progress_2.png.import[39m[0m
+[  19% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/castle_progress_3.png-a76cc61056e3624b854792b958c80995.ctex[39m[0m
+[  19% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/castle_progress_3.png.import[39m[0m
+[  20% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/chapel_progress_1.png-c568b5c85aa054084d4b370e678e923a.ctex[39m[0m
+[  20% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/chapel_progress_1.png.import[39m[0m
+[  21% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/chapel_progress_2.png-c1fa241368be531dd06ddbdf53417ac1.ctex[39m[0m
+[  21% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/chapel_progress_2.png.import[39m[0m
+[  22% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/chapel_progress_3.png-4aa9675f73cb1022d3c2148e1d79d2f8.ctex[39m[0m
+[  22% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/chapel_progress_3.png.import[39m[0m
+[  22% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/dungeon_progress_1.png-484e01ca4aad55a7cd3f631222a5ff9f.ctex[39m[0m
+[  22% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/dungeon_progress_1.png.import[39m[0m
+[  23% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/dungeon_progress_2.png-9d343ff507ab69c1d1c50d80e801f93a.ctex[39m[0m
+[  23% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/dungeon_progress_2.png.import[39m[0m
+[  24% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/dungeon_progress_3.png-91e0dc8801930f4dfd7082cc5cc75e84.ctex[39m[0m
+[  24% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/dungeon_progress_3.png.import[39m[0m
+[  25% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/goblin_hideout_dark.png-0e3a3cee191bc265ace434fb18b41aca.ctex[39m[0m
+[  25% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/goblin_hideout_dark.png.import[39m[0m
+[  26% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/market_progress_1.png-a67df1678c2be03fdf74bd63768172f8.ctex[39m[0m
+[  26% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/market_progress_1.png.import[39m[0m
+[  27% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/market_progress_2.png-4423a151ea9c2d2365ab4e99d243ea2c.ctex[39m[0m
+[  27% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/market_progress_2.png.import[39m[0m
+[  27% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/market_progress_3.png-82c220906b15e0ffc78d99db0e08bbd3.ctex[39m[0m
+[  27% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/market_progress_3.png.import[39m[0m
+[  28% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/npc_rumor_scene.png-b66f4b7d89c252231055132287bd6785.ctex[39m[0m
+[  28% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/npc_rumor_scene.png.import[39m[0m
+[  29% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/npc_silhouette_elder.png-6b4008f491734bb412a5513b20679973.ctex[39m[0m
+[  29% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/npc_silhouette_elder.png.import[39m[0m
+[  30% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/npc_silhouette_farmer.png-e8ce44a5fba6524834e3ebf7cf8aac19.ctex[39m[0m
+[  30% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/npc_silhouette_farmer.png.import[39m[0m
+[  31% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/npc_silhouette_merchant.png-562ba01b4632bbc683cdbceec83fe801.ctex[39m[0m
+[  31% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/npc_silhouette_merchant.png.import[39m[0m
+[  32% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/npc_silhouette_villager.png-0c99c438beaaeac63ea7a05a9c2e86e1.ctex[39m[0m
+[  32% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/npc_silhouette_villager.png.import[39m[0m
+[  32% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/town_progress_1.png-0a31f356d9f201b80312538a4c062804.ctex[39m[0m
+[  32% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/town_progress_1.png.import[39m[0m
+[  33% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/town_progress_2.png-9fd8f36de9fcb7a4c650833d6c9c16e4.ctex[39m[0m
+[  33% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/town_progress_2.png.import[39m[0m
+[  33% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/town_progress_3.png-4727e264dd224438e26be458f11648cb.ctex[39m[0m
+[  33% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/town_progress_3.png.import[39m[0m
+[  34% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_fields_progress_1.png-b7af136116c45c2947612d1e4329fa84.ctex[39m[0m
+[  34% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/village_fields_progress_1.png.import[39m[0m
+[  35% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_fields_progress_2.png-ead6d4679d968fc3804c61722bebb871.ctex[39m[0m
+[  35% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/village_fields_progress_2.png.import[39m[0m
+[  36% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_fields_progress_3.png-c61988de0663d32113fed9746f0d06a0.ctex[39m[0m
+[  36% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/village_fields_progress_3.png.import[39m[0m
+[  36% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_progress_1.png-16c1d18e339468b97a78eec59ad7b9a1.ctex[39m[0m
+[  36% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/village_progress_1.png.import[39m[0m
+[  37% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_progress_2.png-c42bb72d4093542aa2fa3e22205abb01.ctex[39m[0m
+[  37% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/village_progress_2.png.import[39m[0m
+[  38% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_progress_3.png-3e9e493a229cfd79a8128108c975201b.ctex[39m[0m
+[  38% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/village_progress_3.png.import[39m[0m
+[  39% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/world_map_human_kingdom.png-c53a20b93532bb5ebee6345b29ad4ced.ctex[39m[0m
+[  39% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/layout_refresh/world_map_human_kingdom.png.import[39m[0m
+[  40% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_outskirts.png-a2b2537f99240af76259a830cee7365b.ctex[39m[0m
+[  40% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/backgrounds/village_outskirts.png.import[39m[0m
+[  41% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/archer.png-c5655956371a3f556f41b4556a35c3c3.ctex[39m[0m
+[  41% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/archer.png.import[39m[0m
+[  42% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/knight.png-f3ec848f111afb7647d0d07ae4677b40.ctex[39m[0m
+[  42% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/knight.png.import[39m[0m
+[  42% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/mage.png-f41e456de04554b04b59dcb9fee35a23.ctex[39m[0m
+[  42% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/mage.png.import[39m[0m
+[  43% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/mage_apprentice.png-687d491a9dc0227ad006a61a468f68bb.ctex[39m[0m
+[  43% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/mage_apprentice.png.import[39m[0m
+[  44% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/maid.png-db9682048da4f639711f80793adcadb2.ctex[39m[0m
+[  44% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/maid.png.import[39m[0m
+[  45% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/noble_lady.png-3074343f441bce1f64a4d64d43ed1c37.ctex[39m[0m
+[  45% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/noble_lady.png.import[39m[0m
+[  46% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/princess.png-0264c3dd14b5d2c580b9e5980c76c4cc.ctex[39m[0m
+[  46% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/princess.png.import[39m[0m
+[  47% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/tavern_hostess.png-db2b00a6c70d70355f8a516d1b318d02.ctex[39m[0m
+[  47% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/tavern_hostess.png.import[39m[0m
+[  47% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/thief.png-7dd169bff2d8d68aa1f90a7aca47a8ab.ctex[39m[0m
+[  47% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/thief.png.import[39m[0m
+[  48% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/town_02.png-8fdcb41b19d38a103dbda108f90d050e.ctex[39m[0m
+[  48% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/town_02.png.import[39m[0m
+[  49% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_03.png-d326ea6b48a7aad7ba24e01695f9fdc5.ctex[39m[0m
+[  49% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/campaign/village_03.png.import[39m[0m
+[  50% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/adventurer_adult.png-76204c4e96d9f302b997cd271cc8569b.ctex[39m[0m
+[  50% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/adventurer_adult.png.import[39m[0m
+[  51% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/apprentice_adventurer_adult.png-fe86c30b16864294116ccc3bf3876112.ctex[39m[0m
+[  51% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/apprentice_adventurer_adult.png.import[39m[0m
+[  52% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/sister_adult.png-84c6e6e6e8d460b9c403eac9ff4b59ad.ctex[39m[0m
+[  52% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/sister_adult.png.import[39m[0m
+[  52% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/town_adult.png-491afa6e3781262ee1a740f1e6763dff.ctex[39m[0m
+[  52% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/town_adult.png.import[39m[0m
+[  53% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_adult_02.png-cfc236647a966c52ff15f5e8434af080.ctex[39m[0m
+[  53% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/village_adult_02.png.import[39m[0m
+[  54% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_adult_cutin.png-7e9e8098791e057fe3cf84e6bf1f4146.ctex[39m[0m
+[  54% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/village_adult_cutin.png.import[39m[0m
+[  55% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_adult_damaged.png-b9d7aa4a0c9c9f47337e1760f93e3a80.ctex[39m[0m
+[  55% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/village_adult_damaged.png.import[39m[0m
+[  56% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/village_adult_frightened.png-59cdf2d87e69e900595a53a2d97985ca.ctex[39m[0m
+[  56% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/generated/characters/village_adult_frightened.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/battle_ui_concept.png-44a86c67a588b908daedec53f799d1f1.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/mockups/battle_ui_concept.png.import[39m[0m
+[  57% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/character_01.png-05f5b26aeb13b2735b28b2fdb40aebb6.ctex[39m[0m
+[  57% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/placeholders/generated/character_01.png.import[39m[0m
+[  58% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/cutin_01.png-c169b3527770013e0513648d6461053d.ctex[39m[0m
+[  58% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/placeholders/generated/cutin_01.png.import[39m[0m
+[  59% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/event_cg_01.png-0a025aec2b0ec56125c76f008134e297.ctex[39m[0m
+[  59% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/placeholders/generated/event_cg_01.png.import[39m[0m
+[  60% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/map_01.png-d50bf8c0667ad11fee552f0aa3e59e57.ctex[39m[0m
+[  60% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/placeholders/generated/map_01.png.import[39m[0m
+[  61% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/placeholders/generated/placeholder_manifest.json[39m[0m
+[  62% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/abilities.svg-b6ace4d7ace0797632fd31cef61c6f69.ctex[39m[0m
+[  62% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/abilities.svg.import[39m[0m
+[  63% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/attack.svg-29974f53a3a816f88c3d73173664649e.ctex[39m[0m
+[  63% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/attack.svg.import[39m[0m
+[  63% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/button_frame.svg-3982430f4543e4e05721c55df8fab2cb.ctex[39m[0m
+[  63% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/button_frame.svg.import[39m[0m
+[  64% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/dispatch.svg-6091662658aacd32eaa5d64b381e7d00.ctex[39m[0m
+[  64% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/dispatch.svg.import[39m[0m
+[  65% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/event.svg-afb4a3ccac50484383aabf0831ba04af.ctex[39m[0m
+[  65% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/event.svg.import[39m[0m
+[  66% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/explore.svg-5dd0d39227610eb8a7fc323c1a0dcea1.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/explore.svg.import[39m[0m
+[  66% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/focus.svg-6b86565baaec91365f7ee465e4eed2e7.ctex[39m[0m
+[  66% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/focus.svg.import[39m[0m
+[  67% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/food.svg-86a263f0f78afd99fe7e10807f936518.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/food.svg.import[39m[0m
+[  67% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/gallery.svg-5c426dc425bfdd41afb6f5cd155ab468.ctex[39m[0m
+[  67% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/gallery.svg.import[39m[0m
+[  68% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/goblins.svg-74edbad8a09d4e2f5209281ebb8386d0.ctex[39m[0m
+[  68% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/goblins.svg.import[39m[0m
+[  69% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/guard.svg-9c081688cad4b4ca6eca0399501a5745.ctex[39m[0m
+[  69% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/guard.svg.import[39m[0m
+[  70% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/home.svg-a2c494c99e8219fc02589e412d5f55d8.ctex[39m[0m
+[  70% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/home.svg.import[39m[0m
+[  71% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/load.svg-e0f349c40cf5a3aae2f2ffbba8718e3f.ctex[39m[0m
+[  71% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/load.svg.import[39m[0m
+[  72% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/music.svg-cc2d5bd6427cacad5384e08e964f3044.ctex[39m[0m
+[  72% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/music.svg.import[39m[0m
+[  72% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/save.svg-44204144f338bd2ba02efbdaf0af2718.ctex[39m[0m
+[  72% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/save.svg.import[39m[0m
+[  73% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/turn.svg-c137272e0cee4e4964f3198a80431866.ctex[39m[0m
+[  73% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/ui/engraved/turn.svg.import[39m[0m
+[  74% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/imported/goblin_warrior.png-ff2b44ccc647585daf975f123322b066.ctex[39m[0m
+[  74% ] [90m[1msavepack[22m | ファイルの保存中: res://assets/units/goblin_warrior.png.import[39m[0m
+[  75% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui_upgrade_test.gdc[39m[0m
+[  76% ] [90m[1msavepack[22m | ファイルの保存中: res://content/game_data.json[39m[0m
+[  77% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/sound_director.gdc[39m[0m
+[  77% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/music_director.gdc[39m[0m
+[  78% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/exported/133200997/export-c15e34612414d17b7b969e2a1918e90d-battle_effect_player.scn[39m[0m
+[  79% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/exported/133200997/export-4b04ca44b45152394d3a3544d783b4e7-cut_in_player.scn[39m[0m
+[  80% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn[39m[0m
+[  81% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/regression_harness.gdc[39m[0m
+[  82% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/effects/battle_effect_player.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/effects/cut_in_player.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui/engraved_icons.gdc[39m[0m
+[  84% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui/event_reader.gdc[39m[0m
+[  85% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui/game_theme.gdc[39m[0m
+[  86% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui/goblin_squad.gdc[39m[0m
+[  87% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/battle_presentation_test.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/battle_tactics.gdc[39m[0m
+[  88% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/campaign_guide.gdc[39m[0m
+[  89% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/campaign_v4_acceptance.gdc[39m[0m
+[  90% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/campaign_v4_test.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/campaign_v4_visual_test.gdc[39m[0m
+[  92% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/data_store.gdc[39m[0m
+[  93% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/discovery_event_test.gdc[39m[0m
+[  93% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/full_progression_test.gdc[39m[0m
+[  94% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/game_model.gdc[39m[0m
+[  95% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/gif_loader.gdc[39m[0m
+[  96% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/identity_audio_test.gdc[39m[0m
+[  97% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/main.gdc[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/model_strategy_test.gdc[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui_upgrade_test.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/sound_director.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/music_director.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scenes/effects/battle_effect_player.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scenes/effects/cut_in_player.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scenes/main.tscn.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/regression_harness.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/effects/battle_effect_player.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/effects/cut_in_player.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui/engraved_icons.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui/event_reader.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui/game_theme.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/ui/goblin_squad.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/battle_presentation_test.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/battle_tactics.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/campaign_guide.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/campaign_v4_acceptance.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/campaign_v4_test.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/campaign_v4_visual_test.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/data_store.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/discovery_event_test.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/full_progression_test.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/game_model.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/gif_loader.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/identity_audio_test.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/main.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://scripts/model_strategy_test.gd.remap[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/global_script_class_cache.cfg[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://.godot/uid_cache.bin[39m[0m
+[  98% ] [90m[1msavepack[22m | ファイルの保存中: res://project.binary[39m[0m
+[92m[ DONE ][39m [1msavepack[22m
+[0m
+exitcode=0 

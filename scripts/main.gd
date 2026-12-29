@@ -1,0 +1,1530 @@
+extends Control
+
+const GAME_UI = preload("res://scripts/ui/game_theme.gd")
+const EVENT_READER = preload("res://scripts/ui/event_reader.gd")
+const GOBLIN_SQUAD = preload("res://scripts/ui/goblin_squad.gd")
+
+const CUTIN_SCENE := preload("res://scenes/effects/cut_in_player.tscn")
+const EFFECT_SCENE := preload("res://scenes/effects/battle_effect_player.tscn")
+const DATA_STORE_SCRIPT := preload("res://scripts/data_store.gd")
+const GAME_MODEL_SCRIPT := preload("res://scripts/game_model.gd")
+
+var store = DATA_STORE_SCRIPT.new()
+var model = GAME_MODEL_SCRIPT.new()
+var cutin_player: CanvasLayer
+var effect_player: CanvasLayer
+var music_director: CanvasLayer
+var sound_director: Node
+
+var main_vbox: VBoxContainer
+var shell_background: TextureRect
+var top_panel: PanelContainer
+var content_panel: PanelContainer
+var footer_panel: PanelContainer
+var footer_navigation: Control
+var content_root: Control
+var stats_label: Label
+var stat_value_labels: Dictionary = {}
+var message_label: Label
+var battle_widgets: Dictionary = {}
+var current_stage_id := ""
+var current_stage_progress_view := 0
+var pending_battle_character_condition: Dictionary = {}
+var reader_preferences: Dictionary = {"auto": false, "fontSize": 22}
+var event_history: Array = []
+var screen_mode := "title"
+var battle_busy := false
+
+
+const COLORS := {
+	"background": Color("050806"),
+	"panel": Color("0b110de8"),
+	"panel_alt": Color("151d14ef"),
+	"line": Color("53613a"),
+	"text": Color("f1ead8"),
+	"muted": Color("b2aa91"),
+	"accent": Color("a7ce45"),
+	"cyan": Color("d2a94e"),
+	"danger": Color("de6655"),
+	"parchment": Color("ead9a8f5"),
+	"parchment_light": Color("f4e8c5f8"),
+	"ink": Color("352a1c"),
+	"wood": Color("705337"),
+	"green": Color("57943d"),
+	"green_hover": Color("70ad4e"),
+	"green_pressed": Color("3c6f2d"),
+	"green_dark": Color("315d2a"),
+}
+
+
+func _ready() -> void:
+	_build_shell()
+	if not store.load_from_path():
+		_show_fatal_error("Configの読み込みに失敗しました\n%s" % "\n".join(store.errors))
+		return
+	shell_background.texture = store.load_texture(String(store.data.get("settings", {}).get("hideoutBackgroundImageId", "")))
+	model.reset(store.data)
+	model.load_gallery_unlocks()
+	cutin_player = CUTIN_SCENE.instantiate() as CanvasLayer
+	effect_player = EFFECT_SCENE.instantiate() as CanvasLayer
+	add_child(effect_player)
+	add_child(cutin_player)
+	sound_director = preload("res://scripts/sound_director.gd").new()
+	add_child(sound_director)
+	sound_director.setup(float(store.data.settings.get("audio", {}).get("seVolume", 0.55)))
+	music_director = preload("res://scripts/music_director.gd").new()
+	add_child(music_director)
+	music_director.setup(self)
+	_update_stats()
+	var args := OS.get_cmdline_user_args()
+	var test_suite: Node
+	if Array(args).any(func(arg): return String(arg).contains("test")):
+		test_suite = load("res://scripts/regression_harness.gd").new(self)
+		add_child(test_suite)
+	if "--self-test" in args:
+		test_suite.call_deferred("_run_self_test")
+	elif "--smoke-test" in args:
+		test_suite.call_deferred("_run_smoke_test")
+	elif "--ui-test" in args:
+		test_suite.call_deferred("_run_ui_input_test")
+	elif "--visual-test-standard" in args:
+		test_suite.call_deferred("_run_visual_mvp_test", "standard")
+	elif "--visual-test-all-hara-max" in args:
+		test_suite.call_deferred("_run_visual_mvp_test", "all_hara_max")
+	elif "--full-progression-test" in args:
+		test_suite.call_deferred("_run_full_progression_test")
+	elif "--visual-full-progression-test" in args:
+		test_suite.call_deferred("_run_visual_full_progression_test")
+	else:
+		_show_title()
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("quick_save"):
+		_save_game()
+	elif event.is_action_pressed("quick_load"):
+		_load_game()
+
+
+func _build_shell() -> void:
+	shell_background = TextureRect.new()
+	shell_background.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	shell_background.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	shell_background.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	shell_background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	shell_background.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(shell_background)
+
+	var background := ColorRect.new()
+	background.color = Color(0.015, 0.025, 0.018, 0.66)
+	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	background.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(background)
+
+	var margin := MarginContainer.new()
+	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	margin.add_theme_constant_override("margin_left", 18)
+	margin.add_theme_constant_override("margin_top", 14)
+	margin.add_theme_constant_override("margin_right", 18)
+	margin.add_theme_constant_override("margin_bottom", 12)
+	add_child(margin)
+
+	main_vbox = VBoxContainer.new()
+	main_vbox.add_theme_constant_override("separation", 9)
+	margin.add_child(main_vbox)
+
+	top_panel = PanelContainer.new()
+	top_panel.custom_minimum_size.y = 62
+	top_panel.add_theme_stylebox_override("panel", _style(Color("090c08d9"), 14, COLORS.wood))
+	main_vbox.add_child(top_panel)
+	var top_margin := MarginContainer.new()
+	top_margin.add_theme_constant_override("margin_left", 12)
+	top_margin.add_theme_constant_override("margin_right", 12)
+	top_margin.add_theme_constant_override("margin_top", 8)
+	top_margin.add_theme_constant_override("margin_bottom", 8)
+	top_panel.add_child(top_margin)
+	var top_row := HBoxContainer.new()
+	top_row.add_theme_constant_override("separation", 10)
+	top_margin.add_child(top_row)
+	var title_box := VBoxContainer.new()
+	title_box.custom_minimum_size.x = 205
+	title_box.alignment = BoxContainer.ALIGNMENT_CENTER
+	top_row.add_child(title_box)
+	var eyebrow := _label("巣穴の記録", 11, COLORS.accent)
+	title_box.add_child(eyebrow)
+	var title := _label("GOBLIN DOMINION", 22, COLORS.text)
+	title_box.add_child(title)
+	for stat_definition in [
+		{"key": "turn", "icon": "T", "caption": "ターン"},
+		{"key": "food", "icon": "F", "caption": "食料"},
+		{"key": "goblins", "icon": "G", "caption": "ゴブリン"},
+		{"key": "abilities", "icon": "A", "caption": "特殊能力"},
+	]:
+		top_row.add_child(_stat_card(String(stat_definition.key), String(stat_definition.icon), String(stat_definition.caption)))
+	stats_label = _label("", 1, Color.TRANSPARENT)
+	stats_label.visible = false
+	top_row.add_child(stats_label)
+
+	content_panel = PanelContainer.new()
+	content_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	content_panel.add_theme_stylebox_override("panel", _style(Color("060906b8"), 12, COLORS.wood))
+	main_vbox.add_child(content_panel)
+
+	footer_panel = PanelContainer.new()
+	footer_panel.custom_minimum_size.y = 30
+	footer_panel.add_theme_stylebox_override("panel", _style(Color("090d09e8"), 8, COLORS.wood))
+	main_vbox.add_child(footer_panel)
+	message_label = _label("起動中…", 13, COLORS.muted)
+	message_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	message_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	footer_panel.add_child(message_label)
+
+
+func _stat_card(stat_key: String, icon_text: String, caption: String) -> PanelContainer:
+	var panel := PanelContainer.new()
+	panel.custom_minimum_size = Vector2(150, 42)
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.add_theme_stylebox_override("panel", _style(Color("201e17f2"), 1, COLORS.wood, 2))
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 10)
+	panel.add_child(row)
+	var icon_panel := PanelContainer.new()
+	icon_panel.custom_minimum_size = Vector2(40, 40)
+	icon_panel.add_theme_stylebox_override("panel", _style(Color("151912"), 0, COLORS.wood, 1))
+	row.add_child(icon_panel)
+	var icon := GAME_UI.art(GAME_UI.ICONS.texture(stat_key))
+	icon.custom_minimum_size = Vector2(28, 28)
+	icon_panel.add_child(icon)
+	var copy := VBoxContainer.new()
+	copy.alignment = BoxContainer.ALIGNMENT_CENTER
+	copy.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(copy)
+	var caption_label := _label(caption, 12, COLORS.muted)
+	copy.add_child(caption_label)
+	var value_label := _label("--", 19, COLORS.parchment_light)
+	value_label.add_theme_font_size_override("font_size", 19)
+	copy.add_child(value_label)
+	stat_value_labels[stat_key] = value_label
+	return panel
+
+
+func _clear_content(immersive := false) -> VBoxContainer:
+	_hide_base_footer_navigation()
+	top_panel.visible = not immersive
+	footer_panel.visible = not immersive
+	if content_root and is_instance_valid(content_root):
+		content_root.get_parent().remove_child(content_root)
+		content_root.queue_free()
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 12)
+	box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	box.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	if immersive:
+		var frame := StyleBoxEmpty.new()
+		content_panel.add_theme_stylebox_override("panel", frame)
+		content_panel.add_child(box)
+		content_root = box
+	else:
+		content_panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("0b110cc9"), Color("536046")))
+		var scroll := ScrollContainer.new()
+		scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+		scroll.follow_focus = true
+		content_panel.add_child(scroll)
+		var margin := MarginContainer.new()
+		margin.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		margin.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		_set_margins(margin, 4, 4)
+		scroll.add_child(margin)
+		margin.add_child(box)
+		content_root = scroll
+	return box
+
+
+func _show_title() -> void:
+	screen_mode = "title"
+	var box := _clear_content(true)
+	var scene := Control.new()
+	scene.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	box.add_child(scene)
+	var background := GAME_UI.art(store.load_texture(String(store.data.settings.get("hideoutBackgroundImageId", ""))), true)
+	_anchor_control(background, 0, 0, 1, 1)
+	scene.add_child(background)
+	var shade := ColorRect.new()
+	shade.color = Color("10160b8f")
+	shade.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_anchor_control(shade, 0, 0, 1, 1)
+	scene.add_child(shade)
+	var title_panel := PanelContainer.new()
+	_anchor_control(title_panel, 0.05, 0.16, 0.53, 0.87)
+	title_panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("10170fe8")))
+	scene.add_child(title_panel)
+	var menu := VBoxContainer.new()
+	menu.add_theme_constant_override("separation", 16)
+	title_panel.add_child(menu)
+	menu.add_child(_label("◆  G O B L I N   D O M I N I O N", 15, COLORS.cyan))
+	var title := _label(String(store.data.settings.get("presentation", {}).get("title", store.data.settings.get("gameTitle", "Goblin Dominion"))), 38, COLORS.text)
+	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	menu.add_child(title)
+	var subtitle := _label(String(store.data.settings.get("presentation", {}).get("subtitle", "最弱の一匹から、城を陥とす勢力へ。")), 18, COLORS.muted)
+	subtitle.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	menu.add_child(subtitle)
+	menu.add_spacer(false)
+	menu.add_child(_button("ゲーム開始", _start_tutorial, true))
+	var continue_button := _button("セーブデータから再開", _load_game)
+	continue_button.disabled = not FileAccess.file_exists("user://save_campaign_v4.json")
+	menu.add_child(continue_button)
+	menu.add_child(_button(_menu_label("gallery", "イベントCG回想"), _show_event_gallery))
+	var footnote := _label("探索  ─  イベント  ─  勢力強化  ─  城の攻略", 16, COLORS.parchment_light)
+	_anchor_control(footnote, 0.59, 0.87, 0.98, 0.97)
+	footnote.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	scene.add_child(footnote)
+
+
+func _show_event_gallery() -> void:
+	screen_mode = "gallery"
+	model.load_gallery_unlocks()
+	var box := _clear_content()
+	message_label.text = "一度見たキャラクターイベントを回想できます"
+	var header := HBoxContainer.new()
+	header.add_theme_constant_override("separation", 18)
+	box.add_child(header)
+	var heading_box := VBoxContainer.new()
+	heading_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	header.add_child(heading_box)
+	heading_box.add_child(_label("イベントCG回想", 34, COLORS.accent))
+	var note := _label("キャラクターに紐付くイベントだけが対象です。回想ではゲーム進行・状態値・ターンを変更しません。", 15, COLORS.muted)
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	heading_box.add_child(note)
+	var entries := model.unlocked_character_event_gallery_entries()
+	var total := model.character_event_gallery_candidates().size()
+	var count_label := _label("UNLOCKED  %d / %d" % [entries.size(), total], 18, COLORS.cyan)
+	count_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	header.add_child(count_label)
+	var separator := HSeparator.new()
+	separator.add_theme_color_override("separator", COLORS.line)
+	box.add_child(separator)
+	if entries.is_empty():
+		var empty_panel := PanelContainer.new()
+		empty_panel.custom_minimum_size.y = 300
+		empty_panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 10, COLORS.line))
+		box.add_child(empty_panel)
+		var empty_label := _label("まだ回想できるイベントCGはありません。\nゲーム中にキャラクターイベントを見ると、自動で解放されます。", 20, COLORS.muted)
+		empty_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		empty_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		empty_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		empty_panel.add_child(empty_label)
+	else:
+		var grid := GridContainer.new()
+		grid.columns = 3
+		grid.add_theme_constant_override("h_separation", 14)
+		grid.add_theme_constant_override("v_separation", 14)
+		box.add_child(grid)
+		for event_definition in entries:
+			grid.add_child(_event_gallery_card(event_definition))
+	_dock_continue("タイトルへ戻る", _show_title)
+
+
+func _event_gallery_card(event_data: Dictionary) -> PanelContainer:
+	var panel := PanelContainer.new()
+	panel.custom_minimum_size = Vector2(285, 420)
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 10, COLORS.line))
+	var margin := MarginContainer.new()
+	_set_margins(margin, 12, 12)
+	panel.add_child(margin)
+	var card := VBoxContainer.new()
+	card.add_theme_constant_override("separation", 9)
+	margin.add_child(card)
+	var preview := TextureRect.new()
+	preview.custom_minimum_size.y = 280
+	preview.texture = store.load_texture(_event_gallery_preview_image_id(event_data))
+	preview.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	preview.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	preview.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	card.add_child(preview)
+	var character := model.get_entity("characters", String(event_data.get("characterId", "")))
+	card.add_child(_label(String(character.get("displayName", event_data.get("characterId", ""))), 14, COLORS.cyan))
+	var event_name := _label(String(event_data.get("displayName", event_data.get("id", ""))), 18, COLORS.text)
+	event_name.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	event_name.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	card.add_child(event_name)
+	var event_id := String(event_data.get("id", ""))
+	card.add_child(_button("回想する", func(): _show_event(event_id, _show_event_gallery, true), true))
+	return panel
+
+
+func _event_gallery_preview_image_id(event_data: Dictionary) -> String:
+	for node in event_data.get("nodes", []):
+		var image_id := String(node.get("eventCgId", ""))
+		if not image_id.is_empty():
+			return image_id
+	return ""
+
+
+func _start_tutorial() -> void:
+	model.reset(store.data)
+	model.load_gallery_unlocks()
+	_show_event("event_intro", func(): _show_battle("battle_tutorial_swordswoman"))
+
+
+func _show_event(event_id: String, on_complete: Callable = Callable(), replay := false) -> void:
+	event_history.clear()
+	var event_data = model.get_entity("events", event_id)
+	if event_data.is_empty():
+		message_label.text = "イベントが見つかりません: %s" % event_id
+		if on_complete.is_valid(): on_complete.call()
+		return
+	if not replay:
+		model.unlock_character_event_gallery(event_id)
+	_show_event_node(event_data, 0, on_complete, replay)
+
+
+func _show_event_node(event_data: Dictionary, node_index: int, on_complete: Callable, replay := false) -> void:
+	var nodes: Array = event_data.get("nodes", [])
+	if node_index >= nodes.size():
+		if not replay: model.complete_event(String(event_data.id))
+		if on_complete.is_valid(): on_complete.call()
+		return
+	screen_mode = "event"
+	var node: Dictionary = nodes[node_index]
+	event_history.append({"speaker": node.get("speaker", ""), "text": node.get("text", "")})
+	if event_history.size() > 200: event_history.pop_front()
+	var box := _clear_content(true)
+	var reader := EVENT_READER.new()
+	box.add_child(reader)
+	reader.setup(store, event_data, node_index, event_history, reader_preferences)
+	reader.advance_requested.connect(func():
+		sound_director.play("page")
+		var next_index := node_index + 1
+		var next_id := String(node.get("nextNodeId", ""))
+		if not next_id.is_empty():
+			for index in range(nodes.size()):
+				if String(nodes[index].get("id", "")) == next_id:
+					next_index = index
+					break
+		_show_event_node(event_data, next_index, on_complete, replay)
+	)
+	reader.skip_requested.connect(func(): _show_event_node(event_data, nodes.size(), on_complete, replay))
+
+
+func _show_battle(battle_id: String) -> void:
+	var started = model.start_battle(battle_id)
+	if not started.get("ok", false):
+		_show_fatal_error(String(started.get("error", "戦闘を開始できません")))
+		return
+	screen_mode = "battle"
+	battle_busy = false
+	var battle: Dictionary = model.active_battle.definition
+	var enemy: Dictionary = model.get_entity("characters", String(battle.enemyCharacterId))
+	var box := _clear_content(true)
+	var stage := Control.new()
+	stage.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	stage.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	stage.clip_contents = true
+	box.add_child(stage)
+	var background_id := String(battle.get("backgroundImageId", ""))
+	if background_id.is_empty(): background_id = _stage_background_image_id(current_stage_id)
+	if background_id.is_empty(): background_id = String(store.data.settings.get("hideoutBackgroundImageId", ""))
+	var background := GAME_UI.art(store.load_texture(background_id), true)
+	_anchor_control(background, 0, 0, 1, 1)
+	background.modulate = Color(0.56, 0.59, 0.51)
+	stage.add_child(background)
+	var enemy_card := Control.new()
+	_anchor_control(enemy_card, 0.35, 0.015, 1.0, 0.80)
+	stage.add_child(enemy_card)
+	var enemy_image := GAME_UI.art(store.load_texture(store.character_asset_id(enemy, "battleImageId")))
+	_anchor_control(enemy_image, 0, 0, 1, 1)
+	enemy_card.add_child(enemy_image)
+	var title := _label("◆  %s" % battle.get("displayName", "戦闘"), 18, COLORS.text)
+	if battle.has("recommendedGoblins"):
+		title.text += "  /  推奨兵力 %d体" % int(battle.recommendedGoblins)
+	_anchor_control(title, 0.025, 0.025, 0.48, 0.08)
+	stage.add_child(title)
+	var player_card := PanelContainer.new()
+	_anchor_control(player_card, 0.025, 0.49, 0.35, 0.74)
+	player_card.add_theme_stylebox_override("panel", GAME_UI.panel(Color("10190de8")))
+	stage.add_child(player_card)
+	var player_status_box := VBoxContainer.new()
+	player_status_box.add_theme_constant_override("separation", 8)
+	player_card.add_child(player_status_box)
+	player_status_box.add_child(_label("あなたのゴブリン部隊", 20, COLORS.parchment_light))
+	var player_hp := _label("HP", 18, COLORS.text)
+	player_status_box.add_child(player_hp)
+	var player_bar := _health_bar(COLORS.accent)
+	player_status_box.add_child(player_bar)
+	var strategy_hint := _label("兵力が攻撃力になる。強攻撃には守りを。", 13, COLORS.muted)
+	strategy_hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	player_status_box.add_child(strategy_hint)
+	var squad := GOBLIN_SQUAD.new()
+	_anchor_control(squad, 0.025, 0.28, 0.35, 0.49)
+	stage.add_child(squad)
+	squad.sprite = store.load_texture(String(store.data.settings.battle.get("goblinImageId", "goblin_warrior")))
+	var enemy_status := PanelContainer.new()
+	_anchor_control(enemy_status, 0.025, 0.10, 0.32, 0.28)
+	enemy_status.add_theme_stylebox_override("panel", GAME_UI.panel(Color("191911de")))
+	stage.add_child(enemy_status)
+	var enemy_status_box := VBoxContainer.new()
+	enemy_status_box.add_theme_constant_override("separation", 6)
+	enemy_status.add_child(enemy_status_box)
+	enemy_status_box.add_child(_label(String(enemy.get("displayName", "相手")), 23, COLORS.parchment_light))
+	var enemy_hp := _label("HP", 16, COLORS.text)
+	enemy_status_box.add_child(enemy_hp)
+	var enemy_bar := _health_bar(Color("cc8463"))
+	enemy_status_box.add_child(enemy_bar)
+	var intent_panel := PanelContainer.new()
+	_anchor_control(intent_panel, 0.37, 0.675, 0.975, 0.745)
+	intent_panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("10190de8")))
+	stage.add_child(intent_panel)
+	var intent := _label("", 15, COLORS.parchment_light)
+	intent_panel.add_child(intent)
+	var action_panel := PanelContainer.new()
+	_anchor_control(action_panel, 0.025, 0.76, 0.975, 0.975)
+	action_panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("0b140ff5")))
+	stage.add_child(action_panel)
+	var action_row := HBoxContainer.new()
+	action_row.add_theme_constant_override("separation", 14)
+	action_panel.add_child(action_row)
+	var battle_dialogue := _label("① 相手の構えを読む\n② 行動後の兵力を比べる\n③ 部隊へ指示を出す", 15, COLORS.text)
+	battle_dialogue.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	battle_dialogue.custom_minimum_size.x = 230
+	battle_dialogue.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	battle_dialogue.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	action_row.add_child(battle_dialogue)
+	var buttons: Dictionary = {}
+	var forecasts: Dictionary = {}
+	for definition in [["attack", "勢力攻撃"], ["guard", "守りながら攻撃"], ["focus", "集中"]]:
+		var column := VBoxContainer.new()
+		column.custom_minimum_size.x = 205
+		column.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		action_row.add_child(column)
+		var forecast := _label("", 14, COLORS.muted)
+		forecast.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		column.add_child(forecast)
+		var action_id := String(definition[0])
+		var button := _button(String(definition[1]), func(id = action_id): _battle_attack(id), action_id == "attack")
+		button.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		column.add_child(button)
+		buttons[action_id] = button
+		forecasts[action_id] = forecast
+	battle_widgets = {"squad": squad, "intent": intent, "playerCard": player_card, "enemyCard": enemy_card, "playerHp": player_hp, "enemyHp": enemy_hp, "playerBar": player_bar, "enemyBar": enemy_bar, "enemyImage": enemy_image, "battleDialogue": battle_dialogue, "attackButton": buttons.attack, "actionButtons": buttons, "forecasts": forecasts}
+	_update_battle_widgets()
+
+
+func _battle_card(title_text: String, caption: String, texture: Texture2D, accent: Color) -> PanelContainer:
+	var panel := PanelContainer.new()
+	panel.name = "BattleCard"
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 12, accent))
+	var margin := MarginContainer.new()
+	margin.name = "Margin"
+	for side in ["left", "top", "right", "bottom"]:
+		margin.add_theme_constant_override("margin_%s" % side, 16)
+	panel.add_child(margin)
+	var box := VBoxContainer.new()
+	box.name = "Box"
+	box.add_theme_constant_override("separation", 9)
+	margin.add_child(box)
+	var caption_label := _label(caption, 11, accent)
+	box.add_child(caption_label)
+	var title := _label(title_text, 22, COLORS.text)
+	box.add_child(title)
+	var image := TextureRect.new()
+	image.custom_minimum_size = Vector2(0, 250)
+	image.texture = texture
+	image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	image.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	image.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	box.add_child(image)
+	var hp_label := _label("HP", 15, COLORS.text)
+	hp_label.name = "HpLabel"
+	box.add_child(hp_label)
+	var hp_bar := ProgressBar.new()
+	hp_bar.name = "HpBar"
+	hp_bar.custom_minimum_size.y = 24
+	hp_bar.show_percentage = false
+	box.add_child(hp_bar)
+	return panel
+
+
+func _battle_attack(action_id: String = "attack") -> void:
+	if battle_busy or screen_mode != "battle": return
+	battle_busy = true
+	for button in battle_widgets.actionButtons.values(): button.disabled = true
+	var enemy_card: Control = battle_widgets.enemyCard
+	var effect_id := String(model.active_battle.definition.get("effectId", "battle_effect_basic_hit"))
+	var forecast: Dictionary = model.get_battle_forecast(action_id)
+	battle_widgets.battleDialogue.text = "部隊の指示：%s" % forecast.get("label", "")
+	await battle_widgets.squad.perform(action_id)
+	var target: Control = battle_widgets.squad if action_id == "focus" else enemy_card
+	var effect_kind := "focus" if action_id == "focus" else ("power" if forecast.get("focusReady", false) else action_id)
+	sound_director.play("attack" if effect_kind == "guard" else effect_kind)
+	effect_player.play_effect(StringName(effect_id), target.global_position + target.size * 0.5, target, effect_kind, int(forecast.get("enemyDamage", 0)))
+	await effect_player.effect_finished
+	if int(forecast.get("enemyCounterDamage", 0)) > 0:
+		battle_widgets.battleDialogue.text = "相手の反撃！" if action_id == "attack" else "部隊が反撃に備える！"
+		var squad: Control = battle_widgets.squad
+		sound_director.play("counter" if action_id == "attack" else "block")
+		effect_player.play_effect(&"enemy_counter", squad.global_position + squad.size * 0.5, squad, "counter" if action_id == "attack" else "block", int(forecast.enemyCounterDamage))
+		await effect_player.effect_finished
+	var result: Dictionary = model.player_attack_turn(action_id)
+	_update_battle_widgets()
+	var battle_message := "与えたダメージ %d ／ 受けたダメージ %d\n有効ゴブリン %d体" % [result.get("enemyDamage", 0), result.get("enemyCounterDamage", 0), model.active_goblin_count(int(model.active_battle.partyCurrentHp))]
+	if action_id == "focus": battle_message = "集中した。次の攻撃が強化される。\n受けたダメージ %d" % result.get("enemyCounterDamage", 0)
+	message_label.text = battle_message
+	battle_widgets.battleDialogue.text = battle_message
+	if result.get("triggerCutin", false):
+		var enemy: Dictionary = model.get_entity("characters", String(model.active_battle.definition.enemyCharacterId))
+		cutin_player.play_cutin(StringName("recruitable_half_hp"), store.load_texture(store.character_asset_id(enemy, "cutinImageId", "cutin_01")), String(enemy.get("displayName", "")))
+		await cutin_player.cutin_finished
+	if result.get("ended", false):
+		await get_tree().create_timer(0.35).timeout
+		_finish_battle(String(result.get("result", "")))
+	else:
+		battle_busy = false
+		_update_battle_widgets()
+
+
+func _update_battle_widgets() -> void:
+	if battle_widgets.is_empty(): return
+	var battle: Dictionary = model.active_battle
+	var current_hp := int(battle.partyCurrentHp)
+	var max_hp := int(battle.partyMaxHp)
+	battle_widgets.playerHp.text = "HP  %d / %d\n攻撃力 %d  ・  有効数 %d体" % [current_hp, max_hp, model.party_attack(current_hp), model.active_goblin_count(current_hp)]
+	battle_widgets.playerBar.max_value = max_hp
+	battle_widgets.playerBar.value = current_hp
+	battle_widgets.squad.configure(model.active_goblin_count(current_hp), model.active_goblin_count(max_hp), bool(battle.get("focusReady", false)))
+	var intent_forecast: Dictionary = model.get_battle_forecast("attack")
+	battle_widgets.intent.text = "第%d手  /  相手の構え：%s" % [int(battle.get("enemyAttackCount", 0)) + 1, String(intent_forecast.get("enemyIntent", "戦闘終了"))]
+	battle_widgets.enemyHp.text = "HP  %d / %d" % [battle.enemyCurrentHp, battle.enemyMaxHp]
+	battle_widgets.enemyBar.max_value = battle.enemyMaxHp
+	battle_widgets.enemyBar.value = battle.enemyCurrentHp
+	var enemy: Dictionary = model.get_entity("characters", String(battle.definition.enemyCharacterId))
+	var image_id := store.character_asset_id(enemy, "battleImageId")
+	var half_hp_image_id := store.character_asset_id(enemy, "damagedBattleImageId", "")
+	if float(battle.enemyCurrentHp) / maxf(1.0, float(battle.enemyMaxHp)) < 0.5 and not half_hp_image_id.is_empty(): image_id = half_hp_image_id
+	battle_widgets.enemyImage.texture = store.load_texture(image_id)
+	for action_id in battle_widgets.get("actionButtons", {}):
+		var forecast: Dictionary = model.get_battle_forecast(action_id)
+		var button: Button = battle_widgets.actionButtons[action_id]
+		button.disabled = battle_busy or not forecast.get("ok", false) or battle.get("ended", false)
+		button.tooltip_text = String(forecast.get("description", ""))
+		var forecast_label: Label = battle_widgets.forecasts[action_id]
+		forecast_label.text = "与ダメ %d  /  被ダメ %d" % [forecast.get("enemyDamage", 0), forecast.get("enemyCounterDamage", 0)]
+		forecast_label.text += "\n兵力 %d体 / 基礎攻撃 %d" % [forecast.get("activeGoblinCount", 0), forecast.get("nextAttack", 0)]
+		if forecast.get("willWin", false): forecast_label.text = "与 %d  /  撃破" % forecast.get("enemyDamage", 0)
+		elif forecast.get("willLose", false): forecast_label.text += "  危険"
+		if action_id == "focus":
+			button.disabled = button.disabled or bool(forecast.get("focusReady", false))
+			if forecast.get("focusReady", false): forecast_label.text = "集中済み・次の攻撃を強化"
+	_update_stats()
+
+
+func _finish_battle(result: String) -> void:
+	sound_director.play("win" if result == "win" else "lose")
+	var battle_id := String(model.active_battle.id)
+	if battle_id == "battle_tutorial_swordswoman":
+		_show_event("event_tutorial_defeat", func(): _show_event("event_village_found", func(): _show_battle("battle_tutorial_village_01")))
+	elif battle_id == "battle_tutorial_village_01" and result == "win":
+		_show_event("event_village_captured", func():
+			var tutorial_result := model.complete_tutorial("village_girl_01")
+			_show_tutorial_result(tutorial_result, func():
+				_show_event("event_turn_tutorial", func(): _show_base("まずはCharacter Eventを選び、村娘にイベントを起こしてください。"))
+			)
+		)
+	elif result == "lose":
+		if model.state.gameOver:
+			_show_game_over()
+		else:
+			var loss_turn: Dictionary = model.end_current_turn("battle_defeat")
+			_show_turn_result(loss_turn.turnResult, "敗北。ゴブリン%d体を失い、巣穴へ撤退しました。イベントで部隊を育てて再挑戦できます。" % int(model.active_battle.get("goblinsLost", 0)), func(): _show_base("部隊を立て直しましょう。"))
+	else:
+		var battle_turn := model.end_turn_after_battle()
+		_show_turn_result(battle_turn.turnResult, "バトル勝利。ターン終了。", func(): _show_base("バトル勝利"))
+
+
+func _show_base(status: String = "巣穴へ戻りました") -> void:
+	if not model.pending_discovery_events().is_empty():
+		_play_discovery_events(func(): _show_base(status))
+		return
+	if model.state.gameOver:
+		_show_game_over()
+		return
+	if model.state.ending:
+		var ending_id := String(model.state.get("endingEventId", "event_ending"))
+		_show_event(ending_id, _show_ending)
+		return
+	screen_mode = "base"
+	var box := _clear_content()
+	message_label.text = status
+	var pending: Array = model.pending_hara_max_events()
+	if not pending.is_empty():
+		box.add_child(_label("新しいイベントが発生しています", 28, COLORS.cyan))
+		for request in pending:
+			var character: Dictionary = model.get_entity("characters", String(request.get("characterId", "")))
+			box.add_child(_label(String(character.get("displayName", "")), 24, COLORS.text))
+		box.add_child(_button("HARA MAXイベントを開始", func(): _play_hara_max_event_queue(pending, 0, func(): _show_base("イベント完了")), true))
+		_update_stats()
+		return
+	var context: Dictionary = model.state.get("turnContext", {})
+	var heading := HBoxContainer.new()
+	box.add_child(heading)
+	var home := _label("巣穴  /  次の一手", 24, COLORS.parchment_light)
+	home.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	heading.add_child(home)
+	heading.add_child(_label("探索 %d / 2   ・   派遣 %d回" % [int(context.get("explorationCount", 0)), int(model.state.get("dispatchCount", 0))], 15, COLORS.muted))
+	var row := HBoxContainer.new()
+	row.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	row.add_theme_constant_override("separation", 20)
+	box.add_child(row)
+	var hero := Control.new()
+	hero.custom_minimum_size = Vector2(430, 390)
+	hero.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(hero)
+	var hero_background := GAME_UI.art(store.load_texture(String(store.data.settings.get("hideoutBackgroundImageId", ""))), true)
+	_anchor_control(hero_background, 0, 0, 1, 1)
+	hero.add_child(hero_background)
+	var character_ids: Array = model.state.characters.keys()
+	var featured_id := String(character_ids[-1]) if not character_ids.is_empty() else ""
+	var featured: Dictionary = model.get_entity("characters", featured_id)
+	if not featured.is_empty():
+		var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(featured, "imageId")))
+		_anchor_control(portrait, 0.08, 0, 0.98, 1)
+		hero.add_child(portrait)
+	var caption := PanelContainer.new()
+	_anchor_control(caption, 0.035, 0.78, 0.965, 0.975)
+	caption.add_theme_stylebox_override("panel", GAME_UI.panel(Color("10160de6")))
+	hero.add_child(caption)
+	var hero_copy := VBoxContainer.new()
+	caption.add_child(hero_copy)
+	hero_copy.add_child(_label("出撃部隊 %d体  /  巣穴のキャラクター %d人" % [model.deployed_goblin_count(), character_ids.size()], 13, COLORS.cyan))
+	hero_copy.add_child(_label(String(featured.get("displayName", "探索で出会いを探す")), 25, COLORS.text))
+	var commands := VBoxContainer.new()
+	commands.custom_minimum_size.x = 590
+	commands.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	commands.add_theme_constant_override("separation", 12)
+	row.add_child(commands)
+	var objective: Dictionary = model.progression_objective()
+	var goal := PanelContainer.new()
+	goal.add_theme_stylebox_override("panel", GAME_UI.panel(Color("29301be8")))
+	commands.add_child(goal)
+	var goal_copy := VBoxContainer.new()
+	goal_copy.add_theme_constant_override("separation", 5)
+	goal.add_child(goal_copy)
+	goal_copy.add_child(_label("◆  次の目的", 13, COLORS.cyan))
+	var goal_title := _label(String(objective.get("title", "城の攻略を目指す")), 20, COLORS.text)
+	goal_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	goal_copy.add_child(goal_title)
+	var goal_detail := _label(String(objective.get("detail", "")), 14, COLORS.muted)
+	goal_detail.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	goal_copy.add_child(goal_detail)
+	goal_copy.add_child(_button("目的へ進む  →", func(): _follow_objective(objective), true))
+	var grid := GridContainer.new()
+	grid.columns = 2
+	grid.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	grid.add_theme_constant_override("h_separation", 10)
+	grid.add_theme_constant_override("v_separation", 10)
+	commands.add_child(grid)
+	grid.add_child(_action_card("Character Event", "キャラクターを選び、イベントを進める", "食料 -%d" % store.data.settings.foodCosts.special_interaction, _show_character_event_selection, model.can_take_action("character_event")))
+	grid.add_child(_action_card("探索に出る", "地域を選び、進む・探索する", "食料 -%d / 1ターン2回まで" % store.data.settings.foodCosts.explore, _show_map, model.can_take_action("explore")))
+	grid.add_child(_action_card("探索依頼", "部下の報告で、新たな出会いと地域へ", "食料 %+d" % (int(store.data.settings.get("dispatchFoodReward", 5)) - int(store.data.settings.foodCosts.dispatch)), _do_dispatch, model.can_take_action("dispatch")))
+	grid.add_child(_action_card("ターン終了", "行動を確定して、結果を確認する", "次のターンへ", _do_sleep))
+	_show_base_footer_navigation()
+	_update_stats()
+
+
+func _action_card(title_text: String, description: String, cost: String, action: Callable, enabled := true) -> PanelContainer:
+	var key := String({"Character Event": "characterEvent", "探索に出る": "explore", "探索依頼": "dispatch", "ターン終了": "endTurn"}.get(title_text, ""))
+	var default_title := "キャラクターイベント" if title_text == "Character Event" else title_text
+	var panel := PanelContainer.new()
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("1d271def"), Color("536047")))
+	var column := VBoxContainer.new()
+	column.add_theme_constant_override("separation", 5)
+	panel.add_child(column)
+	var button := _button(_menu_label(key, default_title) + "  →", action)
+	button.set_meta("visual_action", title_text)
+	button.disabled = not enabled
+	button.tooltip_text = description
+	column.add_child(button)
+	var detail := _label(cost, 14, COLORS.muted)
+	detail.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	column.add_child(detail)
+	return panel
+
+
+func _action_badge(title_text: String) -> String:
+	match title_text:
+		"Character Event": return "EVENT"
+		"探索に出る": return "MAP"
+		"探索依頼": return "SCOUT"
+		"ターン終了": return "END"
+	return "GO"
+
+
+func _base_nav_button(prefix: String, caption: String, action: Callable) -> Button:
+	var button := _button(caption, action)
+	button.tooltip_text = prefix
+	button.custom_minimum_size = Vector2(230, 48)
+	button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	return button
+
+
+func _show_base_footer_navigation() -> void:
+	_hide_base_footer_navigation()
+	message_label.visible = false
+	footer_panel.custom_minimum_size.y = 58
+	var nav_margin := MarginContainer.new()
+	nav_margin.add_theme_constant_override("margin_left", 8)
+	nav_margin.add_theme_constant_override("margin_right", 8)
+	nav_margin.add_theme_constant_override("margin_top", 4)
+	nav_margin.add_theme_constant_override("margin_bottom", 4)
+	footer_panel.add_child(nav_margin)
+	var nav_grid := GridContainer.new()
+	nav_grid.columns = 4
+	nav_grid.add_theme_constant_override("h_separation", 9)
+	nav_margin.add_child(nav_grid)
+	nav_grid.add_child(_base_nav_button("ROOMS", _menu_label("rooms", "キャラクター一覧"), _show_rooms))
+	nav_grid.add_child(_base_nav_button("SAVE", "セーブ", _save_game))
+	nav_grid.add_child(_base_nav_button("LOAD", "ロード", _load_game))
+	nav_grid.add_child(_base_nav_button("EXIT", "タイトルへ", _show_title))
+	footer_navigation = nav_margin
+
+
+func _hide_base_footer_navigation() -> void:
+	if footer_navigation != null and is_instance_valid(footer_navigation):
+		if footer_navigation.get_parent() != null:
+			footer_navigation.get_parent().remove_child(footer_navigation)
+		footer_navigation.queue_free()
+	footer_navigation = null
+	if message_label != null and is_instance_valid(message_label):
+		message_label.visible = true
+	if footer_panel != null and is_instance_valid(footer_panel):
+		footer_panel.custom_minimum_size.y = 30
+
+
+func _show_debug_progress_hints() -> void:
+	var box := _clear_content()
+	message_label.text = "次のステージとエンディング条件を確認"
+	box.add_child(_label("PROGRESSION HINTS — 進行ヒント", 30, COLORS.accent))
+	var hint_panel := PanelContainer.new()
+	hint_panel.add_theme_stylebox_override("panel", _style(COLORS.parchment, 8, COLORS.wood, 3))
+	box.add_child(hint_panel)
+	var hint_margin := MarginContainer.new()
+	_set_margins(hint_margin, 22, 18)
+	hint_panel.add_child(hint_margin)
+	var hint_box := VBoxContainer.new()
+	hint_box.add_theme_constant_override("separation", 10)
+	hint_margin.add_child(hint_box)
+	var hints := model.debug_progress_hints()
+	if hints.is_empty():
+		hint_box.add_child(_label("現在表示できる次ステージヒントはありません。", 17, COLORS.ink))
+	else:
+		for hint in hints:
+			hint_box.add_child(_label("● %s" % String(hint), 16, COLORS.ink))
+	var ending_progress := model.hara_max_ending_progress()
+	hint_box.add_child(HSeparator.new())
+	hint_box.add_child(_label("MVPエンディング条件　HARA MAX履歴 %d / %d" % [ending_progress.get("completedCount", 0), ending_progress.get("targetCount", 0)], 19, COLORS.green_dark))
+	var remaining_names: Array[String] = []
+	for character_id in ending_progress.get("remaining", []):
+		remaining_names.append(String(model.get_entity("characters", String(character_id)).get("displayName", character_id)))
+	if not remaining_names.is_empty():
+		hint_box.add_child(_label("未達成：%s" % " / ".join(remaining_names), 16, COLORS.ink))
+	var back := _button("巣穴へ戻る", _show_base, true)
+	back.custom_minimum_size = Vector2(340, 52)
+	back.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	box.add_child(back)
+
+
+func _do_special_interaction() -> void:
+	var result = model.special_interaction("village_girl_01")
+	_update_stats()
+	if result.get("ok", false) and result.has("turnResult"):
+		_show_turn_result(result.turnResult, String(result.get("message", "")), func(): _show_base(String(result.get("message", ""))))
+	else:
+		_show_base(String(result.get("message", "")))
+
+
+func _show_character_event_selection() -> void:
+	screen_mode = "rooms"
+	var box := _clear_content()
+	box.add_child(_label(_menu_label("characterEvent", "キャラクターイベント"), 28, COLORS.parchment_light))
+	box.add_child(_label("キャラクターを選んで、イベントと状態を確認する", 15, COLORS.muted))
+	if model.state.flags.get("tutorial_first_character_event", false): box.add_child(_label("まずは村娘のイベントを一度進めましょう。", 18, COLORS.cyan))
+	var grid := GridContainer.new()
+	grid.columns = 4
+	grid.add_theme_constant_override("h_separation", 14)
+	grid.add_theme_constant_override("v_separation", 14)
+	box.add_child(grid)
+	for character_id in model.state.characters:
+		var character: Dictionary = model.get_entity("characters", character_id)
+		var actions: Array = model.available_character_actions(character_id)
+		var card := PanelContainer.new()
+		card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		card.add_theme_stylebox_override("panel", GAME_UI.panel(Color("172015"), Color("596448")))
+		grid.add_child(card)
+		var column := VBoxContainer.new()
+		card.add_child(column)
+		var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(character, "imageId")))
+		portrait.custom_minimum_size = Vector2(220, 270)
+		column.add_child(portrait)
+		var button := _button(String(character.get("displayName", character_id)), func(id = character_id): _start_character_event(id), not actions.is_empty())
+		button.disabled = actions.is_empty() and not bool(store.data.settings.get("debugToolsEnabled", false))
+		column.add_child(button)
+		column.add_child(_label("イベントを選べます" if not actions.is_empty() else "次のイベントを待っています", 13, COLORS.muted))
+	if model.state.characters.is_empty(): box.add_child(_label("探索や部下の報告からキャラクターが巣穴へ加わります。", 19, COLORS.muted))
+	_dock_continue("巣穴へ戻る", _show_base)
+
+
+func _start_character_event(character_id: String, notice: String = "") -> void:
+	screen_mode = "rooms"
+	var actions: Array = model.available_character_actions(character_id)
+	var character: Dictionary = model.get_entity("characters", character_id)
+	var progress: Dictionary = model.state.characters.get(character_id, {})
+	var values: Dictionary = progress.get("conditionValues", {})
+	var stats: Dictionary = character.get("conditionStats", {})
+	var box := _clear_content()
+	message_label.text = notice
+	var row := HBoxContainer.new()
+	row.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	row.add_theme_constant_override("separation", 28)
+	box.add_child(row)
+	var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(character, "imageId")))
+	portrait.custom_minimum_size = Vector2(420, 440)
+	portrait.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(portrait)
+	var column := VBoxContainer.new()
+	column.custom_minimum_size.x = 530
+	column.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	column.add_theme_constant_override("separation", 14)
+	row.add_child(column)
+	column.add_child(_label(String(character.get("displayName", character_id)), 32, COLORS.parchment_light))
+	var growth_count := int(character.get("haraGeneration", {}).get("count", 1))
+	column.add_child(_label("HARA完了 → ターン終了 → イベント確認で 部隊 +%d体" % growth_count, 16, COLORS.cyan))
+	var growth_bar := _health_bar(COLORS.cyan)
+	growth_bar.max_value = int(stats.get("hara", {}).get("max", 100))
+	growth_bar.value = int(values.get("hara", 0))
+	column.add_child(growth_bar)
+	for key in ["ze", "kai", "hara"]:
+		var definition: Dictionary = stats.get(key, {})
+		column.add_child(_label("%s   %d / %d" % [definition.get("displayName", String(key).to_upper()), values.get(key, 0), definition.get("max", 100)], 15, COLORS.muted))
+	column.add_child(HSeparator.new())
+	column.add_child(_label("イベントを選ぶ", 20, COLORS.cyan))
+	for action in actions:
+		var deltas: Dictionary = action.get("conditionDeltas", {})
+		var button := _button(String(action.get("displayName", "イベント")), func(selected = action): _execute_character_action(character_id, selected), true)
+		button.tooltip_text = "ZE %+d / KAI %+d / HARA %+d" % [deltas.get("ze", 0), deltas.get("kai", 0), deltas.get("hara", 0)]
+		button.disabled = not model.can_take_action("character_event") or int(model.state.food) < int(store.data.settings.foodCosts.special_interaction)
+		column.add_child(button)
+		column.add_child(_label(button.tooltip_text, 13, COLORS.muted))
+	if actions.is_empty(): column.add_child(_label("次のイベントを確認してください。", 17, COLORS.muted))
+	if bool(store.data.settings.get("debugToolsEnabled", false)):
+		var debug_controls := GridContainer.new()
+		debug_controls.columns = 2
+		debug_controls.visible = false
+		debug_controls.add_theme_constant_override("h_separation", 8)
+		debug_controls.add_theme_constant_override("v_separation", 8)
+		column.add_child(_button("開発用の状態操作", func(): debug_controls.visible = not debug_controls.visible))
+		column.add_child(debug_controls)
+		for key in ["ze", "kai", "hara"]:
+			debug_controls.add_child(_button(String(key).to_upper() + "を最大化", func(stat = key): _debug_maximize_character_stat(character_id, stat)))
+		debug_controls.add_child(_button("状態値をリセット", func(): _debug_reset_character_stats(character_id)))
+	column.add_spacer(false)
+	_dock_continue("キャラクター選択へ戻る", _show_character_event_selection)
+
+
+func _debug_maximize_character_stat(character_id: String, stat_key: String) -> void:
+	var result := model.debug_maximize_character_stat(character_id, stat_key)
+	_update_stats()
+	_start_character_event(character_id, String(result.get("message", "")))
+
+
+func _debug_reset_character_stats(character_id: String) -> void:
+	var result := model.debug_reset_character_stats(character_id)
+	_update_stats()
+	_start_character_event(character_id, String(result.get("message", "")))
+
+
+func _execute_character_action(character_id: String, action: Dictionary) -> void:
+	if not model.can_take_action("character_event"):
+		_show_notice("このターンの行動は終了しています。ターン終了を選んでください")
+		return
+	if int(model.state.food) < int(store.data.settings.foodCosts.special_interaction):
+		_show_notice("イベントに必要な食料が不足しています。部下探索などで補充してください")
+		return
+	var available: Array = model.available_character_actions(character_id)
+	if not available.any(func(candidate): return String(candidate.get("id", "")) == String(action.get("id", "")) and String(candidate.get("eventId", "")) == String(action.get("eventId", ""))):
+		_show_notice("現在の状態では、このイベントを実行できません")
+		return
+	_show_event(String(action.get("eventId", "")), func():
+		var result := model.complete_character_action(character_id, String(action.get("id", "")))
+		_update_stats()
+		_show_base(String(result.get("message", "")))
+	)
+
+
+func _do_dispatch() -> void:
+	var result = model.dispatch_exploration()
+	_update_stats()
+	var status := String(result.get("message", ""))
+	if not String(result.get("broughtCharacterId", "")).is_empty():
+		status += " キャラクターを連れ帰りました。"
+	_show_base(status)
+
+
+func _do_sleep() -> void:
+	var result = model.sleep_turn()
+	_update_stats()
+	if result.get("ok", false) and result.has("turnResult"):
+		_show_turn_result(result.turnResult, String(result.get("message", "")), func(): _show_base(String(result.get("message", ""))))
+	else:
+		_show_base(String(result.get("message", "")))
+
+
+func _show_turn_result(turn_result: Dictionary, summary: String, on_continue: Callable) -> void:
+	if not model.pending_discovery_events().is_empty():
+		_play_discovery_events(func(): _show_turn_result(turn_result, summary, on_continue))
+		return
+	screen_mode = "result"
+	var box := _clear_content()
+	message_label.text = "TURN %d 終了 / NEXT TURN %d" % [turn_result.get("turnEnded", 0), turn_result.get("nextTurn", 0)]
+	var header := HBoxContainer.new()
+	header.add_theme_constant_override("separation", 16)
+	box.add_child(header)
+	var title_box := VBoxContainer.new()
+	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	header.add_child(title_box)
+	title_box.add_child(_label("TURN %02d RESULT" % int(turn_result.get("turnEnded", 0)), 32, COLORS.accent))
+	title_box.add_child(_label(_turn_action_label(String(turn_result.get("actionId", "system"))), 15, COLORS.muted))
+	var next_turn := _label("NEXT  %02d" % int(turn_result.get("nextTurn", 0)), 24, COLORS.cyan)
+	next_turn.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	header.add_child(next_turn)
+
+	var summary_panel := PanelContainer.new()
+	summary_panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 8, COLORS.line))
+	box.add_child(summary_panel)
+	var summary_margin := MarginContainer.new()
+	_set_margins(summary_margin, 18, 14)
+	summary_panel.add_child(summary_margin)
+	var summary_box := VBoxContainer.new()
+	summary_box.add_theme_constant_override("separation", 6)
+	summary_margin.add_child(summary_box)
+	summary_box.add_child(_label(summary, 18, COLORS.text))
+	var food_delta := int(turn_result.get("foodDelta", 0))
+	var food_color: Color = COLORS.accent if food_delta >= 0 else COLORS.danger
+	summary_box.add_child(_label("食料  %d → %d   (%+d)" % [turn_result.get("foodBefore", 0), turn_result.get("foodAfter", 0), food_delta], 24, food_color))
+	var goblin_delta := int(turn_result.get("goblinDelta", 0))
+	if goblin_delta != 0:
+		summary_box.add_child(_label("ゴブリン勢力  %d → %d   (%+d)" % [turn_result.get("goblinBefore", 0), turn_result.get("goblinAfter", 0), goblin_delta], 17, COLORS.accent if goblin_delta > 0 else COLORS.danger))
+	var condition_result: Dictionary = turn_result.get("characterCondition", {})
+	if not condition_result.is_empty():
+		var before: Dictionary = condition_result.get("before", {})
+		var after: Dictionary = condition_result.get("after", {})
+		var states: Dictionary = condition_result.get("states", {})
+		for key in ["ze", "kai", "hara"]:
+			var before_value := int(before.get(key, 0))
+			var after_value := int(after.get(key, 0))
+			summary_box.add_child(_label("%s  %d → %d  (%+d)  [%s]" % [String(key).to_upper(), before_value, after_value, after_value - before_value, states.get(key, "normal")], 16, COLORS.cyan))
+	for information_id in turn_result.get("informationGainedIds", []):
+		summary_box.add_child(_label("情報取得  %s — 関連する探索イベントが解放されました" % information_id, 16, COLORS.cyan))
+	var hara_max_requests: Array = turn_result.get("haraMaxEventRequests", [])
+	for request in hara_max_requests:
+		var max_character := model.get_entity("characters", String(request.get("characterId", "")))
+		summary_box.add_child(_label("HARA MAX  %s：HARA %d / %d  [MAX]" % [max_character.get("displayName", request.get("characterId", "")), request.get("haraValue", 0), request.get("haraMax", 100)], 19, COLORS.cyan))
+		summary_box.add_child(_label("このResultの後、キャラクター固有のHARA MAXイベントが発生します。", 15, COLORS.text))
+	for generation in turn_result.get("haraGenerationResults", []):
+		var source := model.get_entity("characters", String(generation.get("characterId", "")))
+		var unit := model.get_entity("goblinUnits", String(generation.get("unitId", "")))
+		summary_box.add_child(_label("HARA RESULT  %s：%s ×%d / HARAリセット" % [source.get("displayName", generation.get("characterId", "")), unit.get("displayName", generation.get("unitId", "")), generation.get("count", 0)], 17, COLORS.accent))
+		if not generation.get("grantedAbilityIds", []).is_empty():
+			summary_box.add_child(_label("特殊能力付与  %s" % ", ".join(generation.get("grantedAbilityIds", [])), 15, COLORS.cyan))
+
+	var character_ids: Array = turn_result.get("addedCharacterIds", [])
+	if not character_ids.is_empty():
+		box.add_child(_label("巣穴に追加できるキャラクター", 21, COLORS.cyan))
+		var character_row := GridContainer.new()
+		character_row.columns = 2 if character_ids.size() > 1 else 1
+		character_row.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		character_row.add_theme_constant_override("separation", 14)
+		box.add_child(character_row)
+		for character_id in character_ids:
+			character_row.add_child(_turn_result_character_card(String(character_id)))
+	else:
+		var no_character := PanelContainer.new()
+		no_character.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		no_character.add_theme_stylebox_override("panel", _style(Color("09151e"), 8, COLORS.line))
+		box.add_child(no_character)
+		var no_character_label := _label("このターンに追加されたキャラクターはいません", 17, COLORS.muted)
+		no_character_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		no_character_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		no_character.add_child(no_character_label)
+
+	var continue_action := on_continue
+	var continue_text := "次のターンへ"
+	if turn_result.get("gameOver", false):
+		continue_action = _show_game_over
+	elif not hara_max_requests.is_empty():
+		continue_action = func(): _play_hara_max_event_queue(hara_max_requests, 0, on_continue)
+		continue_text = "HARA MAXイベントへ"
+	_dock_continue(continue_text, continue_action)
+	_update_stats()
+
+
+func _play_hara_max_event_queue(requests: Array, index: int, on_complete: Callable) -> void:
+	if index >= requests.size():
+		if on_complete.is_valid():
+			on_complete.call()
+		return
+	var request: Dictionary = requests[index]
+	var character_id := String(request.get("characterId", ""))
+	var event_id := String(request.get("eventId", ""))
+	_show_event(event_id, func():
+		var generation_result := model.complete_hara_max_event(character_id, event_id)
+		if not generation_result.get("ok", false):
+			_show_fatal_error(String(generation_result.get("message", "HARA MAXイベントの完了に失敗しました。")))
+			return
+		_update_stats()
+		_show_hara_max_generation_result(generation_result, func(): _play_hara_max_event_queue(requests, index + 1, on_complete))
+	)
+
+
+func _show_hara_max_generation_result(result: Dictionary, on_continue: Callable) -> void:
+	screen_mode = "result"
+	var box := _clear_content()
+	var character := model.get_entity("characters", String(result.get("characterId", "")))
+	var unit := model.get_entity("goblinUnits", String(result.get("unitId", "")))
+	message_label.text = "%sのHARA MAXイベント完了" % character.get("displayName", result.get("characterId", ""))
+	var title := _label("勢力が強化されました", 34, COLORS.accent)
+	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	box.add_child(title)
+	var result_panel := PanelContainer.new()
+	result_panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 10, COLORS.cyan))
+	box.add_child(result_panel)
+	var result_margin := MarginContainer.new()
+	_set_margins(result_margin, 22, 20)
+	result_panel.add_child(result_margin)
+	var result_box := VBoxContainer.new()
+	result_box.add_theme_constant_override("separation", 12)
+	result_margin.add_child(result_box)
+	result_box.add_child(_label("%s  HARA MAXイベント終了" % character.get("displayName", result.get("characterId", "")), 24, COLORS.cyan))
+	result_box.add_child(_label("HARA値  MAX → %d" % int(result.get("haraAfter", 0)), 20, COLORS.text))
+	result_box.add_child(_label("ゴブリン勢力  %d → %d  (+%d)" % [result.get("goblinBefore", 0), result.get("goblinAfter", 0), result.get("goblinDelta", 0)], 27, COLORS.accent))
+	result_box.add_child(_label("部隊最大HP +%d  /  基礎攻撃力 +%d" % [int(result.get("goblinDelta", 0)) * int(model.normal_unit().hpPerGoblin), int(result.get("goblinDelta", 0)) * int(model.normal_unit().attackPerGoblin)], 22, COLORS.cyan))
+	var next_goal: Dictionary = model.progression_objective()
+	var next_copy := _label("次の目標：%s\n%s" % [next_goal.title, next_goal.detail], 17, COLORS.text)
+	next_copy.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	result_box.add_child(next_copy)
+	result_box.add_child(_label("%s ×%d が勢力に加わりました。" % [unit.get("displayName", result.get("unitId", "")), result.get("count", 0)], 19, COLORS.text))
+	if result.get("specialUnitGenerated", false):
+		result_box.add_child(_label("特殊能力ゴブリンが生まれた！", 27, COLORS.cyan))
+		var ability_names: Array[String] = []
+		for ability_id in result.get("grantedAbilityIds", []):
+			var ability := model.get_entity("abilities", String(ability_id))
+			ability_names.append(String(ability.get("displayName", ability_id)))
+		if not ability_names.is_empty():
+			result_box.add_child(_label("特殊能力：%s" % " / ".join(ability_names), 17, COLORS.text))
+	_dock_continue("確認", on_continue)
+	_update_stats()
+
+
+func _show_tutorial_result(result: Dictionary, on_continue: Callable) -> void:
+	screen_mode = "result"
+	var box := _clear_content()
+	message_label.text = "戦闘チュートリアル完了"
+	var title := _label("巣穴への帰還", 38, COLORS.accent)
+	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	box.add_child(title)
+	var summary_panel := PanelContainer.new()
+	summary_panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 8, COLORS.line))
+	box.add_child(summary_panel)
+	var summary := VBoxContainer.new()
+	summary.add_theme_constant_override("separation", 8)
+	summary_panel.add_child(summary)
+	summary.add_child(_label("戦闘を乗り越え、巣穴へ帰還しました。", 18, COLORS.text))
+	var food_delta := int(result.get("foodDelta", 0))
+	summary.add_child(_label("食料  %d → %d  (%+d)" % [result.get("foodBefore", 0), result.get("foodAfter", 0), food_delta], 22, COLORS.accent if food_delta >= 0 else COLORS.danger))
+	var character_ids: Array = result.get("addedCharacterIds", [])
+	if not character_ids.is_empty():
+		box.add_child(_label("チュートリアル終了後の獲得キャラクター", 21, COLORS.cyan))
+		for character_id in character_ids:
+			box.add_child(_turn_result_character_card(String(character_id)))
+	_dock_continue("巣穴チュートリアルへ", on_continue)
+	_update_stats()
+
+
+func _turn_result_character_card(character_id: String) -> PanelContainer:
+	var character = model.get_entity("characters", character_id)
+	var panel := PanelContainer.new()
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 8, COLORS.cyan))
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 14)
+	panel.add_child(row)
+	var image := TextureRect.new()
+	image.custom_minimum_size = Vector2(220, 260)
+	image.texture = store.load_texture(store.character_asset_id(character, "imageId"))
+	image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	image.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	image.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	row.add_child(image)
+	var copy := VBoxContainer.new()
+	copy.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	copy.add_theme_constant_override("separation", 8)
+	row.add_child(copy)
+	copy.add_child(_label(String(character.get("displayName", character_id)), 22, COLORS.cyan))
+	var dialogue := _character_result_dialogue(character)
+	var dialogue_label := _label("「%s」" % dialogue, 17, COLORS.text)
+	dialogue_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	dialogue_label.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	copy.add_child(dialogue_label)
+	copy.add_child(_label("巣穴へ加わりました", 13, COLORS.accent))
+	return panel
+
+
+func _character_result_dialogue(character: Dictionary) -> String:
+	for event_id in character.get("eventIds", []):
+		var event_data = model.get_entity("events", String(event_id))
+		if String(event_data.get("type", "")) == "character_event":
+			continue
+		var nodes: Array = event_data.get("nodes", [])
+		if not nodes.is_empty() and not String(nodes[0].get("text", "")).is_empty():
+			return String(nodes[0].text)
+	return "新しいキャラクターが巣穴へ加わりました。"
+
+
+func _turn_action_label(action_id: String) -> String:
+	match action_id:
+		"special_interaction": return "キャラクターイベント"
+		"dispatch": return "探索依頼"
+		"sleep": return "休息・ターンスキップ"
+		"explore_advance": return "探索：さらに進む"
+		"explore_search": return "探索：現在地点を調べる"
+	return "ターン終了処理"
+
+
+func _show_rooms() -> void:
+	_show_character_event_selection()
+
+
+func _show_map() -> void:
+	screen_mode = "map"
+	var box := _clear_content(true)
+	var scene := Control.new()
+	scene.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	box.add_child(scene)
+	var map := GAME_UI.art(store.load_texture(String(store.data.settings.get("worldMapImageId", "map_01"))))
+	_anchor_control(map, 0, 0.16, 0.60, 0.90)
+	scene.add_child(map)
+	var title := _label(_menu_label("map", "ワールドマップ"), 34, COLORS.parchment_light)
+	_anchor_control(title, 0.03, 0.05, 0.59, 0.14)
+	scene.add_child(title)
+	var route_hint := _label("村から街へ、そして城へ。\n各地の出会いと、巣穴で得た能力が道を開く。", 17, COLORS.muted)
+	_anchor_control(route_hint, 0.03, 0.87, 0.58, 0.98)
+	scene.add_child(route_hint)
+	var panel := PanelContainer.new()
+	_anchor_control(panel, 0.615, 0.035, 0.985, 0.975)
+	panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("111b12ee")))
+	scene.add_child(panel)
+	var stages := VBoxContainer.new()
+	stages.add_theme_constant_override("separation", 9)
+	panel.add_child(stages)
+	stages.add_child(_label("◆  探索する地域を選ぶ", 19, COLORS.cyan))
+	for stage in store.data.stages:
+		var guidance: Dictionary = model.stage_guidance(String(stage.id))
+		var runtime: Dictionary = model.state.stages[stage.id]
+		var unlocked := model.stage_is_available(String(stage.id))
+		var label_text := "%s   /   %s" % [stage.displayName, "進行 %d / %d" % [runtime.progress, stage.clearProgress] if unlocked else "未開放"]
+		if not unlocked: label_text += "\n" + String(guidance.get("detail", "解放条件を進める")).trim_prefix("開放条件：")
+		var button := _button(label_text, func(id = stage.id): _show_stage(id), unlocked)
+		button.add_theme_font_size_override("font_size", 14)
+		button.tooltip_text = String(guidance.get("detail", ""))
+		button.disabled = not unlocked
+		button.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		stages.add_child(button)
+	stages.add_child(_button("巣穴へ戻る", _show_base))
+
+
+func _show_stage(stage_id: String) -> void:
+	screen_mode = "stage"
+	current_stage_id = stage_id
+	var definition: Dictionary = model.get_entity("stages", stage_id)
+	var runtime: Dictionary = model.state.stages[stage_id]
+	var guidance: Dictionary = model.stage_guidance(stage_id)
+	var box := _clear_content(true)
+	var scene := Control.new()
+	scene.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	box.add_child(scene)
+	var background := GAME_UI.art(store.load_texture(_stage_background_image_id(stage_id)), true)
+	_anchor_control(background, 0, 0, 1, 1)
+	scene.add_child(background)
+	var caption := PanelContainer.new()
+	_anchor_control(caption, 0.025, 0.025, 0.61, 0.19)
+	caption.add_theme_stylebox_override("panel", GAME_UI.panel(Color("141d12e8")))
+	scene.add_child(caption)
+	var caption_box := VBoxContainer.new()
+	caption.add_child(caption_box)
+	caption_box.add_child(_label(String(definition.displayName), 28, COLORS.parchment_light))
+	caption_box.add_child(_label("進行 %d / %d   ・   難度 %d   ・   食料 %d" % [runtime.progress, definition.clearProgress, definition.difficulty, model.state.food], 16, COLORS.muted))
+	var command_panel := PanelContainer.new()
+	_anchor_control(command_panel, 0.025, 0.70, 0.975, 0.975)
+	command_panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("0e190fef")))
+	scene.add_child(command_panel)
+	var command_box := VBoxContainer.new()
+	command_box.add_theme_constant_override("separation", 10)
+	command_panel.add_child(command_box)
+	var hint := _label(String(guidance.get("detail", "進むか、現在地点を探索しましょう。")), 17, COLORS.parchment_light)
+	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	command_box.add_child(hint)
+	var costs := _label("探索  %d / 2回   ｜   1回につき食料 -%d   ｜   行動を終えたらターン終了" % [int(model.state.get("turnContext", {}).get("explorationCount", 0)), store.data.settings.foodCosts.explore], 13, COLORS.muted)
+	command_box.add_child(costs)
+	var commands := HBoxContainer.new()
+	commands.add_theme_constant_override("separation", 9)
+	command_box.add_child(commands)
+	var can_explore := model.can_take_action("explore")
+	for command in [["advance", "さらに進む"], ["search", "ここを探索する"], ["backtrack", "一つ前へ"]]:
+		var command_id := String(command[0])
+		var button := _button(String(command[1]), func(id = command_id): _stage_command(id), String(guidance.get("command", "")) == command_id)
+		button.disabled = not can_explore or (command_id == "backtrack" and int(runtime.progress) <= 0) or (command_id == "advance" and int(runtime.progress) >= int(definition.clearProgress))
+		if command_id == "advance" and guidance.get("blocked", false): button.disabled = true
+		button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		commands.add_child(button)
+	if not String(definition.get("battleId", "")).is_empty():
+		var battle_button := _button("一般兵と戦う", func(): _show_battle(String(definition.battleId)))
+		battle_button.disabled = not model.can_take_action("battle")
+		commands.add_child(battle_button)
+	commands.add_child(_button("ステージを去る", func(): _stage_command("leave")))
+	commands.add_child(_button("ターン終了", _do_sleep, not can_explore))
+
+
+func _play_discovery_events(on_complete: Callable) -> void:
+	var pending: Array = model.pending_discovery_events()
+	if pending.is_empty():
+		on_complete.call()
+		return
+	_show_event(String(pending[0].eventId), func(): _play_discovery_events(on_complete))
+
+
+func _stage_command(command: String) -> void:
+	var result = model.explore_stage(current_stage_id, command)
+	_update_stats()
+	if result.get("left", false):
+		_show_base(String(result.message))
+	elif not result.get("ok", false):
+		_show_stage(current_stage_id)
+		message_label.text = String(result.get("message", ""))
+	else:
+		var after_event := func():
+			if not String(result.get("encounterBattleId", "")).is_empty():
+				_show_battle(String(result.encounterBattleId))
+			elif result.get("ending", false):
+				_show_event(String(result.get("endingEventId", "event_ending")), _show_ending)
+			else:
+				_show_stage(current_stage_id)
+		if not String(result.get("eventId", "")).is_empty():
+			_show_event(String(result.eventId), after_event)
+		else:
+			after_event.call()
+
+
+func _stage_background_image_id(stage_id: String) -> String:
+	var stage := model.get_entity("stages", stage_id)
+	if stage.is_empty():
+		return ""
+	var runtime: Dictionary = model.state.get("stages", {}).get(stage_id, {})
+	var progress_images: Array = stage.get("progressImageIds", [])
+	if not progress_images.is_empty():
+		return String(progress_images[mini(int(runtime.get("progress", 0)), progress_images.size() - 1)])
+	return String(stage.get("mapImageId", ""))
+
+
+func _event_speaker_image_id(event_data: Dictionary, node: Dictionary) -> String:
+	var explicit_id := String(node.get("speakerImageId", ""))
+	if not explicit_id.is_empty():
+		return explicit_id
+	var character_id := String(event_data.get("characterId", ""))
+	if not character_id.is_empty():
+		var character := model.get_entity("characters", character_id)
+		if not character.is_empty():
+			return store.character_asset_id(character, "imageId", "")
+	var speaker_name := String(node.get("speaker", ""))
+	for character in store.data.get("characters", []):
+		if String(character.get("displayName", "")) == speaker_name:
+			return store.character_asset_id(character, "imageId", "")
+	return ""
+
+
+func _save_game() -> void:
+	if screen_mode not in ["base", "rooms", "map", "stage", "result"]:
+		_show_notice("イベント・戦闘を終えてからセーブできます")
+		return
+	var ok = model.save_to_path()
+	_show_notice("セーブしました" if ok else "セーブに失敗しました")
+
+
+func _load_game() -> void:
+	if screen_mode in ["battle", "event"]:
+		_show_notice("イベント・戦闘を終えてからロードできます")
+		return
+	if model.load_from_path():
+		model.load_gallery_unlocks()
+		model.save_gallery_unlocks()
+		_update_stats()
+		_show_base("セーブデータを読み込みました")
+	else:
+		_show_notice("セーブデータがないか、読み込めませんでした")
+
+
+func _show_game_over() -> void:
+	screen_mode = "game_over"
+	var box := _clear_content()
+	box.add_child(_label("GAME OVER", 48, COLORS.danger))
+	box.add_child(_label("ゴブリン勢力がゼロになりました。", 20, COLORS.text))
+	box.add_child(_button("タイトルへ", _show_title, true))
+
+
+func _show_ending() -> void:
+	screen_mode = "ending"
+	var box := _clear_content()
+	var all_hara_max := String(model.state.get("endingType", "standard")) == "all_hara_max"
+	box.add_child(_label("ENDING — ALL HARA MAX" if all_hara_max else "ENDING — STANDARD", 48, COLORS.accent))
+	var ending_message := "全員のHARA MAX到達履歴を揃え、城の攻略と国の征服を達成しました。" if all_hara_max else "城の攻略と国の征服を達成しました。"
+	box.add_child(_label(ending_message, 22, COLORS.text))
+	box.add_child(_button("タイトルへ", _show_title, true))
+
+
+func _show_fatal_error(message: String) -> void:
+	var box := _clear_content()
+	box.add_child(_label("起動エラー", 34, COLORS.danger))
+	var details := _label(message, 17, COLORS.text)
+	details.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	box.add_child(details)
+	message_label.text = "Configを修正してください"
+
+
+func _update_stats() -> void:
+	if model.state.is_empty():
+		stats_label.text = ""
+		for label in stat_value_labels.values():
+			(label as Label).text = "--"
+		return
+	stats_label.text = "TURN %d    FOOD %d/%d    GOBLINS %d    ABILITIES %d" % [model.state.turn, model.state.food, store.data.settings.maxFood, model.state.goblinCount, model.state.abilities.size()]
+	if stat_value_labels.has("turn"):
+		(stat_value_labels.turn as Label).text = "%d" % int(model.state.turn)
+	if stat_value_labels.has("food"):
+		(stat_value_labels.food as Label).text = "%d / %d" % [int(model.state.food), int(store.data.settings.maxFood)]
+	if stat_value_labels.has("goblins"):
+		(stat_value_labels.goblins as Label).text = "%d" % int(model.state.goblinCount)
+	if stat_value_labels.has("abilities"):
+		(stat_value_labels.abilities as Label).text = "%d" % int(model.state.abilities.size())
+
+
+func _anchor_control(control: Control, left: float, top: float, right: float, bottom: float) -> void:
+	control.anchor_left = left
+	control.anchor_top = top
+	control.anchor_right = right
+	control.anchor_bottom = bottom
+	control.offset_left = 0.0
+	control.offset_top = 0.0
+	control.offset_right = 0.0
+	control.offset_bottom = 0.0
+
+
+func _set_margins(margin: MarginContainer, horizontal: int, vertical: int) -> void:
+	margin.add_theme_constant_override("margin_left", horizontal)
+	margin.add_theme_constant_override("margin_right", horizontal)
+	margin.add_theme_constant_override("margin_top", vertical)
+	margin.add_theme_constant_override("margin_bottom", vertical)
+
+
+func _label(text_value: String, size: int, color: Color) -> Label:
+	var label := Label.new()
+	label.text = text_value
+	label.add_theme_font_size_override("font_size", size)
+	label.add_theme_color_override("font_color", color)
+	return label
+
+
+func _button(text_value: String, action: Callable, primary := false) -> Button:
+	return GAME_UI.button(text_value, action, primary)
+
+
+func _style(color: Color, radius: int, border_color: Color, border_width := 1) -> StyleBoxFlat:
+	var style := StyleBoxFlat.new()
+	style.bg_color = color
+	style.border_color = border_color
+	style.set_border_width_all(border_width)
+	style.set_corner_radius_all(radius)
+	style.content_margin_left = 12
+	style.content_margin_right = 12
+	style.content_margin_top = 9
+	style.content_margin_bottom = 9
+	return style
+
+
+func _menu_label(key: String, fallback: String) -> String:
+	var value := String(store.data.get("settings", {}).get("presentation", {}).get("menuLabels", {}).get(key, "")).strip_edges()
+	return fallback if value.is_empty() else value
+
+
+func _health_bar(color: Color) -> ProgressBar:
+	var bar := ProgressBar.new()
+	bar.custom_minimum_size.y = 12
+	bar.show_percentage = false
+	bar.add_theme_stylebox_override("background", GAME_UI.panel(Color("263023"), Color("536046")))
+	bar.add_theme_stylebox_override("fill", GAME_UI.panel(color, color))
+	return bar
+
+
+func _follow_objective(objective: Dictionary) -> void:
+	match String(objective.get("action", "explore")):
+		"room":
+			var character_id := String(objective.get("characterId", ""))
+			if character_id.is_empty(): _show_character_event_selection()
+			else: _start_character_event(character_id)
+		"end_turn": _do_sleep()
+		"dispatch": _do_dispatch()
+		"event":
+			var pending: Array = model.pending_hara_max_events()
+			if not pending.is_empty(): _play_hara_max_event_queue(pending, 0, _show_base)
+			else: _show_base()
+		_:
+			var stage_id := String(objective.get("stageId", ""))
+			if not stage_id.is_empty() and model.stage_is_available(stage_id): _show_stage(stage_id)
+			else: _show_map()
+
+
+func _show_notice(copy: String) -> void:
+	message_label.text = copy
+	var overlay := CanvasLayer.new()
+	overlay.layer = 30
+	add_child(overlay)
+	var panel := PanelContainer.new()
+	panel.position = Vector2(320, 18)
+	panel.custom_minimum_size = Vector2(640, 48)
+	panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("283624f5")))
+	overlay.add_child(panel)
+	var caption := _label(copy, 18, COLORS.text)
+	caption.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	panel.add_child(caption)
+	get_tree().create_timer(2.8).timeout.connect(func(): overlay.queue_free())
+
+
+func _dock_continue(caption: String, action: Callable) -> void:
+	_hide_base_footer_navigation()
+	footer_panel.visible = true
+	message_label.visible = false
+	footer_panel.custom_minimum_size.y = 58
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 12)
+	footer_panel.add_child(row)
+	footer_navigation = row
+	var hint := _label("確認したら、物語の続きを。", 14, COLORS.muted)
+	hint.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	hint.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	row.add_child(hint)
+	var button := _button(caption, action, true)
+	button.custom_minimum_size = Vector2(320, 44)
+	row.add_child(button)

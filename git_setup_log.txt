@@ -1,0 +1,288 @@
+=== git setup 2026/12/29 19:24:08.06 === 
+Reinitialized existing Git repository in C:/Users/kawabata/Documents/workspace/codex/Goblin/.git/
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin/server.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin/static/app.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin/static/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin/static/style.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin/validator.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/castle_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/castle_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/castle_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/chapel_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/chapel_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/chapel_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/dungeon_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/dungeon_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/dungeon_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/goblin_hideout_dark.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/market_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/market_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/market_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/npc_rumor_scene.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/npc_silhouette_elder.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/npc_silhouette_farmer.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/npc_silhouette_merchant.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/npc_silhouette_villager.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/town_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/town_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/town_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/village_fields_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/village_fields_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/village_fields_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/village_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/village_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/village_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/layout_refresh/world_map_human_kingdom.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/village_outskirts.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/adventurer_adult.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/apprentice_adventurer_adult.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/sister_adult.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/town_adult.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/village_adult_02.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/village_adult_cutin.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/village_adult_damaged.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/village_adult_frightened.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/mockups/battle_ui_concept.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/placeholders/generated/character_01.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/placeholders/generated/cutin_01.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/placeholders/generated/event_cg_01.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/placeholders/generated/map_01.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/CAMPAIGN_DATA_SPEC_V2.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/GAME_SPEC.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project.godot', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'schemas/game_data.schema.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/data_store.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/effects/battle_effect_player.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/full_progression_test.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/game_model.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/main.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_admin_api.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'visual_test_mvp_full_progression.bat', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'admin/static/studio.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/embers_and_echoes.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/fallen_crown.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/hollow_lantern.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/iron_march.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/attack.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/block.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/click.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/counter.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/focus.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/lose.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/page.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/power.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/se/win.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/audio/winding_paths.wav.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/campaign/castle_town_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/campaign/castle_town_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/campaign/castle_town_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/campaign/mansion_progress_1.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/campaign/mansion_progress_2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/backgrounds/campaign/mansion_progress_3.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/archer.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/knight.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/mage.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/mage_apprentice.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/maid.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/noble_lady.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/princess.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/tavern_hostess.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/thief.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/town_02.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/generated/characters/campaign/village_03.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/abilities.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/attack.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/button_frame.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/button_frame.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/dispatch.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/event.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/explore.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/focus.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/food.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/gallery.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/goblins.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/guard.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/home.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/load.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/music.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/save.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/ui/engraved/turn.svg.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/units/goblin_warrior.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'content/legacy/campaign_v3.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data_user/README.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/AUDIO_V33.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/BATTLE_PRESENTATION_V31.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/CAMPAIGN_DATA_SPEC_V4.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/MAJOR_UPDATE_V3.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/VISUAL_AUDIO_V32.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/verification/battle_layout_v2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/verification/full_progression_summary_v2.png.import', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'export_presets.cfg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/battle_presentation_test.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/battle_presentation_test.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/battle_tactics.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/battle_tactics.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/campaign_guide.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/campaign_guide.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/campaign_v4_acceptance.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/campaign_v4_test.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/campaign_v4_visual_test.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/discovery_event_test.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/identity_audio_test.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/identity_audio_test.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/model_strategy_test.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/model_strategy_test.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/music_director.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/music_director.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/regression_harness.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/regression_harness.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/sound_director.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/sound_director.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui/engraved_icons.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui/engraved_icons.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui/event_reader.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui/event_reader.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui/game_theme.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui/game_theme.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui/goblin_squad.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui/goblin_squad.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui_upgrade_test.gd', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/ui_upgrade_test.gd.uid', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'test_major_update.bat', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/requirements.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_admin_integrity.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tools/build_identity_assets.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tools/upgrade_campaign_v4.py', LF will be replaced by CRLF the next time Git touches it
+[main 05a64be] v4 sales base: external data_user config support + export preset
+ 146 files changed, 27124 insertions(+), 8620 deletions(-)
+ create mode 100644 admin/static/studio.js
+ create mode 100644 assets/audio/embers_and_echoes.wav
+ create mode 100644 assets/audio/embers_and_echoes.wav.import
+ create mode 100644 assets/audio/fallen_crown.wav
+ create mode 100644 assets/audio/fallen_crown.wav.import
+ create mode 100644 assets/audio/hollow_lantern.wav
+ create mode 100644 assets/audio/hollow_lantern.wav.import
+ create mode 100644 assets/audio/iron_march.wav
+ create mode 100644 assets/audio/iron_march.wav.import
+ create mode 100644 assets/audio/se/attack.wav
+ create mode 100644 assets/audio/se/attack.wav.import
+ create mode 100644 assets/audio/se/block.wav
+ create mode 100644 assets/audio/se/block.wav.import
+ create mode 100644 assets/audio/se/click.wav
+ create mode 100644 assets/audio/se/click.wav.import
+ create mode 100644 assets/audio/se/counter.wav
+ create mode 100644 assets/audio/se/counter.wav.import
+ create mode 100644 assets/audio/se/focus.wav
+ create mode 100644 assets/audio/se/focus.wav.import
+ create mode 100644 assets/audio/se/lose.wav
+ create mode 100644 assets/audio/se/lose.wav.import
+ create mode 100644 assets/audio/se/page.wav
+ create mode 100644 assets/audio/se/page.wav.import
+ create mode 100644 assets/audio/se/power.wav
+ create mode 100644 assets/audio/se/power.wav.import
+ create mode 100644 assets/audio/se/win.wav
+ create mode 100644 assets/audio/se/win.wav.import
+ create mode 100644 assets/audio/winding_paths.wav
+ create mode 100644 assets/audio/winding_paths.wav.import
+ create mode 100644 assets/generated/backgrounds/campaign/castle_town_progress_1.png.import
+ create mode 100644 assets/generated/backgrounds/campaign/castle_town_progress_2.png.import
+ create mode 100644 assets/generated/backgrounds/campaign/castle_town_progress_3.png.import
+ create mode 100644 assets/generated/backgrounds/campaign/mansion_progress_1.png.import
+ create mode 100644 assets/generated/backgrounds/campaign/mansion_progress_2.png.import
+ create mode 100644 assets/generated/backgrounds/campaign/mansion_progress_3.png.import
+ create mode 100644 assets/generated/characters/campaign/archer.png.import
+ create mode 100644 assets/generated/characters/campaign/knight.png.import
+ create mode 100644 assets/generated/characters/campaign/mage.png.import
+ create mode 100644 assets/generated/characters/campaign/mage_apprentice.png.import
+ create mode 100644 assets/generated/characters/campaign/maid.png.import
+ create mode 100644 assets/generated/characters/campaign/noble_lady.png.import
+ create mode 100644 assets/generated/characters/campaign/princess.png.import
+ create mode 100644 assets/generated/characters/campaign/tavern_hostess.png.import
+ create mode 100644 assets/generated/characters/campaign/thief.png.import
+ create mode 100644 assets/generated/characters/campaign/town_02.png.import
+ create mode 100644 assets/generated/characters/campaign/village_03.png.import
+ create mode 100644 assets/ui/engraved/abilities.svg
+ create mode 100644 assets/ui/engraved/abilities.svg.import
+ create mode 100644 assets/ui/engraved/attack.svg
+ create mode 100644 assets/ui/engraved/attack.svg.import
+ create mode 100644 assets/ui/engraved/button_frame.svg
+ create mode 100644 assets/ui/engraved/button_frame.svg.import
+ create mode 100644 assets/ui/engraved/dispatch.svg
+ create mode 100644 assets/ui/engraved/dispatch.svg.import
+ create mode 100644 assets/ui/engraved/event.svg
+ create mode 100644 assets/ui/engraved/event.svg.import
+ create mode 100644 assets/ui/engraved/explore.svg
+ create mode 100644 assets/ui/engraved/explore.svg.import
+ create mode 100644 assets/ui/engraved/focus.svg
+ create mode 100644 assets/ui/engraved/focus.svg.import
+ create mode 100644 assets/ui/engraved/food.svg
+ create mode 100644 assets/ui/engraved/food.svg.import
+ create mode 100644 assets/ui/engraved/gallery.svg
+ create mode 100644 assets/ui/engraved/gallery.svg.import
+ create mode 100644 assets/ui/engraved/goblins.svg
+ create mode 100644 assets/ui/engraved/goblins.svg.import
+ create mode 100644 assets/ui/engraved/guard.svg
+ create mode 100644 assets/ui/engraved/guard.svg.import
+ create mode 100644 assets/ui/engraved/home.svg
+ create mode 100644 assets/ui/engraved/home.svg.import
+ create mode 100644 assets/ui/engraved/load.svg
+ create mode 100644 assets/ui/engraved/load.svg.import
+ create mode 100644 assets/ui/engraved/music.svg
+ create mode 100644 assets/ui/engraved/music.svg.import
+ create mode 100644 assets/ui/engraved/save.svg
+ create mode 100644 assets/ui/engraved/save.svg.import
+ create mode 100644 assets/ui/engraved/turn.svg
+ create mode 100644 assets/ui/engraved/turn.svg.import
+ create mode 100644 assets/units/goblin_warrior.png
+ create mode 100644 assets/units/goblin_warrior.png.import
+ create mode 100644 content/legacy/campaign_v3.json
+ create mode 100644 data_user/README.txt
+ create mode 100644 docs/AUDIO_V33.md
+ create mode 100644 docs/BATTLE_PRESENTATION_V31.md
+ create mode 100644 docs/CAMPAIGN_DATA_SPEC_V4.md
+ create mode 100644 docs/MAJOR_UPDATE_V3.md
+ create mode 100644 docs/VISUAL_AUDIO_V32.md
+ create mode 100644 docs/verification/battle_layout_v2.png.import
+ create mode 100644 docs/verification/full_progression_summary_v2.png.import
+ create mode 100644 export_game.bat
+ create mode 100644 export_presets.cfg
+ create mode 100644 scripts/battle_presentation_test.gd
+ create mode 100644 scripts/battle_presentation_test.gd.uid
+ create mode 100644 scripts/battle_tactics.gd
+ create mode 100644 scripts/battle_tactics.gd.uid
+ create mode 100644 scripts/campaign_guide.gd
+ create mode 100644 scripts/campaign_guide.gd.uid
+ create mode 100644 scripts/campaign_v4_acceptance.gd
+ create mode 100644 scripts/campaign_v4_test.gd
+ create mode 100644 scripts/campaign_v4_visual_test.gd
+ create mode 100644 scripts/discovery_event_test.gd
+ create mode 100644 scripts/identity_audio_test.gd
+ create mode 100644 scripts/identity_audio_test.gd.uid
+ create mode 100644 scripts/model_strategy_test.gd
+ create mode 100644 scripts/model_strategy_test.gd.uid
+ create mode 100644 scripts/music_director.gd
+ create mode 100644 scripts/music_director.gd.uid
+ create mode 100644 scripts/regression_harness.gd
+ create mode 100644 scripts/regression_harness.gd.uid
+ create mode 100644 scripts/sound_director.gd
+ create mode 100644 scripts/sound_director.gd.uid
+ create mode 100644 scripts/ui/engraved_icons.gd
+ create mode 100644 scripts/ui/engraved_icons.gd.uid
+ create mode 100644 scripts/ui/event_reader.gd
+ create mode 100644 scripts/ui/event_reader.gd.uid
+ create mode 100644 scripts/ui/game_theme.gd
+ create mode 100644 scripts/ui/game_theme.gd.uid
+ create mode 100644 scripts/ui/goblin_squad.gd
+ create mode 100644 scripts/ui/goblin_squad.gd.uid
+ create mode 100644 scripts/ui_upgrade_test.gd
+ create mode 100644 scripts/ui_upgrade_test.gd.uid
+ create mode 100644 setup_git.bat
+ create mode 100644 test_major_update.bat
+ create mode 100644 tests/requirements.txt
+ create mode 100644 tests/test_admin_integrity.py
+ create mode 100644 tools/build_identity_assets.py
+ create mode 100644 tools/upgrade_campaign_v4.py
+05a64be v4 sales base: external data_user config support + export preset
+823ab37 feat: add data-driven Godot MVP
+=== done === 

@@ -1,0 +1,2 @@
+# Optional JSON Schema conformance check in test_admin_integrity.py.
+jsonschema>=4.23,<5
