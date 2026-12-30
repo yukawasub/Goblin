@@ -10,6 +10,7 @@ run/main_scene="res://scenes/main.tscn"
 
 [gui]
 
+theme/custom="res://assets/ui/goblin_theme.tres"
 theme/custom_font="res://assets/fonts/ZenOldMincho-Regular.ttf"
 theme/custom_font_size=16
 

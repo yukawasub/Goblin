@@ -162,6 +162,7 @@ func character_asset_id(character: Dictionary, role: String, fallback := "charac
 		"battleImageId": "battleImageId",
 		"damagedBattleImageId": "halfHpImageId",
 		"cutinImageId": "cutinImageId",
+		"capturedImageId": "capturedImageId",
 	}.get(role, role))
 	return String(presentation.get(nested_key, character.get(role, fallback)))
 
@@ -176,12 +177,14 @@ func _normalize_character_schema() -> void:
 				"battleImageId": character.get("battleImageId", character.get("imageId", "character_01")),
 				"halfHpImageId": character.get("damagedBattleImageId", character.get("battleImageId", "")),
 				"cutinImageId": character.get("cutinImageId", "cutin_01"),
+				"capturedImageId": character.get("capturedImageId", character.get("damagedBattleImageId", character.get("imageId", "character_01"))),
 			}
 			character["presentation"] = presentation
 		character["imageId"] = presentation.get("standingImageId", "character_01")
 		character["battleImageId"] = presentation.get("battleImageId", character.imageId)
 		character["damagedBattleImageId"] = presentation.get("halfHpImageId", "")
 		character["cutinImageId"] = presentation.get("cutinImageId", "cutin_01")
+		character["capturedImageId"] = presentation.get("capturedImageId", character.get("imageId", "character_01"))
 		if not character.has("eventScenes"):
 			character["eventScenes"] = []
 		if not character.has("encounter"):
@@ -217,7 +220,7 @@ func _validate() -> void:
 
 func _validate_references() -> void:
 	for character in data.get("characters", []):
-		for field in ["imageId", "battleImageId", "damagedBattleImageId", "cutinImageId"]:
+		for field in ["imageId", "battleImageId", "damagedBattleImageId", "cutinImageId", "capturedImageId"]:
 			_validate_ref("assets", character_asset_id(character, field, ""), "characters.%s.presentation.%s" % [character.get("id", "?"), field], true)
 		for scene in character.get("eventScenes", []):
 			_validate_ref("assets", String(scene.get("eventImageId", "")), "characters.%s.eventScenes.eventImageId" % character.get("id", "?"), true)

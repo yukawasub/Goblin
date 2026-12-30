@@ -34,7 +34,13 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 	if image_id.is_empty(): image_id = String(node.get("speakerImageId", ""))
 	if image_id.is_empty():
 		var character: Dictionary = store.get_entity("characters", String(event_data.get("characterId", "")))
-		if not character.is_empty(): image_id = store.character_asset_id(character, "imageId", "")
+		if not character.is_empty():
+			# Captured characters are never shown smiling in the lair: capture,
+			# room and pregnancy story events fall back to the frightened portrait.
+			var event_id := String(event_data.get("id", ""))
+			if event_id.begins_with("capture_") or event_id.begins_with("room_") or event_id.begins_with("haru_") or event_id.begins_with("pregnancy_") or event_id.begins_with("postbirth_") or event_id.begins_with("hara_max_"):
+				image_id = store.character_asset_id(character, "capturedImageId", "")
+			if image_id.is_empty(): image_id = store.character_asset_id(character, "imageId", "")
 	var illustration := UI.art(store.load_texture(image_id))
 	illustration.name = "EventCG"
 	UI.anchor(illustration, 0, 0, 1, 1)
@@ -48,7 +54,7 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 	dialogue = PanelContainer.new()
 	dialogue.name = "Dialogue"
 	UI.anchor(dialogue, 0.035, 0.69, 0.965, 0.91)
-	dialogue.add_theme_stylebox_override("panel", UI.panel(Color("101711ed")))
+	dialogue.add_theme_stylebox_override("panel", UI.textwindow_style())
 	add_child(dialogue)
 	var speaker_name := String(node.get("speaker", ""))
 	if not speaker_name.is_empty() and speaker_name != "地の文":
@@ -57,7 +63,7 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 		plate.add_theme_stylebox_override("panel", UI.name_plate())
 		UI.anchor(plate, 0.055, 0.648, 0.42, 0.70)
 		add_child(plate)
-		var plate_label := UI.label(speaker_name, 19, Color("f4e8c5"))
+		var plate_label := UI.label(speaker_name, 19, Color("4a2436"))
 		plate_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		plate.add_child(plate_label)
 	var column := VBoxContainer.new()

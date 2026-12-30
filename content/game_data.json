@@ -1016,6 +1016,7 @@
       "battleImageId": "village_adult_frightened",
       "damagedBattleImageId": "village_adult_damaged",
       "cutinImageId": "village_adult_cutin",
+      "capturedImageId": "village_adult_frightened",
       "level": 1,
       "stats": {
         "hp": 12,
@@ -1459,6 +1460,7 @@
       "battleImageId": "village_adult_02",
       "damagedBattleImageId": "village_adult_02_frightened",
       "cutinImageId": "village_adult_02",
+      "capturedImageId": "village_adult_02_frightened",
       "level": 2,
       "stats": {
         "hp": 12,
@@ -1902,6 +1904,7 @@
       "battleImageId": "campaign_mage_apprentice",
       "damagedBattleImageId": "campaign_mage_apprentice_frightened",
       "cutinImageId": "campaign_mage_apprentice",
+      "capturedImageId": "campaign_mage_apprentice_frightened",
       "level": 3,
       "stats": {
         "hp": 32,
@@ -2369,6 +2372,7 @@
       "battleImageId": "town_adult",
       "damagedBattleImageId": "town_adult_frightened",
       "cutinImageId": "town_adult",
+      "capturedImageId": "town_adult_frightened",
       "level": 4,
       "stats": {
         "hp": 12,
@@ -2830,6 +2834,7 @@
       "battleImageId": "campaign_town_02",
       "damagedBattleImageId": "campaign_town_02_frightened",
       "cutinImageId": "campaign_town_02",
+      "capturedImageId": "campaign_town_02_frightened",
       "level": 5,
       "stats": {
         "hp": 12,
@@ -3273,6 +3278,7 @@
       "battleImageId": "apprentice_adventurer_adult",
       "damagedBattleImageId": "apprentice_adventurer_adult_frightened",
       "cutinImageId": "apprentice_adventurer_adult",
+      "capturedImageId": "apprentice_adventurer_adult_frightened",
       "level": 6,
       "stats": {
         "hp": 45,
@@ -3734,6 +3740,7 @@
       "battleImageId": "adventurer_adult",
       "damagedBattleImageId": "adventurer_adult_frightened",
       "cutinImageId": "adventurer_adult",
+      "capturedImageId": "adventurer_adult_frightened",
       "level": 7,
       "stats": {
         "hp": 55,
@@ -4195,6 +4202,7 @@
       "battleImageId": "sister_adult",
       "damagedBattleImageId": "sister_adult_frightened",
       "cutinImageId": "sister_adult",
+      "capturedImageId": "sister_adult_frightened",
       "level": 8,
       "stats": {
         "hp": 62,
@@ -4656,6 +4664,7 @@
       "battleImageId": "campaign_mage",
       "damagedBattleImageId": "campaign_mage_frightened",
       "cutinImageId": "campaign_mage",
+      "capturedImageId": "campaign_mage_frightened",
       "level": 9,
       "stats": {
         "hp": 72,
@@ -5123,6 +5132,7 @@
       "battleImageId": "campaign_knight",
       "damagedBattleImageId": "campaign_knight_frightened",
       "cutinImageId": "campaign_knight",
+      "capturedImageId": "campaign_knight_frightened",
       "level": 10,
       "stats": {
         "hp": 80,
@@ -5584,6 +5594,7 @@
       "battleImageId": "campaign_maid",
       "damagedBattleImageId": "campaign_maid_frightened",
       "cutinImageId": "campaign_maid",
+      "capturedImageId": "campaign_maid_frightened",
       "level": 11,
       "stats": {
         "hp": 105,
@@ -6045,6 +6056,7 @@
       "battleImageId": "campaign_thief",
       "damagedBattleImageId": "campaign_thief_frightened",
       "cutinImageId": "campaign_thief",
+      "capturedImageId": "campaign_thief_frightened",
       "level": 12,
       "stats": {
         "hp": 145,
@@ -6506,6 +6518,7 @@
       "battleImageId": "campaign_princess",
       "damagedBattleImageId": "campaign_princess_frightened",
       "cutinImageId": "campaign_princess",
+      "capturedImageId": "campaign_princess_frightened",
       "level": 13,
       "stats": {
         "hp": 175,

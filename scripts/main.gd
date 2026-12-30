@@ -137,7 +137,7 @@ func _build_shell() -> void:
 
 	top_panel = PanelContainer.new()
 	top_panel.custom_minimum_size.y = 62
-	top_panel.add_theme_stylebox_override("panel", _style(Color("090c08d9"), 14, COLORS.wood))
+	top_panel.add_theme_stylebox_override("panel", GAME_UI.topbar_style())
 	main_vbox.add_child(top_panel)
 	var top_margin := MarginContainer.new()
 	top_margin.add_theme_constant_override("margin_left", 12)
@@ -169,12 +169,12 @@ func _build_shell() -> void:
 
 	content_panel = PanelContainer.new()
 	content_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	content_panel.add_theme_stylebox_override("panel", _style(Color("060906b8"), 12, COLORS.wood))
+	content_panel.add_theme_stylebox_override("panel", GAME_UI.panel_texture(Color(0.34, 0.33, 0.30, 1.0)))
 	main_vbox.add_child(content_panel)
 
 	footer_panel = PanelContainer.new()
 	footer_panel.custom_minimum_size.y = 30
-	footer_panel.add_theme_stylebox_override("panel", _style(Color("090d09e8"), 8, COLORS.wood))
+	footer_panel.add_theme_stylebox_override("panel", GAME_UI.topbar_style())
 	main_vbox.add_child(footer_panel)
 	message_label = _label("起動中…", 13, COLORS.muted)
 	message_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -186,13 +186,13 @@ func _stat_card(stat_key: String, icon_text: String, caption: String) -> PanelCo
 	var panel := PanelContainer.new()
 	panel.custom_minimum_size = Vector2(150, 42)
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	panel.add_theme_stylebox_override("panel", _style(Color("201e17f2"), 1, COLORS.wood, 2))
+	panel.add_theme_stylebox_override("panel", GAME_UI.topbar_style())
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 10)
 	panel.add_child(row)
 	var icon_panel := PanelContainer.new()
 	icon_panel.custom_minimum_size = Vector2(40, 40)
-	icon_panel.add_theme_stylebox_override("panel", _style(Color("151912"), 0, COLORS.wood, 1))
+	icon_panel.add_theme_stylebox_override("panel", GAME_UI.flat(Color("151912"), COLORS.wood))
 	row.add_child(icon_panel)
 	var icon := GAME_UI.art(GAME_UI.ICONS.texture(stat_key))
 	icon.custom_minimum_size = Vector2(28, 28)
@@ -250,7 +250,7 @@ func _show_title() -> void:
 	var scene := Control.new()
 	scene.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	box.add_child(scene)
-	var background := GAME_UI.art(store.load_texture(String(store.data.settings.get("hideoutBackgroundImageId", ""))), true)
+	var background := GAME_UI.art(GAME_UI.key_visual(), true)
 	_anchor_control(background, 0, 0, 1, 1)
 	scene.add_child(background)
 	var shade := ColorRect.new()
@@ -266,7 +266,7 @@ func _show_title() -> void:
 	menu.add_theme_constant_override("separation", 16)
 	title_panel.add_child(menu)
 	menu.add_child(_label("◆  G O B L I N   D O M I N I O N", 15, COLORS.cyan))
-	var title := _label(String(store.data.settings.get("presentation", {}).get("title", store.data.settings.get("gameTitle", "Goblin Dominion"))), 38, COLORS.text)
+	var title := _label(String(store.data.settings.get("presentation", {}).get("title", store.data.settings.get("gameTitle", "Goblin Dominion"))), 38, Color("f2a7c3"))
 	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	menu.add_child(title)
 	var subtitle := _label(String(store.data.settings.get("presentation", {}).get("subtitle", "最弱の一匹から、城を陥とす勢力へ。")), 18, COLORS.muted)
@@ -385,7 +385,7 @@ func _event_gallery_card(event_data: Dictionary) -> PanelContainer:
 	var panel := PanelContainer.new()
 	panel.custom_minimum_size = Vector2(285, 420)
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 10, COLORS.line))
+	panel.add_theme_stylebox_override("panel", GAME_UI.card_style())
 	var margin := MarginContainer.new()
 	_set_margins(margin, 12, 12)
 	panel.add_child(margin)
@@ -415,6 +415,9 @@ func _event_gallery_preview_image_id(event_data: Dictionary) -> String:
 		var image_id := String(node.get("eventCgId", ""))
 		if not image_id.is_empty():
 			return image_id
+	var character: Dictionary = model.get_entity("characters", String(event_data.get("characterId", "")))
+	if not character.is_empty():
+		return store.character_asset_id(character, "capturedImageId", "")
 	return ""
 
 
@@ -749,7 +752,7 @@ func _show_base(status: String = "巣穴へ戻りました") -> void:
 	var featured_id := String(character_ids[-1]) if not character_ids.is_empty() else ""
 	var featured: Dictionary = model.get_entity("characters", featured_id)
 	if not featured.is_empty():
-		var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(featured, "imageId")))
+		var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(featured, "capturedImageId")))
 		_anchor_control(portrait, 0.08, 0, 0.98, 1)
 		hero.add_child(portrait)
 	var caption := PanelContainer.new()
@@ -800,7 +803,7 @@ func _action_card(title_text: String, description: String, cost: String, action:
 	var panel := PanelContainer.new()
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("1d271def"), Color("536047")))
+	panel.add_theme_stylebox_override("panel", GAME_UI.card_style())
 	var column := VBoxContainer.new()
 	column.add_theme_constant_override("separation", 5)
 	panel.add_child(column)
@@ -923,12 +926,12 @@ func _show_character_event_selection() -> void:
 		var actions: Array = model.available_character_actions(character_id)
 		var card := PanelContainer.new()
 		card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		card.add_theme_stylebox_override("panel", GAME_UI.panel(Color("172015"), Color("596448")))
+		card.add_theme_stylebox_override("panel", GAME_UI.card_style())
 		grid.add_child(card)
 		var column := VBoxContainer.new()
 		card.add_child(column)
-		var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(character, "imageId")))
-		portrait.custom_minimum_size = Vector2(220, 270)
+		var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(character, "capturedImageId")))
+		portrait.custom_minimum_size = Vector2(220, 228)
 		column.add_child(portrait)
 		var button := _button(String(character.get("displayName", character_id)), func(id = character_id): _start_character_event(id), not actions.is_empty())
 		button.disabled = actions.is_empty() and not bool(store.data.settings.get("debugToolsEnabled", false))
@@ -945,7 +948,7 @@ func _show_character_event_selection() -> void:
 		elif int(progress_card.get("totalBirths", 0)) > 0:
 			state_text = "出産 %d回" % int(progress_card.get("totalBirths", 0))
 		column.add_child(_label(state_text, 13, state_color))
-		var haru_bar := _health_bar(Color("9a6fd0"))
+		var haru_bar := _health_bar(Color("e58bb1"))
 		haru_bar.custom_minimum_size.y = 8
 		haru_bar.max_value = 100
 		haru_bar.value = int(progress_card.get("conditionValues", {}).get("hara", 0))
@@ -969,7 +972,7 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	row.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	row.add_theme_constant_override("separation", 28)
 	box.add_child(row)
-	var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(character, "imageId")))
+	var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(character, "capturedImageId")))
 	portrait.custom_minimum_size = Vector2(420, 440)
 	portrait.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	row.add_child(portrait)
@@ -981,11 +984,11 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	column.add_child(_label(String(character.get("displayName", character_id)), 32, COLORS.parchment_light))
 	var growth_count := int(character.get("haraGeneration", {}).get("count", 1))
 	column.add_child(_label("孕値100（妊娠）→ ターン終了 → 出産イベントで ゴブリン +%d体" % growth_count, 16, COLORS.cyan))
-	var growth_bar := _health_bar(Color("9a6fd0"))
+	var growth_bar := _health_bar(Color("e58bb1"))
 	growth_bar.max_value = int(stats.get("hara", {}).get("max", 100))
 	growth_bar.value = int(values.get("hara", 0))
 	column.add_child(growth_bar)
-	var bar_colors := {"ze": Color("d2a94e"), "kai": Color("7fae56"), "hara": Color("9a6fd0")}
+	var bar_colors := {"ze": Color("d2a94e"), "kai": Color("7fae56"), "hara": Color("e58bb1")}
 	for key in ["ze", "kai", "hara"]:
 		var definition: Dictionary = stats.get(key, {})
 		column.add_child(_label("%s   %d / %d" % [definition.get("displayName", String(key).to_upper()), values.get(key, 0), definition.get("max", 100)], 15, COLORS.muted))
@@ -1246,13 +1249,13 @@ func _turn_result_character_card(character_id: String) -> PanelContainer:
 	var character = model.get_entity("characters", character_id)
 	var panel := PanelContainer.new()
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 8, COLORS.cyan))
+	panel.add_theme_stylebox_override("panel", GAME_UI.card_style())
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 14)
 	panel.add_child(row)
 	var image := TextureRect.new()
 	image.custom_minimum_size = Vector2(220, 260)
-	image.texture = store.load_texture(store.character_asset_id(character, "imageId"))
+	image.texture = store.load_texture(store.character_asset_id(character, "capturedImageId"))
 	image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	image.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	image.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
@@ -1584,7 +1587,18 @@ func _button(text_value: String, action: Callable, primary := false) -> Button:
 	return GAME_UI.button(text_value, action, primary)
 
 
-func _style(color: Color, radius: int, border_color: Color, border_width := 1) -> StyleBoxFlat:
+func _style(color: Color, radius: int, border_color: Color, border_width := 1) -> StyleBox:
+	if color.get_luminance() <= 0.55:
+		var textured := GAME_UI.panel(color, border_color)
+		textured.set_texture_margin(SIDE_LEFT, 40)
+		textured.set_texture_margin(SIDE_RIGHT, 40)
+		textured.set_texture_margin(SIDE_TOP, 40)
+		textured.set_texture_margin(SIDE_BOTTOM, 40)
+		textured.content_margin_left = 12
+		textured.content_margin_right = 12
+		textured.content_margin_top = 9
+		textured.content_margin_bottom = 9
+		return textured
 	var style := StyleBoxFlat.new()
 	style.bg_color = color
 	style.border_color = border_color
@@ -1606,8 +1620,8 @@ func _health_bar(color: Color) -> ProgressBar:
 	var bar := ProgressBar.new()
 	bar.custom_minimum_size.y = 12
 	bar.show_percentage = false
-	bar.add_theme_stylebox_override("background", GAME_UI.panel(Color("263023"), Color("536046")))
-	bar.add_theme_stylebox_override("fill", GAME_UI.panel(color, color))
+	bar.add_theme_stylebox_override("background", GAME_UI.gauge_back_style())
+	bar.add_theme_stylebox_override("fill", GAME_UI.flat(color, color))
 	return bar
 
 
