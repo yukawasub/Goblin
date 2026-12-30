@@ -195,6 +195,201 @@ def normalize_character_schema(data: dict[str, Any]) -> dict[str, Any]:
     return data
 
 
+def classify_event(event: dict[str, Any]) -> tuple[str, str, str]:
+    """Catalog grouping for the developer list view (display only)."""
+    event_id = str(event.get("id", ""))
+    story_kind = str(event.get("storyKind", ""))
+    if story_kind == "capture" or event_id.startswith("capture_"):
+        return "capture", "捕獲", ""
+    if story_kind == "pregnancy" or event_id.startswith("pregnancy_"):
+        return "pregnancy", "妊娠", ""
+    if story_kind == "post_birth" or event_id.startswith("postbirth_"):
+        return "postbirth", "出産後", ""
+    if event_id.startswith("hara_max_"):
+        return "birth", "出産", ""
+    if story_kind == "haru_milestone" or event_id.startswith("haru_"):
+        match = re.search(r"_(\d+)$", event_id)
+        return "hara_stage", "孕値段階", f"孕値{match.group(1)}到達" if match else ""
+    if event_id.startswith("room_"):
+        for suffix, label in (("_default", "通常"), ("_zemax", "ZE最大"), ("_kaimax", "KAI最大")):
+            if event_id.endswith(suffix):
+                return "room", "部屋・行動", label
+        return "room", "部屋・行動", ""
+    if event_id.startswith("v4_encounter_"):
+        return "encounter", "遭遇", ""
+    return "story", "物語", ""
+
+
+def build_catalog(data: dict[str, Any]) -> dict[str, Any]:
+    """Flat, list-friendly view of events, character art slots and assets."""
+    assets = {str(item.get("id", "")): item for item in data.get("assets", [])}
+    path_to_ids: dict[str, list[str]] = {}
+    for item in data.get("assets", []):
+        path_to_ids.setdefault(str(item.get("path", "")), []).append(str(item.get("id", "")))
+
+    def asset_ref(asset_id: str) -> dict[str, Any] | None:
+        item = assets.get(asset_id)
+        if item is None:
+            return None
+        path = str(item.get("path", ""))
+        return {
+            "id": asset_id,
+            "displayName": item.get("displayName", asset_id),
+            "type": item.get("type", ""),
+            "path": path,
+            "width": item.get("width"),
+            "height": item.get("height"),
+            "sharedWith": [other for other in path_to_ids.get(path, []) if other != asset_id],
+        }
+
+    characters: list[dict[str, Any]] = []
+    for character in data.get("characters", []):
+        presentation = character.get("presentation", {})
+        captured_id = presentation.get("capturedImageId") or character.get("capturedImageId", "")
+        slot_specs = [
+            ("standing", "通常・立ち絵", presentation.get("standingImageId") or character.get("imageId", "")),
+            ("captured", "怯え・捕獲時", captured_id),
+            ("cutout", "透過版（牢表示）", f"{captured_id}_cutout" if captured_id else ""),
+            ("battle", "バトル", presentation.get("battleImageId") or character.get("battleImageId", "")),
+            ("damaged", "ダメージ（半HP）", presentation.get("halfHpImageId") or character.get("damagedBattleImageId", "")),
+            ("cutin", "カットイン", presentation.get("cutinImageId") or character.get("cutinImageId", "")),
+            ("birth", "出産CG", f"birth_{character.get('id', '')}"),
+        ]
+        slots = []
+        for key, label, asset_id in slot_specs:
+            ref = asset_ref(str(asset_id)) if asset_id else None
+            if ref is not None:
+                slots.append({"key": key, "label": label, **ref})
+        characters.append({
+            "id": character.get("id", ""),
+            "displayName": character.get("displayName", character.get("id", "")),
+            "slots": slots,
+        })
+
+    character_names = {str(c.get("id", "")): c.get("displayName", c.get("id", "")) for c in data.get("characters", [])}
+    events: list[dict[str, Any]] = []
+    for event in data.get("events", []):
+        kind, kind_label, kind_detail = classify_event(event)
+        cg_ids: list[str] = []
+        nodes = []
+        for node in event.get("nodes", []):
+            cg_id = str(node.get("eventCgId", ""))
+            if cg_id and cg_id not in cg_ids:
+                cg_ids.append(cg_id)
+            nodes.append({
+                "id": node.get("id", ""),
+                "speaker": node.get("speaker", ""),
+                "text": node.get("text", ""),
+                "eventCgId": cg_id,
+                "speakerImageId": node.get("speakerImageId", ""),
+            })
+        character_id = str(event.get("characterId", ""))
+        events.append({
+            "id": event.get("id", ""),
+            "displayName": event.get("displayName", event.get("id", "")),
+            "type": event.get("type", ""),
+            "kind": kind,
+            "kindLabel": kind_label,
+            "kindDetail": kind_detail,
+            "characterId": character_id,
+            "characterName": character_names.get(character_id, ""),
+            "cg": asset_ref(cg_ids[0]) if cg_ids else None,
+            "cgIds": cg_ids,
+            "bodySlot": event.get("bodySlot", ""),
+            "nodes": nodes,
+        })
+
+    return {
+        "characters": characters,
+        "events": events,
+        "assets": [asset_ref(str(item.get("id", ""))) for item in data.get("assets", [])],
+        "counts": {"events": len(events), "characters": len(characters), "assets": len(data.get("assets", []))},
+    }
+
+
+def replace_asset_image(asset_id: str, body: bytes, source_extension: str) -> dict[str, Any]:
+    """Overwrite the file an existing asset points at (with a backup).
+
+    The asset keeps its id and path, so every game reference keeps working.
+    The uploaded image is converted to the existing file's format. All asset
+    entries sharing the file get their width/height metadata refreshed.
+    """
+    with DATA_LOCK:
+        data, _revision = load_snapshot()
+        asset = next((item for item in data.get("assets", []) if str(item.get("id", "")) == asset_id), None)
+        if asset is None:
+            raise ValueError(f"アセットが見つかりません: {asset_id}")
+        relative_path = str(asset.get("path", ""))
+        target = (PROJECT_ROOT / relative_path).resolve()
+        try:
+            target.relative_to(PROJECT_ROOT.resolve())
+        except ValueError:
+            raise ValueError("アセットのパスがプロジェクト外を指しています")
+        if not target.is_file():
+            raise ValueError(f"アセットの実ファイルがありません: {relative_path}")
+        target_format = {".png": "PNG", ".jpg": "JPEG", ".jpeg": "JPEG", ".webp": "WEBP", ".gif": "GIF"}.get(target.suffix.lower())
+        if target_format is None:
+            raise ValueError(f"差し替え未対応の形式です: {target.suffix}")
+        with Image.open(io.BytesIO(body)) as image:
+            image.load()
+            if target_format == "JPEG" and image.mode not in ("RGB", "L"):
+                image = image.convert("RGB")
+            if target_format == "GIF" and image.mode not in ("RGB", "RGBA", "P", "L"):
+                image = image.convert("RGBA")
+            width, height = image.size
+            buffer = io.BytesIO()
+            if target_format == "JPEG":
+                image.save(buffer, format="JPEG", quality=92)
+            elif target_format == "WEBP":
+                image.save(buffer, format="WEBP", quality=92)
+            else:
+                image.save(buffer, format=target_format)
+            encoded = buffer.getvalue()
+        stamp = datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+        backup = BACKUP_DIR / "assets" / stamp / relative_path
+        backup.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(target, backup)
+        fd, temp_name = tempfile.mkstemp(prefix="replace.", suffix=".tmp", dir=str(target.parent))
+        try:
+            with os.fdopen(fd, "wb") as stream:
+                stream.write(encoded)
+                stream.flush()
+                os.fsync(stream.fileno())
+            os.replace(temp_name, target)
+        finally:
+            if os.path.exists(temp_name):
+                os.unlink(temp_name)
+        shared_ids = [str(item.get("id", "")) for item in data.get("assets", []) if str(item.get("path", "")) == relative_path]
+        for item in data.get("assets", []):
+            if str(item.get("path", "")) == relative_path:
+                item["width"] = width
+                item["height"] = height
+        if validate_data(data, PROJECT_ROOT):
+            shutil.copy2(backup, target)
+            raise ValueError("差し替え後のデータ検証に失敗したため、画像を元に戻しました")
+        data["meta"]["updatedAt"] = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
+        encoded_data = json_bytes(data) + b"\n"
+        BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+        json_backup = BACKUP_DIR / f"game_data.{stamp}.json"
+        shutil.copy2(DATA_FILE, json_backup)
+        fd, temp_name = tempfile.mkstemp(prefix="game_data.", suffix=".tmp", dir=str(DATA_FILE.parent))
+        try:
+            with os.fdopen(fd, "wb") as stream:
+                stream.write(encoded_data)
+                stream.flush()
+                os.fsync(stream.fileno())
+            os.replace(temp_name, DATA_FILE)
+        finally:
+            if os.path.exists(temp_name):
+                os.unlink(temp_name)
+        return {
+            "id": asset_id,
+            "path": relative_path,
+            "width": width,
+            "height": height,
+            "sharedAssetIds": shared_ids,
+            "backup": str(backup.relative_to(PROJECT_ROOT)),
+        }
 def load_data() -> dict[str, Any]:
     return normalize_character_schema(json.loads(DATA_FILE.read_text(encoding="utf-8")))
 
@@ -300,6 +495,14 @@ class Handler(BaseHTTPRequestHandler):
             except Exception as exc:  # pragma: no cover - surfaced to UI
                 self.send_json(500, {"ok": False, "error": str(exc)})
             return
+        if parsed.path == "/api/catalog":
+            try:
+                with DATA_LOCK:
+                    data, _revision = load_snapshot()
+                self.send_json(200, {"ok": True, "catalog": build_catalog(data)})
+            except Exception as exc:  # pragma: no cover - surfaced to UI
+                self.send_json(500, {"ok": False, "error": str(exc)})
+            return
         if parsed.path.startswith("/asset/"):
             relative = urllib.parse.unquote(parsed.path[len("/asset/"):])
             candidate = (PROJECT_ROOT / relative).resolve()
@@ -320,6 +523,14 @@ class Handler(BaseHTTPRequestHandler):
         self.send_file(candidate)
 
     def do_POST(self) -> None:  # noqa: N802
+        if self.path == "/api/assets/replace":
+            try:
+                body, _extension, asset_id, _width, _height = self.read_image_upload()
+                result = replace_asset_image(asset_id, body, _extension)
+                self.send_json(200, {"ok": True, "asset": result})
+            except Exception as exc:
+                self.send_json(400, {"ok": False, "error": str(exc)})
+            return
         if self.path == "/api/assets/upload":
             try:
                 body, extension, requested_id, width, height = self.read_image_upload()

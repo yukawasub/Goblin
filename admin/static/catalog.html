@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goblin — 開発用カタログ（イベントCG・立ち絵・セリフ）</title>
+  <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">GOBLIN / DEV CATALOG</p>
+      <h1>開発用カタログ</h1>
+      <p class="sub">イベントCG・立ち絵・セリフの一覧。画像はフレームへドラッグ＆ドロップでそのまま差し替えできます（元画像は content/backups/assets/ に自動バックアップ）。</p>
+    </div>
+    <div class="top-actions">
+      <a class="button" href="index.html">コンテンツスタジオへ</a>
+      <button id="reloadButton" class="button" type="button">再読み込み</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button id="tabEvents" class="tab active" type="button">イベント <span id="countEvents" class="count"></span></button>
+    <button id="tabCharacters" class="tab" type="button">立ち絵・キャラ画像 <span id="countCharacters" class="count"></span></button>
+    <button id="tabAssets" class="tab" type="button">全アセット <span id="countAssets" class="count"></span></button>
+  </nav>
+
+  <div class="toolbar">
+    <label class="search-box">
+      <span>検索</span>
+      <input id="searchInput" type="search" placeholder="ID・名前・セリフ本文で検索">
+    </label>
+    <label id="characterFilterWrap" class="filter-box">
+      <span>キャラ</span>
+      <select id="characterFilter"><option value="">全員</option></select>
+    </label>
+    <label id="kindFilterWrap" class="filter-box">
+      <span>種別</span>
+      <select id="kindFilter">
+        <option value="">全種別</option>
+        <option value="capture">捕獲</option>
+        <option value="hara_stage">孕値段階</option>
+        <option value="pregnancy">妊娠</option>
+        <option value="birth">出産</option>
+        <option value="postbirth">出産後</option>
+        <option value="room">部屋・行動</option>
+        <option value="encounter">遭遇</option>
+        <option value="story">物語</option>
+      </select>
+    </label>
+    <span id="visibleCount" class="visible-count"></span>
+  </div>
+
+  <p id="statusBar" class="status" aria-live="polite">読み込み中…</p>
+
+  <main>
+    <section id="eventsView" class="view"></section>
+    <section id="charactersView" class="view hidden"></section>
+    <section id="assetsView" class="view hidden"></section>
+  </main>
+
+  <input id="filePicker" class="hidden" type="file" accept="image/png,image/jpeg,image/webp,image/gif">
+  <script src="catalog.js"></script>
+</body>
+</html>
