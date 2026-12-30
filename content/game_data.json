@@ -269,6 +269,114 @@
       "alt": "成人村娘のピンチカットイン"
     },
     {
+      "id": "village_girl_02_cutin",
+      "displayName": "成人リタ・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/village_girl_02_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "成人リタのピンチカットイン"
+    },
+    {
+      "id": "mage_apprentice_cutin",
+      "displayName": "ルルナ・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/mage_apprentice_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "ルルナのピンチカットイン"
+    },
+    {
+      "id": "town_girl_01_cutin",
+      "displayName": "サラ・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/town_girl_01_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "サラのピンチカットイン"
+    },
+    {
+      "id": "town_girl_02_cutin",
+      "displayName": "ティア・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/town_girl_02_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "ティアのピンチカットイン"
+    },
+    {
+      "id": "adventurer_apprentice_cutin",
+      "displayName": "カノン・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/adventurer_apprentice_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "カノンのピンチカットイン"
+    },
+    {
+      "id": "swordswoman_cutin",
+      "displayName": "レイラ・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/swordswoman_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "レイラのピンチカットイン"
+    },
+    {
+      "id": "sister_cutin",
+      "displayName": "セレス・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/sister_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "セレスのピンチカットイン"
+    },
+    {
+      "id": "mage_cutin",
+      "displayName": "エルミナ・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/mage_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "エルミナのピンチカットイン"
+    },
+    {
+      "id": "knight_cutin",
+      "displayName": "アーディス・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/knight_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "アーディスのピンチカットイン"
+    },
+    {
+      "id": "maid_cutin",
+      "displayName": "メイファ・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/maid_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "メイファのピンチカットイン"
+    },
+    {
+      "id": "thief_cutin",
+      "displayName": "シルヴィ・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/thief_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "シルヴィのピンチカットイン"
+    },
+    {
+      "id": "princess_cutin",
+      "displayName": "リーリア・ピンチカットイン",
+      "type": "cutin",
+      "path": "assets/generated/characters/princess_cutin.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "リーリアのピンチカットイン"
+    },
+    {
       "id": "village_outskirts",
       "displayName": "村外れマップ・バトル背景",
       "type": "map",
@@ -1921,7 +2029,7 @@
       "imageId": "village_adult_02",
       "battleImageId": "village_adult_02",
       "damagedBattleImageId": "village_adult_02_frightened",
-      "cutinImageId": "village_adult_02",
+      "cutinImageId": "village_girl_02_cutin",
       "capturedImageId": "village_adult_02_frightened",
       "level": 2,
       "stats": {
@@ -2132,7 +2240,7 @@
         "standingImageId": "village_adult_02",
         "battleImageId": "village_adult_02",
         "halfHpImageId": "village_adult_02",
-        "cutinImageId": "village_adult_02",
+        "cutinImageId": "village_girl_02_cutin",
         "capturedImageId": "village_adult_02_frightened"
       },
       "eventScenes": [
@@ -2368,7 +2476,7 @@
       "imageId": "campaign_mage_apprentice",
       "battleImageId": "campaign_mage_apprentice",
       "damagedBattleImageId": "campaign_mage_apprentice_frightened",
-      "cutinImageId": "campaign_mage_apprentice",
+      "cutinImageId": "mage_apprentice_cutin",
       "capturedImageId": "campaign_mage_apprentice_frightened",
       "level": 3,
       "stats": {
@@ -2585,7 +2693,7 @@
         "standingImageId": "campaign_mage_apprentice",
         "battleImageId": "campaign_mage_apprentice",
         "halfHpImageId": "campaign_mage_apprentice",
-        "cutinImageId": "campaign_mage_apprentice",
+        "cutinImageId": "mage_apprentice_cutin",
         "capturedImageId": "campaign_mage_apprentice_frightened"
       },
       "eventScenes": [
@@ -2839,7 +2947,7 @@
       "imageId": "town_adult",
       "battleImageId": "town_adult",
       "damagedBattleImageId": "town_adult_frightened",
-      "cutinImageId": "town_adult",
+      "cutinImageId": "town_girl_01_cutin",
       "capturedImageId": "town_adult_frightened",
       "level": 4,
       "stats": {
@@ -3050,7 +3158,7 @@
         "standingImageId": "town_adult",
         "battleImageId": "town_adult",
         "halfHpImageId": "town_adult",
-        "cutinImageId": "town_adult",
+        "cutinImageId": "town_girl_01_cutin",
         "capturedImageId": "town_adult_frightened"
       },
       "eventScenes": [
@@ -3304,7 +3412,7 @@
       "imageId": "campaign_town_02",
       "battleImageId": "campaign_town_02",
       "damagedBattleImageId": "campaign_town_02_frightened",
-      "cutinImageId": "campaign_town_02",
+      "cutinImageId": "town_girl_02_cutin",
       "capturedImageId": "campaign_town_02_frightened",
       "level": 5,
       "stats": {
@@ -3515,7 +3623,7 @@
         "standingImageId": "campaign_town_02",
         "battleImageId": "campaign_town_02",
         "halfHpImageId": "campaign_town_02",
-        "cutinImageId": "campaign_town_02",
+        "cutinImageId": "town_girl_02_cutin",
         "capturedImageId": "campaign_town_02_frightened"
       },
       "eventScenes": [
@@ -3751,7 +3859,7 @@
       "imageId": "apprentice_adventurer_adult",
       "battleImageId": "apprentice_adventurer_adult",
       "damagedBattleImageId": "apprentice_adventurer_adult_frightened",
-      "cutinImageId": "apprentice_adventurer_adult",
+      "cutinImageId": "adventurer_apprentice_cutin",
       "capturedImageId": "apprentice_adventurer_adult_frightened",
       "level": 6,
       "stats": {
@@ -3962,7 +4070,7 @@
         "standingImageId": "apprentice_adventurer_adult",
         "battleImageId": "apprentice_adventurer_adult",
         "halfHpImageId": "apprentice_adventurer_adult",
-        "cutinImageId": "apprentice_adventurer_adult",
+        "cutinImageId": "adventurer_apprentice_cutin",
         "capturedImageId": "apprentice_adventurer_adult_frightened"
       },
       "eventScenes": [
@@ -4216,7 +4324,7 @@
       "imageId": "adventurer_adult",
       "battleImageId": "adventurer_adult",
       "damagedBattleImageId": "adventurer_adult_frightened",
-      "cutinImageId": "adventurer_adult",
+      "cutinImageId": "swordswoman_cutin",
       "capturedImageId": "adventurer_adult_frightened",
       "level": 7,
       "stats": {
@@ -4427,7 +4535,7 @@
         "standingImageId": "adventurer_adult",
         "battleImageId": "adventurer_adult",
         "halfHpImageId": "adventurer_adult",
-        "cutinImageId": "adventurer_adult",
+        "cutinImageId": "swordswoman_cutin",
         "capturedImageId": "adventurer_adult_frightened"
       },
       "eventScenes": [
@@ -4681,7 +4789,7 @@
       "imageId": "sister_adult",
       "battleImageId": "sister_adult",
       "damagedBattleImageId": "sister_adult_frightened",
-      "cutinImageId": "sister_adult",
+      "cutinImageId": "sister_cutin",
       "capturedImageId": "sister_adult_frightened",
       "level": 8,
       "stats": {
@@ -4892,7 +5000,7 @@
         "standingImageId": "sister_adult",
         "battleImageId": "sister_adult",
         "halfHpImageId": "sister_adult",
-        "cutinImageId": "sister_adult",
+        "cutinImageId": "sister_cutin",
         "capturedImageId": "sister_adult_frightened"
       },
       "eventScenes": [
@@ -5146,7 +5254,7 @@
       "imageId": "campaign_mage",
       "battleImageId": "campaign_mage",
       "damagedBattleImageId": "campaign_mage_frightened",
-      "cutinImageId": "campaign_mage",
+      "cutinImageId": "mage_cutin",
       "capturedImageId": "campaign_mage_frightened",
       "level": 9,
       "stats": {
@@ -5363,7 +5471,7 @@
         "standingImageId": "campaign_mage",
         "battleImageId": "campaign_mage",
         "halfHpImageId": "campaign_mage",
-        "cutinImageId": "campaign_mage",
+        "cutinImageId": "mage_cutin",
         "capturedImageId": "campaign_mage_frightened"
       },
       "eventScenes": [
@@ -5617,7 +5725,7 @@
       "imageId": "campaign_knight",
       "battleImageId": "campaign_knight",
       "damagedBattleImageId": "campaign_knight_frightened",
-      "cutinImageId": "campaign_knight",
+      "cutinImageId": "knight_cutin",
       "capturedImageId": "campaign_knight_frightened",
       "level": 10,
       "stats": {
@@ -5828,7 +5936,7 @@
         "standingImageId": "campaign_knight",
         "battleImageId": "campaign_knight",
         "halfHpImageId": "campaign_knight",
-        "cutinImageId": "campaign_knight",
+        "cutinImageId": "knight_cutin",
         "capturedImageId": "campaign_knight_frightened"
       },
       "eventScenes": [
@@ -6082,7 +6190,7 @@
       "imageId": "campaign_maid",
       "battleImageId": "campaign_maid",
       "damagedBattleImageId": "campaign_maid_frightened",
-      "cutinImageId": "campaign_maid",
+      "cutinImageId": "maid_cutin",
       "capturedImageId": "campaign_maid_frightened",
       "level": 11,
       "stats": {
@@ -6293,7 +6401,7 @@
         "standingImageId": "campaign_maid",
         "battleImageId": "campaign_maid",
         "halfHpImageId": "campaign_maid",
-        "cutinImageId": "campaign_maid",
+        "cutinImageId": "maid_cutin",
         "capturedImageId": "campaign_maid_frightened"
       },
       "eventScenes": [
@@ -6547,7 +6655,7 @@
       "imageId": "campaign_thief",
       "battleImageId": "campaign_thief",
       "damagedBattleImageId": "campaign_thief_frightened",
-      "cutinImageId": "campaign_thief",
+      "cutinImageId": "thief_cutin",
       "capturedImageId": "campaign_thief_frightened",
       "level": 12,
       "stats": {
@@ -6758,7 +6866,7 @@
         "standingImageId": "campaign_thief",
         "battleImageId": "campaign_thief",
         "halfHpImageId": "campaign_thief",
-        "cutinImageId": "campaign_thief",
+        "cutinImageId": "thief_cutin",
         "capturedImageId": "campaign_thief_frightened"
       },
       "eventScenes": [
@@ -7012,7 +7120,7 @@
       "imageId": "campaign_princess",
       "battleImageId": "campaign_princess",
       "damagedBattleImageId": "campaign_princess_frightened",
-      "cutinImageId": "campaign_princess",
+      "cutinImageId": "princess_cutin",
       "capturedImageId": "campaign_princess_frightened",
       "level": 13,
       "stats": {
@@ -7223,7 +7331,7 @@
         "standingImageId": "campaign_princess",
         "battleImageId": "campaign_princess",
         "halfHpImageId": "campaign_princess",
-        "cutinImageId": "campaign_princess",
+        "cutinImageId": "princess_cutin",
         "capturedImageId": "campaign_princess_frightened"
       },
       "eventScenes": [
