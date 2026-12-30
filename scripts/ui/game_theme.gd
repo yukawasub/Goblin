@@ -8,10 +8,11 @@ const MUTED := Color("b4b8a2")
 const ICONS = preload("res://scripts/ui/engraved_icons.gd")
 const FONT_BOLD: Font = preload("res://assets/fonts/ZenOldMincho-Bold.ttf")
 const PANEL_TEXTURE: Texture2D = preload("res://assets/ui/nest_panel_texture.png")
-# Stone slab buttons (2026-12-30, modelled on the Goblin Burrow reference
-# screens): rough chiseled stone textures, bone-white text, and a dark red
-# plate with small bone clasps for primary actions. Decoration is limited
-# to the stone itself and the clasps -- no ribbons, gems or stamps.
+# Simple stone slab buttons (2026-12-30, simplified pass): plain dark
+# stone with a fine grain, straight regular edges and a single thin light
+# border line. No ornaments at all -- no bones, clasps, carvings, ribbons
+# or gems. Primary actions use the same slab in dark red. Quality comes
+# from the stone texture and spacing, not from decoration.
 const BTN_STONE: Texture2D = preload("res://assets/ui/btn_stone.png")
 const BTN_STONE_SMALL: Texture2D = preload("res://assets/ui/btn_stone_small.png")
 const BTN_STONE_ACCENT: Texture2D = preload("res://assets/ui/btn_stone_accent.png")
@@ -56,35 +57,35 @@ static func button_frame(primary: bool, state: String = "normal") -> StyleBox:
 	var key := str(primary) + state
 	if frames.has(key): return frames[key]
 	var texture := BTN_STONE_ACCENT if primary else BTN_STONE
-	var style := _stone_style(texture, state, 20, 20, 8, 8)
-	style.content_margin_left = 22
-	style.content_margin_right = 22
-	style.content_margin_top = 6
-	style.content_margin_bottom = 6
+	var style := _stone_style(texture, state, 16, 16, 14, 14)
+	style.content_margin_left = 24
+	style.content_margin_right = 24
+	style.content_margin_top = 8
+	style.content_margin_bottom = 8
 	frames[key] = style
 	return style
 
 static func small_button_frame(state: String = "normal") -> StyleBox:
 	var key := "small" + state
 	if frames.has(key): return frames[key]
-	var style := _stone_style(BTN_STONE_SMALL, state, 20, 20, 8, 8)
-	style.content_margin_left = 14
-	style.content_margin_right = 14
-	style.content_margin_top = 3
-	style.content_margin_bottom = 3
+	var style := _stone_style(BTN_STONE_SMALL, state, 14, 14, 10, 10)
+	style.content_margin_left = 16
+	style.content_margin_right = 16
+	style.content_margin_top = 5
+	style.content_margin_bottom = 5
 	frames[key] = style
 	return style
 
 static func icon_button_frame(state: String = "normal") -> StyleBox:
 	var key := "icon" + state
 	if frames.has(key): return frames[key]
-	# Square tile: stretch the whole texture (it is already square) so the
-	# recessed centre survives at small sizes; nine-patch margins distort it.
+	# Square tile: stretch the whole texture (it is already square);
+	# nine-patch margins would distort the thin border line.
 	var style := _stone_style(BTN_STONE_ICON, state, 0, 0, 0, 0)
-	style.content_margin_left = 8
-	style.content_margin_right = 8
-	style.content_margin_top = 8
-	style.content_margin_bottom = 8
+	style.content_margin_left = 10
+	style.content_margin_right = 10
+	style.content_margin_top = 10
+	style.content_margin_bottom = 10
 	frames[key] = style
 	return style
 
@@ -97,12 +98,13 @@ static func focus_style() -> StyleBoxFlat:
 	return style
 
 static func title_panel_style() -> StyleBoxTexture:
-	# Title menu panel in the same stone family as the buttons.
-	var style := _tex_style(PANEL_STONE, 64, 64, 64, 64)
-	style.content_margin_left = 44
-	style.content_margin_right = 44
-	style.content_margin_top = 36
-	style.content_margin_bottom = 36
+	# Title menu panel in the same simple stone family as the buttons:
+	# a thin frame band (30px in the source) plus a small safety margin.
+	var style := _tex_style(PANEL_STONE, 40, 40, 40, 40)
+	style.content_margin_left = 40
+	style.content_margin_right = 40
+	style.content_margin_top = 32
+	style.content_margin_bottom = 32
 	return style
 
 static func _tint_from(fill: Color) -> Color:
@@ -207,7 +209,7 @@ static func button(copy: String, action: Callable, primary := false) -> Button:
 		result.expand_icon = true
 		result.add_theme_constant_override("icon_max_width", 25)
 		result.add_theme_constant_override("h_separation", 9)
-	result.custom_minimum_size.y = 40
+	result.custom_minimum_size.y = 44
 	result.add_theme_font_size_override("font_size", 16)
 	result.add_theme_color_override("font_color", BTN_TEXT)
 	result.add_theme_color_override("font_hover_color", BTN_TEXT)
@@ -224,7 +226,7 @@ static func button(copy: String, action: Callable, primary := false) -> Button:
 static func small_button(copy: String, action: Callable) -> Button:
 	var result := Button.new()
 	result.text = copy
-	result.custom_minimum_size.y = 30
+	result.custom_minimum_size.y = 32
 	result.add_theme_font_size_override("font_size", 14)
 	result.add_theme_color_override("font_color", BTN_TEXT)
 	result.add_theme_color_override("font_hover_color", BTN_TEXT)
