@@ -189,7 +189,15 @@ func _stat_card(stat_key: String, icon_text: String, caption: String) -> PanelCo
 	var panel := PanelContainer.new()
 	panel.custom_minimum_size = Vector2(150, 42)
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	panel.add_theme_stylebox_override("panel", GAME_UI.topbar_style())
+	# The topbar texture carries ruler ticks along its top edge; using it
+	# for the small stat cards struck those ticks through the captions.
+	# Stat cards use the plain dark-stone plate instead.
+	var card_style := GAME_UI.plate_style("stone_dark")
+	card_style.content_margin_left = 12
+	card_style.content_margin_right = 12
+	card_style.content_margin_top = 5
+	card_style.content_margin_bottom = 5
+	panel.add_theme_stylebox_override("panel", card_style)
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 10)
 	panel.add_child(row)
@@ -1461,7 +1469,15 @@ func _turn_result_character_card(character_id: String) -> PanelContainer:
 	var character = model.get_entity("characters", character_id)
 	var panel := PanelContainer.new()
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	panel.add_theme_stylebox_override("panel", GAME_UI.card_style())
+	var card := GAME_UI.card_style()
+	# The card frame's drawn border is thick; the default content margins
+	# left the character name sitting on the frame line. Give the copy
+	# clear room inside the frame on every side.
+	card.content_margin_left = 58
+	card.content_margin_right = 58
+	card.content_margin_top = 40
+	card.content_margin_bottom = 30
+	panel.add_theme_stylebox_override("panel", card)
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 14)
 	panel.add_child(row)
@@ -1659,7 +1675,7 @@ func _show_map() -> void:
 		# Locked regions stay unselectable but show their unlock condition.
 		var marker := _button(String(stage.displayName) + "\n", func(id = stage_id2): _show_stage(id), stage_id2 == target_id)
 		GAME_UI.restyle_button_as_plate(marker, "red" if stage_id2 == target_id or is_final else "stone")
-		marker.add_theme_font_size_override("font_size", 15)
+		GAME_UI.set_button_font_size(marker, 15)
 		marker.disabled = not unlocked2
 		marker.tooltip_text = String(model.stage_guidance(stage_id2).get("detail", ""))
 		marker.anchor_left = float(pos2[0])
@@ -1689,20 +1705,26 @@ func _show_map() -> void:
 		if is_final and not _stage_done(stage_id2):
 			var remaining := _map_castle_remaining()
 			var goal_text := ("最終目標まで あと%d地域" % remaining) if remaining > 0 else "いよいよ最終目標"
+			# Sit the goal text on its own dark plate: as a bare label it
+			# was half-swallowed by the bright castle art and the red
+			# node plate above it.
+			var goal_plate := PanelContainer.new()
+			goal_plate.add_theme_stylebox_override("panel", _map_plate_style())
+			goal_plate.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			goal_plate.anchor_left = float(pos2[0])
+			goal_plate.anchor_top = float(pos2[1])
+			goal_plate.anchor_right = float(pos2[0])
+			goal_plate.anchor_bottom = float(pos2[1])
+			goal_plate.offset_left = -118
+			goal_plate.offset_top = 16
+			goal_plate.offset_right = 118
+			goal_plate.offset_bottom = 46
+			map.add_child(goal_plate)
 			var goal_label := _label(goal_text, 13, Color("fff3cf"))
 			goal_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-			goal_label.add_theme_color_override("font_outline_color", Color(0.08, 0.05, 0.02, 0.9))
-			goal_label.add_theme_constant_override("outline_size", 5)
+			goal_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 			goal_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
-			goal_label.anchor_left = float(pos2[0])
-			goal_label.anchor_top = float(pos2[1])
-			goal_label.anchor_right = float(pos2[0])
-			goal_label.anchor_bottom = float(pos2[1])
-			goal_label.offset_left = -110
-			goal_label.offset_top = 14
-			goal_label.offset_right = 110
-			goal_label.offset_bottom = 32
-			map.add_child(goal_label)
+			goal_plate.add_child(goal_label)
 	# Header strips: liberated count on the left, next unlock condition on the right.
 	var header_left := PanelContainer.new()
 	_anchor_control(header_left, 0.012, 0.018, 0.345, 0.10)
@@ -1758,7 +1780,7 @@ func _show_map() -> void:
 			label_text = "%s   /   未開放" % stage.displayName
 		var button := _button(label_text, func(id = stage_id): _show_stage(id), stage_id == target_id)
 		GAME_UI.restyle_button_as_plate(button, "red" if stage_id == target_id else ("brown" if unlocked else "stone_dim"))
-		button.add_theme_font_size_override("font_size", 12)
+		GAME_UI.set_button_font_size(button, 12)
 		button.tooltip_text = String(guidance.get("detail", ""))
 		button.disabled = not unlocked
 		button.custom_minimum_size.y = 0
@@ -1767,7 +1789,7 @@ func _show_map() -> void:
 		strip_row.add_child(button)
 	var back_button := _button("巣穴へ戻る", _show_base)
 	GAME_UI.restyle_button_as_plate(back_button, "stone_dark")
-	back_button.add_theme_font_size_override("font_size", 12)
+	GAME_UI.set_button_font_size(back_button, 12)
 	back_button.custom_minimum_size = Vector2(110, 0)
 	back_button.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	strip_row.add_child(back_button)

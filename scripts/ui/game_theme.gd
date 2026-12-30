@@ -7,6 +7,7 @@ const TEXT := Color("f0eadb")
 const MUTED := Color("b4b8a2")
 const ICONS = preload("res://scripts/ui/engraved_icons.gd")
 const FONT_BOLD: Font = preload("res://assets/fonts/ZenOldMincho-Bold.ttf")
+const FONT_REGULAR: Font = preload("res://assets/fonts/ZenOldMincho-Regular.ttf")
 const PANEL_TEXTURE: Texture2D = preload("res://assets/ui/nest_panel_texture.png")
 # Rock slab buttons (2026-12-30, rock texture pass): slabs with a strong
 # earth/rock mottle -- fractal patches, sedimentary strata, fine grain and
@@ -77,23 +78,22 @@ static func _stone_style(texture: Texture2D, state: String, ml: float, mr: float
 	return style
 
 static func button_frame(primary: bool, state: String = "normal") -> StyleBox:
+	# Unified design language (2026-12-30, user re-confirmation): every
+	# button in the game is a torn-edge plate -- dark red for primary
+	# actions, dark stone otherwise. The older rock-slab textures
+	# (btn_stone*) are retired; they read as leftover old buttons.
 	var key := str(primary) + state
 	if frames.has(key): return frames[key]
-	var texture := BTN_STONE_ACCENT if primary else BTN_STONE
-	var style := _stone_style(texture, state, 16, 16, 14, 14)
-	style.content_margin_left = 24
-	style.content_margin_right = 24
-	style.content_margin_top = 8
-	style.content_margin_bottom = 8
+	var style := plate_button_style("red" if primary else "stone_dark", state)
 	frames[key] = style
 	return style
 
 static func small_button_frame(state: String = "normal") -> StyleBox:
 	var key := "small" + state
 	if frames.has(key): return frames[key]
-	var style := _stone_style(BTN_STONE_SMALL, state, 14, 14, 10, 10)
-	style.content_margin_left = 16
-	style.content_margin_right = 16
+	var style := plate_button_style("stone_dark", state)
+	style.content_margin_left = 14
+	style.content_margin_right = 14
 	style.content_margin_top = 5
 	style.content_margin_bottom = 5
 	frames[key] = style
@@ -102,9 +102,13 @@ static func small_button_frame(state: String = "normal") -> StyleBox:
 static func icon_button_frame(state: String = "normal") -> StyleBox:
 	var key := "icon" + state
 	if frames.has(key): return frames[key]
-	# Square tile: stretch the whole texture (it is already square);
-	# nine-patch margins would distort the thin border line.
-	var style := _stone_style(BTN_STONE_ICON, state, 0, 0, 0, 0)
+	# Square torn plate stretched whole: the irregular silhouette is the
+	# design, so no nine-patch margins (they would slice the tears).
+	var style := plate_style("stone_dark")
+	match state:
+		"hover": style.modulate_color = Color(1.16, 1.13, 1.1)
+		"pressed": style.modulate_color = Color(0.74, 0.72, 0.72)
+		"disabled": style.modulate_color = Color(0.55, 0.53, 0.52)
 	style.content_margin_left = 10
 	style.content_margin_right = 10
 	style.content_margin_top = 10
@@ -262,6 +266,51 @@ static func plate_button_style(kind: String, state: String = "normal") -> StyleB
 	style.content_margin_bottom = 8
 	return style
 
+static func _text_width(text_value: String, font_size: int) -> float:
+	if text_value.is_empty(): return 0.0
+	return FONT_REGULAR.get_multiline_string_size(text_value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
+
+static func apply_text_fit(button: Button, base_size: int, min_size: int = 10) -> void:
+	# Guarantee the label fits: reserve enough minimum width for the full
+	# text at base size, then shrink the font (never below min_size) if a
+	# layout still gives the button less room. Fitting beats clipping.
+	button.set_meta("fit_base_size", base_size)
+	button.set_meta("fit_min_size", min_size)
+	refresh_button_text_fit(button)
+	if not button.has_meta("fit_connected"):
+		button.set_meta("fit_connected", true)
+		button.resized.connect(func(): _refit_button_text(button))
+
+static func refresh_button_text_fit(button: Button) -> void:
+	# Recompute the reserved width (call after changing a button's text).
+	var base_size := int(button.get_meta("fit_base_size", 16))
+	var content := 44.0
+	if button.icon != null: content += 36.0
+	var needed := _text_width(button.text, base_size) + content
+	if button.custom_minimum_size.x < needed:
+		button.custom_minimum_size.x = needed
+	_refit_button_text(button)
+
+static func _refit_button_text(button: Button) -> void:
+	if not is_instance_valid(button): return
+	var base_size := int(button.get_meta("fit_base_size", 16))
+	var min_size := int(button.get_meta("fit_min_size", 10))
+	var available := button.size.x - 44.0
+	if button.icon != null: available -= 36.0
+	if available <= 0.0: return
+	var size := base_size
+	while size > min_size and _text_width(button.text, size) > available:
+		size -= 1
+	button.add_theme_font_size_override("font_size", size)
+
+static func set_button_font_size(button: Button, font_size: int) -> void:
+	# Set a button's intended font size and make it the text-fit ceiling,
+	# so the fitter never grows it back past the caller's intent.
+	button.add_theme_font_size_override("font_size", font_size)
+	if button.has_meta("fit_base_size"):
+		button.set_meta("fit_base_size", font_size)
+		refresh_button_text_fit(button)
+
 static func restyle_button_as_plate(button: Button, kind: String) -> void:
 	button.add_theme_stylebox_override("normal", plate_button_style(kind))
 	button.add_theme_stylebox_override("hover", plate_button_style(kind, "hover"))
@@ -274,6 +323,8 @@ static func restyle_button_as_plate(button: Button, kind: String) -> void:
 	button.add_theme_color_override("font_disabled_color", Color("a79c8a"))
 	if button.custom_minimum_size.y < 46:
 		button.custom_minimum_size.y = 46
+	if not button.has_meta("fit_base_size"):
+		apply_text_fit(button, 16)
 
 static func title_panel_refstyle() -> StyleBoxTexture:
 	var style := plate_style("stone_dark")
@@ -327,7 +378,7 @@ static func button(copy: String, action: Callable, primary := false) -> Button:
 		result.expand_icon = true
 		result.add_theme_constant_override("icon_max_width", 25)
 		result.add_theme_constant_override("h_separation", 9)
-	result.custom_minimum_size.y = 44
+	result.custom_minimum_size.y = 46
 	result.add_theme_font_size_override("font_size", 16)
 	result.add_theme_color_override("font_color", BTN_TEXT)
 	result.add_theme_color_override("font_hover_color", BTN_TEXT)
@@ -338,14 +389,15 @@ static func button(copy: String, action: Callable, primary := false) -> Button:
 	result.add_theme_stylebox_override("pressed", button_frame(primary, "pressed"))
 	result.add_theme_stylebox_override("disabled", button_frame(primary, "disabled"))
 	result.add_theme_stylebox_override("focus", focus_style())
+	apply_text_fit(result, 16)
 	if action.is_valid(): result.pressed.connect(action)
 	return result
 
 static func small_button(copy: String, action: Callable) -> Button:
 	var result := Button.new()
 	result.text = copy
-	result.custom_minimum_size.y = 32
-	result.add_theme_font_size_override("font_size", 14)
+	result.custom_minimum_size.y = 36
+	result.add_theme_font_size_override("font_size", 13)
 	result.add_theme_color_override("font_color", BTN_TEXT)
 	result.add_theme_color_override("font_hover_color", BTN_TEXT)
 	result.add_theme_color_override("font_pressed_color", BTN_TEXT)
@@ -355,11 +407,12 @@ static func small_button(copy: String, action: Callable) -> Button:
 	result.add_theme_stylebox_override("pressed", small_button_frame("pressed"))
 	result.add_theme_stylebox_override("disabled", small_button_frame("disabled"))
 	result.add_theme_stylebox_override("focus", focus_style())
+	apply_text_fit(result, 13, 9)
 	if action.is_valid(): result.pressed.connect(action)
 	return result
 
 static func icon_button(icon_key: String, action: Callable, tooltip := "") -> Button:
-	# Square stone tile with a single engraved pictogram, as in the reference.
+	# Square torn plate with a single engraved pictogram, as in the reference.
 	var result := Button.new()
 	result.text = ""
 	result.tooltip_text = tooltip

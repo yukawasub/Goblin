@@ -1,53 +1,53 @@
 [gd_resource type="Theme" format=3]
 
-[ext_resource type="Texture2D" path="res://assets/ui/btn_stone.png" id="1_stone"]
+[ext_resource type="Texture2D" path="res://assets/ui/plate_stone_dark_wide.png" id="1_stone"]
 [ext_resource type="Texture2D" path="res://assets/ui/panel_dark.png" id="4_ttj4e"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_normal"]
-content_margin_left = 24.0
+content_margin_left = 20.0
 content_margin_top = 8.0
-content_margin_right = 24.0
+content_margin_right = 20.0
 content_margin_bottom = 8.0
 texture = ExtResource("1_stone")
-texture_margin_left = 16.0
-texture_margin_top = 14.0
-texture_margin_right = 16.0
-texture_margin_bottom = 14.0
+texture_margin_left = 90.0
+texture_margin_top = 56.0
+texture_margin_right = 90.0
+texture_margin_bottom = 56.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_hover"]
-content_margin_left = 24.0
+content_margin_left = 20.0
 content_margin_top = 8.0
-content_margin_right = 24.0
+content_margin_right = 20.0
 content_margin_bottom = 8.0
 texture = ExtResource("1_stone")
-texture_margin_left = 16.0
-texture_margin_top = 14.0
-texture_margin_right = 16.0
-texture_margin_bottom = 14.0
+texture_margin_left = 90.0
+texture_margin_top = 56.0
+texture_margin_right = 90.0
+texture_margin_bottom = 56.0
 modulate_color = Color(1.18, 1.14, 1.1, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_pressed"]
-content_margin_left = 24.0
+content_margin_left = 20.0
 content_margin_top = 8.0
-content_margin_right = 24.0
+content_margin_right = 20.0
 content_margin_bottom = 8.0
 texture = ExtResource("1_stone")
-texture_margin_left = 16.0
-texture_margin_top = 14.0
-texture_margin_right = 16.0
-texture_margin_bottom = 14.0
+texture_margin_left = 90.0
+texture_margin_top = 56.0
+texture_margin_right = 90.0
+texture_margin_bottom = 56.0
 modulate_color = Color(0.72, 0.7, 0.7, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_disabled"]
-content_margin_left = 24.0
+content_margin_left = 20.0
 content_margin_top = 8.0
-content_margin_right = 24.0
+content_margin_right = 20.0
 content_margin_bottom = 8.0
 texture = ExtResource("1_stone")
-texture_margin_left = 16.0
-texture_margin_top = 14.0
-texture_margin_right = 16.0
-texture_margin_bottom = 14.0
+texture_margin_left = 90.0
+texture_margin_top = 56.0
+texture_margin_right = 90.0
+texture_margin_bottom = 56.0
 modulate_color = Color(0.55, 0.53, 0.52, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_focus"]

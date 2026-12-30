@@ -204,6 +204,9 @@ func _toggle_history() -> void:
 
 func _update_auto() -> void:
 	auto_button.text = "自動 ON" if preferences.get("auto", false) else "自動 OFF"
+	# The label just changed width ("自動" -> "自動 OFF"); re-reserve room
+	# so the longer state never clips.
+	UI.refresh_button_text_fit(auto_button)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo:

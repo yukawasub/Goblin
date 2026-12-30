@@ -129,15 +129,18 @@ func _build_controls() -> void:
 	button.expand_icon = true
 	button.add_theme_constant_override("icon_max_width", 20)
 	button.tooltip_text = "音量を調整・消音"
-	var button_style := preload("res://scripts/ui/game_theme.gd").panel(Color("1a2019ee"))
-	button_style.content_margin_top = 3
-	button_style.content_margin_bottom = 3
-	button_style.content_margin_left = 8
-	button_style.content_margin_right = 8
-	button.add_theme_stylebox_override("normal", button_style)
+	# Same torn-plate button language as every other button in the game.
+	var theme_ui := preload("res://scripts/ui/game_theme.gd")
+	button.add_theme_stylebox_override("normal", theme_ui.plate_button_style("stone_dark"))
+	button.add_theme_stylebox_override("hover", theme_ui.plate_button_style("stone_dark", "hover"))
+	button.add_theme_stylebox_override("pressed", theme_ui.plate_button_style("stone_dark", "pressed"))
+	button.add_theme_stylebox_override("focus", theme_ui.focus_style())
+	button.add_theme_color_override("font_color", theme_ui.BTN_TEXT)
+	button.add_theme_color_override("font_hover_color", theme_ui.BTN_TEXT)
+	button.add_theme_color_override("font_pressed_color", theme_ui.BTN_TEXT)
 	button.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
-	button.position = Vector2(-108, 8)
-	button.size = Vector2(92, 30)
+	button.position = Vector2(-112, 8)
+	button.size = Vector2(100, 32)
 	screen.add_child(button)
 	panel = PanelContainer.new()
 	panel.add_theme_stylebox_override("panel", preload("res://scripts/ui/game_theme.gd").panel())
