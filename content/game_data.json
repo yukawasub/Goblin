@@ -1707,6 +1707,15 @@
       "width": 1024,
       "height": 640,
       "alt": "エルミナ・快楽値最大CG"
+    },
+    {
+      "id": "cg_assault_direct_village_girl_02",
+      "displayName": "リタ・無理矢理CG（直接版）",
+      "type": "event_cg",
+      "path": "assets/generated/cg/assault_direct_village_girl_02.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "リタ・無理矢理CG（直接版）"
     }
   ],
   "characters": [
@@ -12571,21 +12580,21 @@
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
           "text": "巣穴の奥の部屋。壁の向こうのあちこちから、低い呼吸音と爪の引っ掻く音が絶え間なく聞こえる。低い唸りと荒い呼吸が、あちこちで重なって響く。人語ではない。性欲に駆られたケダモノの息遣いが、肌を粟立たせた。爪が土壁を引っ掻く音が止んだ。その静けさが、リタには何より恐ろしかった。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         },
         {
           "id": "node_02",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "「ミナには、手を出さないで……！　私で、済ませて……！」逃げようとした瞬間、幾つもの腕に掴まれた。抗う力は容易く押し潰され、リタは土の上に引き倒された。息は浅く、途切れがちになった。リタは天井の闇を見つめ、時が過ぎるのを待つしかなかった。リタの悲鳴は、巣穴の土壁に吸い込まれて消えた。外の世界に、届くはずもなかった。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         },
         {
           "id": "node_03",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "押さえつけられた身体は、恐怖で強張るばかりだった。力任せの行為は容赦なく続き、一匹が離れても次が代わりに覆いかぶさる。リタの声は嗚咽に変わった。「近づかないで……！　妹だけは、連れて行かないで……！」抵抗を押し潰したまま、覆いかぶさる影が奥で熱を放った。リタは涙で滲む目で天井の闇を見つめるしかなかった。行為の頂点が過ぎても、リタの恐怖は頂点のままだった。",
-          "eventCgId": "cg_assault_village_girl_02",
+          "eventCgId": "cg_assault_direct_village_girl_02",
           "whiteFlash": true
         },
         {
@@ -12593,7 +12602,7 @@
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
           "text": "行為のあと、リタは長い間動けなかった。絶望は、恐怖の底に静かに沈殿していた。希望は、待つたびに小さくなった。それでも恐怖は、待つたびに新しくなった。希望は、また少し遠くなった。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         }
       ],
       "characterId": "village_girl_02",
@@ -12619,21 +12628,21 @@
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
           "text": "巣穴の奥の部屋。壁の向こうのあちこちから、低い呼吸音と爪の引っ掻く音が絶え間なく聞こえる。影たちは急がない。急ぐ必要がないことを、リタも本能で理解していた。獲物は逃げられない。抵抗など、最初から問題にされていなかった。影たちは音もなく距離を詰めた。気づいた時には、もう周囲に息遣いが聞こえるほど近くにいた。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         },
         {
           "id": "node_02",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "「いや……熱い……怖い、怖いはずなのに……」後ずさる背が壁にぶつかる。行き場を失ったリタを、幾つもの大きな手が容赦なく捕らえた。涙が頬を伝っても、影たちの動きは一切変わらなかった。感情のない暴力が、相手を代えてただ続いていく。身体を揺らされるたび、妹を守るために鍛えた確かな腕が無力に跳ねた。抵抗の形だけが残り、意味は失われていた。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         },
         {
           "id": "node_03",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "押さえつけられた身体は、恐怖で強張るばかりだった。力任せの行為は容赦なく続き、一匹が離れても次が代わりに覆いかぶさる。リタの声は嗚咽に変わった。「ミナ、泣いてないといいけど……」やがて奥の奥で、熱が乱暴に迸った。リタは声を失い、身体を大きく震わせた。一匹が果てても、押さえる手は緩まない。終わりは、まだ来なかった。熱が引くまでの間、リタの身体は小刻みに震え続けていた。",
-          "eventCgId": "cg_assault_village_girl_02",
+          "eventCgId": "cg_assault_direct_village_girl_02",
           "whiteFlash": true
         },
         {
@@ -12641,7 +12650,7 @@
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
           "text": "身体の余熱が引くまで、リタは震え続けていた。怖い。なのに身体が――その事実が、最も恐ろしかった。怖い、という言葉だけが心の形を保っていた。身体はもう、その言葉に付いてこなかった。心と身体の距離は、開いていくばかりだった。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         }
       ],
       "characterId": "village_girl_02",
@@ -12859,21 +12868,21 @@
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
           "text": "頭上に土の天井が低く迫る小部屋。外の光は、ここには届かなかった。大きな影が幾つも、部屋の入り口を塞ぐように立っていた。逃げ道は、その時点で消えていた。影たちは音もなく距離を詰めた。気づいた時には、もう周囲に息遣いが聞こえるほど近くにいた。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         },
         {
           "id": "node_02",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "「守るって、約束したのに……私、ここで何をしてるんだろう……」逃げ場のない部屋で、影たちはリタの下腹部に執着するように、幾つもの手を伸ばした。その意図への理解が、恐怖を底なしにした。逃げ場のない部屋で、リタの運命は一夜ごとに形を変えていく。恐怖は、腹の奥の熱と共にあった。リタは下腹部を庇うように身をよじった。その仕草さえ、影には何の意味も持たなかった。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         },
         {
           "id": "node_03",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "影たちの執着はリタの腹に向けられていた。行為の意味を理解するほどに、恐怖は深くなった。「やめて……！　声を上げますよ……！　誰か、誰か来て……！」奥の奥で放たれた熱が、リタの身体に残った。この夜の出来事が、やがて腹の中で形になっていく。リタは荒く息を吐き、内側に残った熱の感覚に怯えた。",
-          "eventCgId": "cg_assault_village_girl_02",
+          "eventCgId": "cg_assault_direct_village_girl_02",
           "whiteFlash": true
         },
         {
@@ -12881,7 +12890,7 @@
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
           "text": "行為のあと、リタは長い間動けなかった。絶望は、恐怖の底に静かに沈殿していた。助けを待つ心が、また少し削れた。リタはそれでも、遠い故郷の景色を思い浮かべようとした。希望は、また少し遠くなった。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         }
       ],
       "characterId": "village_girl_02",
@@ -12907,21 +12916,21 @@
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
           "text": "巣穴の奥の部屋。壁の向こうのあちこちから、低い呼吸音と爪の引っ掻く音が絶え間なく聞こえる。影たちの呼吸は荒くもなく、静かでもなかった。ただ規則正しく重なり合い、リタの恐怖を数えるように続いていた。足音は一つではなかった。幾つもの重い音が、ゆっくりと、しかし確実に近づいてきた。土を踏む音が、リタの鼓動と重なっていく。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         },
         {
           "id": "node_02",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "「ミナには、手を出さないで……！　私で、済ませて……！」孕ませるためだけに、影たちはリタを逃がさない。抵抗は数と力で封じられ、部屋の空気が重く沈んだ。逃げ場のない部屋で、リタの運命は一夜ごとに形を変えていく。恐怖は、腹の奥の熱と共にあった。リタは下腹部を庇うように身をよじった。その仕草さえ、影には何の意味も持たなかった。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         },
         {
           "id": "node_03",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "影たちの執着はリタの腹に向けられていた。行為の意味を理解するほどに、恐怖は深くなった。「いや……熱い……怖い、怖いはずなのに……」奥の奥で放たれた熱が、リタの身体に残った。この夜の出来事が、やがて腹の中で形になっていく。終わりの瞬間、リタの視界は恐怖で白く弾けた。",
-          "eventCgId": "cg_assault_village_girl_02",
+          "eventCgId": "cg_assault_direct_village_girl_02",
           "whiteFlash": true
         },
         {
@@ -12929,7 +12938,7 @@
           "speaker": "システム",
           "speakerImageId": "village_adult_02",
           "text": "行為が終わっても、身体の震えは別の震えのまま残った。リタは唇を噛み、恐怖に目を閉じた。リタは指先の震えを見つめた。恐怖の震えと、別の震えの区別が、もう付かなかった。身体の熱は、なかなか引かなかった。",
-          "eventCgId": "cg_assault_village_girl_02"
+          "eventCgId": "cg_assault_direct_village_girl_02"
         }
       ],
       "characterId": "village_girl_02",
