@@ -757,6 +757,231 @@
       "width": 2048,
       "height": 1152,
       "alt": "巣穴の祝宴と姫"
+    },
+    {
+      "id": "village_adult_02_frightened",
+      "displayName": "リタ・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/village_adult_02_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "リタ・怯え差分"
+    },
+    {
+      "id": "campaign_mage_apprentice_frightened",
+      "displayName": "ルルナ・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/mage_apprentice_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "ルルナ・怯え差分"
+    },
+    {
+      "id": "town_adult_frightened",
+      "displayName": "サラ・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/town_adult_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "サラ・怯え差分"
+    },
+    {
+      "id": "campaign_town_02_frightened",
+      "displayName": "ティア・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/town_02_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "ティア・怯え差分"
+    },
+    {
+      "id": "apprentice_adventurer_adult_frightened",
+      "displayName": "カノン・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/apprentice_adventurer_adult_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "カノン・怯え差分"
+    },
+    {
+      "id": "adventurer_adult_frightened",
+      "displayName": "レイラ・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/adventurer_adult_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "レイラ・怯え差分"
+    },
+    {
+      "id": "sister_adult_frightened",
+      "displayName": "セレス・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/sister_adult_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "セレス・怯え差分"
+    },
+    {
+      "id": "campaign_mage_frightened",
+      "displayName": "エルミナ・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/mage_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "エルミナ・怯え差分"
+    },
+    {
+      "id": "campaign_knight_frightened",
+      "displayName": "アーディス・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/knight_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "アーディス・怯え差分"
+    },
+    {
+      "id": "campaign_maid_frightened",
+      "displayName": "メイファ・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/maid_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "メイファ・怯え差分"
+    },
+    {
+      "id": "campaign_thief_frightened",
+      "displayName": "シルヴィ・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/thief_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "シルヴィ・怯え差分"
+    },
+    {
+      "id": "campaign_princess_frightened",
+      "displayName": "リーリア・怯え差分",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/princess_frightened.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "リーリア・怯え差分"
+    },
+    {
+      "id": "birth_village_girl_01",
+      "displayName": "ミナ・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_village_girl_01.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "ミナ・出産シーンCG"
+    },
+    {
+      "id": "birth_village_girl_02",
+      "displayName": "リタ・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_village_girl_02.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "リタ・出産シーンCG"
+    },
+    {
+      "id": "birth_mage_apprentice",
+      "displayName": "ルルナ・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_mage_apprentice.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "ルルナ・出産シーンCG"
+    },
+    {
+      "id": "birth_town_girl_01",
+      "displayName": "サラ・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_town_girl_01.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "サラ・出産シーンCG"
+    },
+    {
+      "id": "birth_town_girl_02",
+      "displayName": "ティア・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_town_girl_02.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "ティア・出産シーンCG"
+    },
+    {
+      "id": "birth_adventurer_apprentice",
+      "displayName": "カノン・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_adventurer_apprentice.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "カノン・出産シーンCG"
+    },
+    {
+      "id": "birth_swordswoman",
+      "displayName": "レイラ・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_swordswoman.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "レイラ・出産シーンCG"
+    },
+    {
+      "id": "birth_sister",
+      "displayName": "セレス・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_sister.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "セレス・出産シーンCG"
+    },
+    {
+      "id": "birth_mage",
+      "displayName": "エルミナ・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_mage.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "エルミナ・出産シーンCG"
+    },
+    {
+      "id": "birth_knight",
+      "displayName": "アーディス・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_knight.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "アーディス・出産シーンCG"
+    },
+    {
+      "id": "birth_maid",
+      "displayName": "メイファ・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_maid.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "メイファ・出産シーンCG"
+    },
+    {
+      "id": "birth_thief",
+      "displayName": "シルヴィ・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_thief.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "シルヴィ・出産シーンCG"
+    },
+    {
+      "id": "birth_princess",
+      "displayName": "リーリア・出産シーンCG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/birth_princess.png",
+      "width": 2048,
+      "height": 1152,
+      "alt": "リーリア・出産シーンCG"
     }
   ],
   "characters": [
@@ -1161,7 +1386,7 @@
       "characterType": "recruitable_character",
       "imageId": "village_adult_02",
       "battleImageId": "village_adult_02",
-      "damagedBattleImageId": "village_adult_02",
+      "damagedBattleImageId": "village_adult_02_frightened",
       "cutinImageId": "village_adult_02",
       "level": 2,
       "stats": {
@@ -1556,7 +1781,7 @@
       "characterType": "recruitable_character",
       "imageId": "campaign_mage_apprentice",
       "battleImageId": "campaign_mage_apprentice",
-      "damagedBattleImageId": "campaign_mage_apprentice",
+      "damagedBattleImageId": "campaign_mage_apprentice_frightened",
       "cutinImageId": "campaign_mage_apprentice",
       "level": 3,
       "stats": {
@@ -1975,7 +2200,7 @@
       "characterType": "recruitable_character",
       "imageId": "town_adult",
       "battleImageId": "town_adult",
-      "damagedBattleImageId": "town_adult",
+      "damagedBattleImageId": "town_adult_frightened",
       "cutinImageId": "town_adult",
       "level": 4,
       "stats": {
@@ -2388,7 +2613,7 @@
       "characterType": "recruitable_character",
       "imageId": "campaign_town_02",
       "battleImageId": "campaign_town_02",
-      "damagedBattleImageId": "campaign_town_02",
+      "damagedBattleImageId": "campaign_town_02_frightened",
       "cutinImageId": "campaign_town_02",
       "level": 5,
       "stats": {
@@ -2783,7 +3008,7 @@
       "characterType": "recruitable_character",
       "imageId": "apprentice_adventurer_adult",
       "battleImageId": "apprentice_adventurer_adult",
-      "damagedBattleImageId": "apprentice_adventurer_adult",
+      "damagedBattleImageId": "apprentice_adventurer_adult_frightened",
       "cutinImageId": "apprentice_adventurer_adult",
       "level": 6,
       "stats": {
@@ -3196,7 +3421,7 @@
       "characterType": "recruitable_character",
       "imageId": "adventurer_adult",
       "battleImageId": "adventurer_adult",
-      "damagedBattleImageId": "adventurer_adult",
+      "damagedBattleImageId": "adventurer_adult_frightened",
       "cutinImageId": "adventurer_adult",
       "level": 7,
       "stats": {
@@ -3609,7 +3834,7 @@
       "characterType": "recruitable_character",
       "imageId": "sister_adult",
       "battleImageId": "sister_adult",
-      "damagedBattleImageId": "sister_adult",
+      "damagedBattleImageId": "sister_adult_frightened",
       "cutinImageId": "sister_adult",
       "level": 8,
       "stats": {
@@ -4022,7 +4247,7 @@
       "characterType": "recruitable_character",
       "imageId": "campaign_mage",
       "battleImageId": "campaign_mage",
-      "damagedBattleImageId": "campaign_mage",
+      "damagedBattleImageId": "campaign_mage_frightened",
       "cutinImageId": "campaign_mage",
       "level": 9,
       "stats": {
@@ -4441,7 +4666,7 @@
       "characterType": "recruitable_character",
       "imageId": "campaign_knight",
       "battleImageId": "campaign_knight",
-      "damagedBattleImageId": "campaign_knight",
+      "damagedBattleImageId": "campaign_knight_frightened",
       "cutinImageId": "campaign_knight",
       "level": 10,
       "stats": {
@@ -4854,7 +5079,7 @@
       "characterType": "recruitable_character",
       "imageId": "campaign_maid",
       "battleImageId": "campaign_maid",
-      "damagedBattleImageId": "campaign_maid",
+      "damagedBattleImageId": "campaign_maid_frightened",
       "cutinImageId": "campaign_maid",
       "level": 11,
       "stats": {
@@ -5267,7 +5492,7 @@
       "characterType": "recruitable_character",
       "imageId": "campaign_thief",
       "battleImageId": "campaign_thief",
-      "damagedBattleImageId": "campaign_thief",
+      "damagedBattleImageId": "campaign_thief_frightened",
       "cutinImageId": "campaign_thief",
       "level": 12,
       "stats": {
@@ -5680,7 +5905,7 @@
       "characterType": "recruitable_character",
       "imageId": "campaign_princess",
       "battleImageId": "campaign_princess",
-      "damagedBattleImageId": "campaign_princess",
+      "damagedBattleImageId": "campaign_princess_frightened",
       "cutinImageId": "campaign_princess",
       "level": 13,
       "stats": {
@@ -6333,7 +6558,7 @@
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
           "text": "陣痛から一夜。ミナは震える手で生まれたばかりの子ゴブリンたちをそっと抱き寄せた。「……私の子。巣穴のみんな、見て。家族が、増えたよ」",
-          "eventCgId": "village_adult_frightened"
+          "eventCgId": "birth_village_girl_01"
         }
       ],
       "characterId": "village_girl_01",
@@ -6595,7 +6820,7 @@
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
           "text": "静かな陣痛の末、リタは生まれた子ゴブリンたちを一人ずつ数え、毛布をかけ直した。「全員、無事ね。……巣穴の家族が増えました」",
-          "eventCgId": "village_adult_02"
+          "eventCgId": "birth_village_girl_02"
         }
       ],
       "characterId": "village_girl_02",
@@ -6857,7 +7082,7 @@
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
           "text": "激しい陣痛を歯を食いしばって耐え抜き、カノンは子ゴブリンたちの産声に拳を握った。「産んだぞ……！　あたしの子、声からして元気だ」",
-          "eventCgId": "apprentice_adventurer_adult"
+          "eventCgId": "birth_adventurer_apprentice"
         }
       ],
       "characterId": "adventurer_apprentice",
@@ -7119,7 +7344,7 @@
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
           "text": "宝玉の光に照らされ、ルルナは生まれた子ゴブリンたちを見て目を丸くした。「わあ……あたしの子、魔力の色があたしと似てる！」",
-          "eventCgId": "campaign_mage_apprentice"
+          "eventCgId": "birth_mage_apprentice"
         }
       ],
       "characterId": "mage_apprentice",
@@ -7381,7 +7606,7 @@
           "speaker": "サラ",
           "speakerImageId": "town_adult",
           "text": "薬草の香りに包まれた部屋で、サラは静かに子ゴブリンたちを産み落とした。「全員、呼吸は安定。……私の子たち、よく頑張ったわね」",
-          "eventCgId": "town_adult"
+          "eventCgId": "birth_town_girl_01"
         }
       ],
       "characterId": "town_girl_01",
@@ -7643,7 +7868,7 @@
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
           "text": "ティアは汗だくのまま、生まれた子ゴブリンたちに小さな布をかけてやった。「第一声、元気すぎ。……あたしに似たのかもね」",
-          "eventCgId": "campaign_town_02"
+          "eventCgId": "birth_town_girl_02"
         }
       ],
       "characterId": "town_girl_02",
@@ -7905,7 +8130,7 @@
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
           "text": "レイラは一言も弱音を吐かず、子ゴブリンたちを産み終えた。「……全員、無事か。ならばいい。それが一番だ」",
-          "eventCgId": "adventurer_adult"
+          "eventCgId": "birth_swordswoman"
         }
       ],
       "characterId": "swordswoman",
@@ -8167,7 +8392,7 @@
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
           "text": "大杖の宝玉が淡く光る中、エルミナは子ゴブリンたちを産み終えた。「ふふ、全員魔力の巡りが良い。……有望な子たちだわ」",
-          "eventCgId": "campaign_mage"
+          "eventCgId": "birth_mage"
         }
       ],
       "characterId": "mage",
@@ -8429,7 +8654,7 @@
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
           "text": "祈りの言葉を繰り返しながら、セレスは子ゴブリンたちを産んだ。「ようこそ、この世界へ。……神様、見守っていてください」",
-          "eventCgId": "sister_adult"
+          "eventCgId": "birth_sister"
         }
       ],
       "characterId": "sister",
@@ -8691,7 +8916,7 @@
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
           "text": "シルヴィは音もなく陣痛をやり過ごし、子ゴブリンたちの小さな足音に笑った。「この子たち、足音が小さい。隠密の素質ありだね」",
-          "eventCgId": "campaign_thief"
+          "eventCgId": "birth_thief"
         }
       ],
       "characterId": "thief",
@@ -8953,7 +9178,7 @@
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
           "text": "メイファは段取り通りに用意された部屋で、静かに子ゴブリンたちを産んだ。「全員、無事です。……予定より少し早かったのは、ご愛嬌ですね」",
-          "eventCgId": "campaign_maid"
+          "eventCgId": "birth_maid"
         }
       ],
       "characterId": "maid",
@@ -9215,7 +9440,7 @@
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
           "text": "アーディスは騎士の矜持そのままに陣痛に耐え、子ゴブリンたちを産んだ。「全員無事だな。……よし、私の子たち。よく生まれてきた」",
-          "eventCgId": "campaign_knight"
+          "eventCgId": "birth_knight"
         }
       ],
       "characterId": "knight",
@@ -9477,7 +9702,7 @@
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
           "text": "王女は気丈に陣痛に耐え、子ゴブリンたちを産み落とした。「ようこそ。……あなたたちは、わたくしの子。そして新しい国の民です」",
-          "eventCgId": "campaign_princess"
+          "eventCgId": "birth_princess"
         }
       ],
       "characterId": "princess",

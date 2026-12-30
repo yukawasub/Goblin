@@ -14,21 +14,36 @@
 
 生成元（webp）は `assets/generated/new_art/` に保持。いずれも参照検証済み（Godot import + self-test PASS）。
 
-## 未完了（次のバッチで生成）
+## 完了（2026-12-30、バッチ2）
 
-立ち絵 10キャラ（各1枚、白背景・全身・1024x1536、上記画風骨子＋キャラシートの見た目で生成）:
+立ち絵 10キャラ（全て目視合格、再生成0回）:
 
-1. サラ（town_girl_01）→ `assets/generated/characters/town_adult.png`：茶ウェーブヘア、緑のロングコートドレス、本と肩掛け鞄
-2. ティア（town_girl_02）→ `assets/generated/characters/campaign/town_02.png`：黒ショートボブ、青緑と白のオフショルダードレス
-3. カノン（adventurer_apprentice）→ `assets/generated/characters/apprentice_adventurer_adult.png`：赤毛ショート、革の冒険者服とブーツ
-4. レイラ（swordswoman）→ `assets/generated/characters/adventurer_adult.png`：紺ロングポニーテール、青と銀の軽鎧、長剣
-5. セレス（sister）→ `assets/generated/characters/sister_adult.png`：銀髪、紺の修道服とベール、金の刺繍
-6. エルミナ（mage）→ `assets/generated/characters/campaign/mage.png`：水色ロングウェーブ、紺と白の高位ローブ、大杖
-7. アーディス（knight）→ `assets/generated/characters/campaign/knight.png`：赤毛編み髪、緑と金のタバードに銀の鎧、大剣
-8. メイファ（maid）→ `assets/generated/characters/campaign/maid.png`：焦げ茶お団子ヘア、黒白メイド服、鍵束
-9. シルヴィ（thief）→ `assets/generated/characters/campaign/thief.png`：明るい茶ショート、深緑スカーフと軽装の近衛装束、短剣
-10. リーリア（princess）→ `assets/generated/characters/campaign/princess.png`：金ロングウェーブ、水色と白のドレス、小さな王冠
+| キャラ | 配置先 |
+|---|---|
+| サラ（town_girl_01） | `assets/generated/characters/town_adult.png` |
+| ティア（town_girl_02） | `assets/generated/characters/campaign/town_02.png` |
+| カノン（adventurer_apprentice） | `assets/generated/characters/apprentice_adventurer_adult.png` |
+| レイラ（swordswoman） | `assets/generated/characters/adventurer_adult.png` |
+| セレス（sister） | `assets/generated/characters/sister_adult.png` |
+| エルミナ（mage） | `assets/generated/characters/campaign/mage.png` |
+| アーディス（knight） | `assets/generated/characters/campaign/knight.png` |
+| メイファ（maid） | `assets/generated/characters/campaign/maid.png` |
+| シルヴィ（thief） | `assets/generated/characters/campaign/thief.png` |
+| リーリア（princess） | `assets/generated/characters/campaign/princess.png` |
 
-差分（立ち絵の画風確定後）:
+怯え差分 13人分（1024x1536、性格で書き分け、各キャラの `damagedBattleImageId` へ接続済み）:
+- ミナは既存 `village_adult_frightened.png` が充当。
+- 新規12点: `village_adult_02_frightened` / `campaign/mage_apprentice_frightened` / `town_adult_frightened` / `campaign/town_02_frightened` / `apprentice_adventurer_adult_frightened` / `adventurer_adult_frightened` / `sister_adult_frightened` / `campaign/mage_frightened` / `campaign/knight_frightened` / `campaign/maid_frightened` / `campaign/thief_frightened` / `campaign/princess_frightened`（各 .png、characters/ 配下の同名パス）
+- リーリアのみ怯えが弱く1回再生成。軽微な注記: メイファは鍵束の傍で手を握る形、シルヴィの短剣は通常の握り、レイラの怯えは目元中心で控えめ、サラの膝の震えは弱め。
+
+出産シーンCG 13人分（2048x1152、`assets/generated/cg/birth_<character_id>.png`、出産イベント `hara_max_<charId>` の eventCgId へ接続済み）:
+- 全13キャラ分を生成し目視合格。アーディスのみ「寝台の木枠を握る」指定が初回未達で1回再生成。
+- 内容枠: 巣穴の寝台で腹部を抱える苦悶・汗・毛布/木枠を握る手。流血・ゴア・露骨描写・ゴブリン混入なし。衣装は白い寝間着＋毛布。
+- 軽微な注記: 背景の土壁にやや質感のある塗りが残る（キャラ本体は画風条件を満たす）。
+
+検証: `docs/verification/art-batch2-2026-12-30.md`（import OK / self-test PASS / full-progression PASS）。
+
+## 未完了（残作業）
+
 - ミナの被ダメージ絵 `village_adult_damaged.png`、カットイン `village_adult_cutin.png` は旧画風のまま。新画風で作り直す。
 - ゴブリンの特殊ユニット（結界破り/開錠）は現在も `goblin_warrior` 共用。新デザインをベースに色・装飾違いのバリエーションを作るかは要判断。
