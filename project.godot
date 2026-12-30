@@ -8,6 +8,11 @@ config_version=5
 config/name="Goblin Dominion Prototype"
 run/main_scene="res://scenes/main.tscn"
 
+[gui]
+
+theme/custom_font="res://assets/fonts/ZenOldMincho-Regular.ttf"
+theme/custom_font_size=16
+
 [display]
 
 window/size/viewport_width=1280

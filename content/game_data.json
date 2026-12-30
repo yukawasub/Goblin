@@ -181,9 +181,9 @@
       "guide": "成人女性を捕獲して巣穴の部屋へ配置し、個別イベントで孕値を上げる。孕値100で妊娠し、ターン経過で出産イベントが発生。出産でゴブリンがキャラごとの産出数だけ増える。出産後は回復期間（2〜4ターン）孕値が上がらず、回復後に再び蓄積できる。"
     },
     "endings": {
-      "prosperityGoblinCount": 45,
+      "prosperityGoblinCount": 60,
       "dominationTotalChildrenRatio": 0.5,
-      "turnLimit": 90
+      "turnLimit": 120
     }
   },
   "assets": [
@@ -10676,202 +10676,6 @@
       ]
     },
     {
-      "id": "event_tutorial_defeat",
-      "displayName": "戦闘チュートリアル・敗北",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "アーディス",
-          "speakerImageId": "campaign_knight",
-          "text": "「ゴブリン風情が、よくぞここまで……。だが、王国の剣はこんなところで折れはしない！」",
-          "eventCgId": "event_cg_tutorial_knight"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "event_cg_tutorial_knight",
-          "text": "騎士アーディスの反撃に、部隊は壊滅寸前まで追い込まれた。――だが、生き延びた。この敗北を、糧にしよう。",
-          "eventCgId": "event_cg_tutorial_knight"
-        }
-      ]
-    },
-    {
-      "id": "event_village_found",
-      "displayName": "敗走中の遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "village_outskirts",
-          "text": "敗走の途中、煙の立つ小さな村を見つけた。畑仕事をする村娘たちの姿が見える。",
-          "eventCgId": "village_outskirts"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "village_adult_frightened",
-          "text": "一人の村娘と目が合った。――彼女が、最初の仲間になる。",
-          "eventCgId": "village_adult_frightened"
-        }
-      ]
-    },
-    {
-      "id": "event_village_captured",
-      "displayName": "ミナの加入",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "ミナ",
-          "speakerImageId": "village_adult_frightened",
-          "text": "「わ、私はミナ……。村の畑を守りたかっただけなのに……」",
-          "eventCgId": "village_adult_frightened"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "goblin_hideout_dark",
-          "text": "村娘ミナを巣穴へ迎えた。怯える彼女に、まずは食事と寝床を用意しよう。ここから勢力が育っていく。",
-          "eventCgId": "goblin_hideout_dark"
-        }
-      ]
-    },
-    {
-      "id": "event_turn_tutorial",
-      "displayName": "ターン制チュートリアル",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "growth_0",
-          "speaker": "案内",
-          "text": "部隊の強さはゴブリンの数で決まる。１体につきHP５・攻撃力２。まず３体で始めよう。",
-          "eventCgId": "event_cg_01"
-        },
-        {
-          "id": "growth_1",
-          "speaker": "案内",
-          "text": "巣穴でキャラクターイベントを進めると孕値が増える。100で妊娠し、ターンを終了すると出産イベントが進む。",
-          "eventCgId": "event_cg_01"
-        },
-        {
-          "id": "growth_2",
-          "speaker": "案内",
-          "text": "ターン終了後の出産イベントを最後まで確認すると、生まれた分だけゴブリンが増える。孕値100にしただけでは、まだ部隊は増えない。",
-          "eventCgId": "event_cg_01"
-        },
-        {
-          "id": "growth_3",
-          "speaker": "案内",
-          "text": "街の魔法使い見習いから結界破り、魔術師から開錠の特殊能力を得る。能力を持つゴブリンは次の地域を開く鍵になる。",
-          "eventCgId": "event_cg_01"
-        },
-        {
-          "id": "growth_4",
-          "speaker": "案内",
-          "text": "相手ごとに推奨兵力が違う。強攻撃には守備、立て直し中には集中。兵力を守るほど少ない数でも勝てる。",
-          "eventCgId": "event_cg_01"
-        },
-        {
-          "id": "growth_5",
-          "speaker": "案内",
-          "text": "通常戦で敗北するとゴブリンを２体失い巣穴に戻る。残っている仲間のイベントで育て直して再挑戦できる。０体になるとゲームオーバー。",
-          "eventCgId": "event_cg_01"
-        },
-        {
-          "id": "growth_6",
-          "speaker": "案内",
-          "text": "最初の騎士はHP80・攻撃25。後で再会した時も同じ強さだ。部隊を育て、あの騎士を乗り越えよう。",
-          "eventCgId": "event_cg_01"
-        }
-      ]
-    },
-    {
-      "id": "event_rumor_tavern",
-      "displayName": "ベルの噂",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "npc_rumor_scene",
-          "text": "街の酒場では、看板娘ベルの集める噂が飛び交っているという。",
-          "eventCgId": "npc_rumor_scene"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "npc_rumor_scene",
-          "text": "「騎士団の巡回が減っている」「城の鍵はメイドが管理している」――噂は、攻略の糸口になる。",
-          "eventCgId": "npc_rumor_scene"
-        }
-      ]
-    },
-    {
-      "id": "event_dispatch_found_town",
-      "displayName": "派遣報告・街発見",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "world_map_human_kingdom",
-          "text": "部下が新しい街を見つけた。栄えた街が開放された。",
-          "eventCgId": "world_map_human_kingdom"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "world_map_human_kingdom",
-          "text": "街には薬草店と仕立て屋、そして魔法使い見習いの噂がある。",
-          "eventCgId": "world_map_human_kingdom"
-        }
-      ]
-    },
-    {
-      "id": "event_dispatch_found_mansion",
-      "displayName": "派遣報告・屋敷発見",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "world_map_human_kingdom",
-          "text": "部下が貴族の屋敷を見つけた。屋敷周辺の街道が開放された。",
-          "eventCgId": "world_map_human_kingdom"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "world_map_human_kingdom",
-          "text": "街道には冒険者たちの姿。油断はできない。",
-          "eventCgId": "world_map_human_kingdom"
-        }
-      ]
-    },
-    {
-      "id": "event_dispatch_found_dungeon",
-      "displayName": "派遣報告・ダンジョン発見",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "world_map_human_kingdom",
-          "text": "部下がダンジョンを見つけた。剣士の砦への道が開かれた。",
-          "eventCgId": "world_map_human_kingdom"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "world_map_human_kingdom",
-          "text": "砦には流れの剣士がいるという。十分に部隊を育ててから挑もう。",
-          "eventCgId": "world_map_human_kingdom"
-        }
-      ]
-    },
-    {
       "id": "event_ending",
       "displayName": "制覇エンディング",
       "type": "scenario",
@@ -10924,314 +10728,6 @@
           "speakerImageId": "goblin_hideout_dark",
           "text": "恐怖から始まった関係は、支配と服従を経て、巣穴という形の国になった。全員孕値MAX――支配の証が、ここに刻まれた。",
           "eventCgId": "goblin_hideout_dark"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_village_03",
-      "displayName": "ノノと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "ノノ",
-          "speakerImageId": "campaign_village_03",
-          "text": "「きゃっ……！　ゴブリン！？　ミナの言ってた通りだ……逃げなきゃ！」",
-          "eventCgId": "campaign_village_03"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "village_outskirts",
-          "text": "村の娘ノノと遭遇した。戦闘が始まる。",
-          "eventCgId": "village_outskirts"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "village_outskirts",
-          "text": "「ミナの言ってた通りだ……逃げなきゃ！」――だが、巣穴の包囲は既に閉じていた。村の娘は皆、同じ運命を辿る。",
-          "eventCgId": "village_outskirts"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_town_02",
-      "displayName": "ティアと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "ティア",
-          "speakerImageId": "campaign_town_02",
-          "text": "「ちょっと、こっち見てたでしょ？　……ふふ、仕方ないなぁ。あたしが可愛いのが悪いんだよね！」",
-          "eventCgId": "campaign_town_02"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "town_adult",
-          "text": "仕立て屋の看板娘ティアと遭遇した。戦闘が始まる。",
-          "eventCgId": "town_adult"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "town_adult",
-          "text": "「ちょっと、こっち見てたでしょ？」――その余裕が消える日は近い。巣穴の王は、看板娘の値踏みを始めていた。",
-          "eventCgId": "town_adult"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_tavern",
-      "displayName": "ベルと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "ベル",
-          "speakerImageId": "campaign_tavern_hostess",
-          "text": "「あら、珍しいお客さん。……噂話なら一杯おごってね？」",
-          "eventCgId": "campaign_tavern_hostess"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "npc_rumor_scene",
-          "text": "酒場の看板娘ベルと遭遇した。",
-          "eventCgId": "npc_rumor_scene"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "npc_rumor_scene",
-          "text": "「噂話なら一杯おごってね？」――酒場の噂は巣穴まで届く。情報を持つ女は、巣穴にとって上客であり、上物だった。",
-          "eventCgId": "npc_rumor_scene"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_swordswoman",
-      "displayName": "剣士と再戦",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "レイラ",
-          "speakerImageId": "adventurer_adult",
-          "text": "「……また会ったな。……今度は、手加減しない」",
-          "eventCgId": "adventurer_adult"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "adventurer_adult",
-          "text": "剣士レイラと再戦の時が来た。戦闘が始まる。",
-          "eventCgId": "adventurer_adult"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "adventurer_adult",
-          "text": "「……今度は、手加減しない」――だが王もまた、本気の剣士をこそ巣穴に欲していた。強い女ほど、屈服の値打ちがある。",
-          "eventCgId": "adventurer_adult"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_maid",
-      "displayName": "メイドと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "メイファ",
-          "speakerImageId": "campaign_maid",
-          "text": "「あら、巣穴の方がこんな所まで。……城の用事でなければ、通すわけには参りません」",
-          "eventCgId": "campaign_maid"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "campaign_maid",
-          "text": "城のメイド、メイファと遭遇した。戦闘が始まる。",
-          "eventCgId": "campaign_maid"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "campaign_maid",
-          "text": "「通すわけには参りません」――鍵を持つ女は、城への扉そのものだ。王の目は、既にその腹と鍵束を測っていた。",
-          "eventCgId": "campaign_maid"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_mage_apprentice",
-      "displayName": "ルルナと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "ルルナ",
-          "speakerImageId": "campaign_mage_apprentice",
-          "text": "「あっ、ゴブリンさん！　あたしの結界実験の、ちょうどいい観察対象……じゃなくて！　ええと、戦うんだよね！」",
-          "eventCgId": "campaign_mage_apprentice"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "campaign_mage_apprentice",
-          "text": "魔法使い見習いルルナと遭遇した。戦闘が始まる。",
-          "eventCgId": "campaign_mage_apprentice"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "campaign_mage_apprentice",
-          "text": "「戦うんだよね！」――好奇心の強い獲物ほど、檻の中でよく育つ。王は結界の鍵となる腹に、静かに目を付けた。",
-          "eventCgId": "campaign_mage_apprentice"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_thief",
-      "displayName": "シーフと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "シルヴィ",
-          "speakerImageId": "campaign_thief",
-          "text": "「おっと、見つかっちゃった。……姫様の近衛が、こんな所で何をしてるかって？　秘密だよ」",
-          "eventCgId": "campaign_thief"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "近衛騎士シルヴィと遭遇した。戦闘が始まる。",
-          "eventCgId": "campaign_thief"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "campaign_thief",
-          "text": "「秘密だよ」――斥候の秘密も、逃げ道も、巣穴の王の前では長くは持たない。捕らえる日は、静かに近づいていた。",
-          "eventCgId": "campaign_thief"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_mage",
-      "displayName": "魔法使いと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "エルミナ",
-          "speakerImageId": "campaign_mage",
-          "text": "「ふふ、面白いところに来たわね。……私の知識が欲しいのなら、それなりの覚悟を見せてちょうだい」",
-          "eventCgId": "campaign_mage"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "campaign_mage",
-          "text": "魔術師エルミナと遭遇した。戦闘が始まる。",
-          "eventCgId": "campaign_mage"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "campaign_mage",
-          "text": "「覚悟を見せてちょうだい」――知識を持つ女は、知識ごと巣穴のものになる。王はその腹が産む鍵に、値段を付け終えていた。",
-          "eventCgId": "campaign_mage"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_sister",
-      "displayName": "シスターと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "セレス",
-          "speakerImageId": "sister_adult",
-          "text": "「あら……ゴブリンの方々。礼拝堂にご用でしょうか。……祈りの場で剣は抜きたくありませんが」",
-          "eventCgId": "sister_adult"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "sister_adult",
-          "text": "シスター、セレスと遭遇した。戦闘が始まる。",
-          "eventCgId": "sister_adult"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "sister_adult",
-          "text": "「祈りの場で剣は抜きたくありませんが」――祈りの女の腹に宿る祝福を、巣穴が目をつけないはずがなかった。",
-          "eventCgId": "sister_adult"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_knight",
-      "displayName": "騎士と遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "アーディス",
-          "speakerImageId": "campaign_knight",
-          "text": "「また相まみえたな、ゴブリン。……今度こそ、王国の剣の真価を見せよう！」",
-          "eventCgId": "campaign_knight"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "campaign_knight",
-          "text": "騎士アーディスと遭遇した。戦闘が始まる。",
-          "eventCgId": "campaign_knight"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "campaign_knight",
-          "text": "「王国の剣の真価を見せよう！」――騎士の誇りが折れる音を、王は楽しみにしていた。強い女の屈服ほど、支配を深めるものはない。",
-          "eventCgId": "campaign_knight"
-        }
-      ]
-    },
-    {
-      "id": "event_encounter_princess",
-      "displayName": "リーリアと遭遇",
-      "type": "scenario",
-      "nodes": [
-        {
-          "id": "node_01",
-          "speaker": "リーリア",
-          "speakerImageId": "campaign_princess",
-          "text": "「わたくしは逃げません。この国の行く末を、自分の目で見届けます」",
-          "eventCgId": "campaign_princess"
-        },
-        {
-          "id": "node_02",
-          "speaker": "システム",
-          "speakerImageId": "campaign_princess",
-          "text": "第一王女リーリアと対峙した。最終決戦が始まる。",
-          "eventCgId": "campaign_princess"
-        },
-        {
-          "id": "node_03",
-          "speaker": "システム",
-          "speakerImageId": "campaign_princess",
-          "text": "「わたくしは逃げません」――その誇りこそが、王女を巣穴の最高の獲物にしていた。国の未来は、その腹に懸かる。",
-          "eventCgId": "campaign_princess"
         }
       ]
     },
@@ -17174,7 +16670,11 @@
         "food": 6
       },
       "clearProgress": 2,
-      "advanceLocks": []
+      "advanceLocks": [],
+      "mapPosition": [
+        0.12,
+        0.78
+      ]
     },
     {
       "id": "stage_thriving_town",
@@ -17207,6 +16707,10 @@
           },
           "message": "街の魔法使い見習いとの出会いを完了してから先へ進めます。"
         }
+      ],
+      "mapPosition": [
+        0.27,
+        0.6
       ]
     },
     {
@@ -17231,7 +16735,11 @@
         "food": 6
       },
       "clearProgress": 2,
-      "advanceLocks": []
+      "advanceLocks": [],
+      "mapPosition": [
+        0.41,
+        0.71
+      ]
     },
     {
       "id": "stage_dungeon",
@@ -17263,7 +16771,11 @@
         "food": 6
       },
       "clearProgress": 2,
-      "advanceLocks": []
+      "advanceLocks": [],
+      "mapPosition": [
+        0.53,
+        0.47
+      ]
     },
     {
       "id": "stage_chapel",
@@ -17296,6 +16808,10 @@
           },
           "message": "シスターとの出会いを完了してから先へ進めます。"
         }
+      ],
+      "mapPosition": [
+        0.64,
+        0.6
       ]
     },
     {
@@ -17328,7 +16844,11 @@
         "food": 6
       },
       "clearProgress": 2,
-      "advanceLocks": []
+      "advanceLocks": [],
+      "mapPosition": [
+        0.77,
+        0.35
+      ]
     },
     {
       "id": "stage_castle",
@@ -17369,6 +16889,10 @@
           },
           "message": "近衛騎士との出会いを完了してから先へ進めます。"
         }
+      ],
+      "mapPosition": [
+        0.89,
+        0.16
       ]
     }
   ],

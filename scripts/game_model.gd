@@ -277,6 +277,7 @@ func complete_story_event(event_id: String) -> bool:
 			state["pendingStoryEvents"] = queue
 			if event_id not in state.completedEvents:
 				state.completedEvents.append(event_id)
+			record_event_seen(event_id)
 			return true
 	return false
 
@@ -642,9 +643,9 @@ func explore_stage(stage_id: String, command: String) -> Dictionary:
 			ending_result = resolve_stage_ending(stage_id)
 		if not ending_result.is_empty():
 			if not bool(state.get("ending", false)):
-				apply_ending(String(ending_result.get("type", "conquest")), String(ending_result.get("eventId", "")))
+				apply_ending(String(ending_result.get("type", "standard")), String(ending_result.get("eventId", "")))
 			ending_event_id = String(ending_result.get("eventId", ""))
-			ending_type = String(ending_result.get("type", "conquest"))
+			ending_type = String(ending_result.get("type", "standard"))
 			state["endingEventId"] = ending_event_id
 			state["endingType"] = ending_type
 		cleared = true
@@ -742,6 +743,27 @@ func prosperity_requirements_met() -> bool:
 	return threshold > 0 and int(state.get("goblinCount", 0)) >= threshold
 
 
+func _domination_route_armed() -> bool:
+	if state.characters.size() < content.get("characters", []).size():
+		return false
+	var settings: Dictionary = ending_settings()
+	var ratio := float(settings.get("dominationTotalChildrenRatio", 0.5))
+	var needed := int(ceil(ratio * float(maxi(total_birth_capacity(), 1))))
+	var clear_id := String(content.get("settings", {}).get("clearCharacterId", ""))
+	for character in content.get("characters", []):
+		var character_id := String(character.get("id", ""))
+		var progress: Dictionary = state.characters.get(character_id, {})
+		if progress.is_empty():
+			return false
+		if character_id != clear_id and int(progress.get("totalBirths", 0)) < 1:
+			return false
+	var clear_count := 0
+	for character in content.get("characters", []):
+		if String(character.get("id", "")) == clear_id:
+			clear_count = maxi(1, int(character.get("haraGeneration", {}).get("count", 1)))
+	return int(state.totalChildrenBorn) >= needed - clear_count
+
+
 func apply_ending(ending_type: String, event_id: String) -> Dictionary:
 	if bool(state.get("ending", false)):
 		return {}
@@ -826,8 +848,10 @@ func resolve_stage_ending(stage_id: String) -> Dictionary:
 	var standard_event_id := String(stage.get("endingEventId", ""))
 	if domination_requirements_met():
 		return {"eventId": "event_ending_domination", "type": "domination"}
+	if all_hara_max_ending_requirements_met():
+		return {"eventId": String(content.get("settings", {}).get("allHaraMaxEndingEventId", "event_ending_all_hara_max")), "type": "all_hara_max"}
 	if not standard_event_id.is_empty():
-		return {"eventId": standard_event_id, "type": "conquest"}
+		return {"eventId": standard_event_id, "type": "standard"}
 	return {}
 
 
@@ -864,10 +888,20 @@ func _resolve_capture_ending(character_id: String) -> void:
 	if character_id != String(content.get("settings", {}).get("clearCharacterId", "")):
 		return
 	var settings: Dictionary = content.get("settings", {})
+	# Domination route: if this capture completes the full set and every other
+	# character has already given birth with enough total children, the game
+	# does not end yet; the domination ending fires at the final character's
+	# first birth instead.
+	if _domination_route_armed():
+		state["awaitingDomination"] = true
+		_log("Domination route armed by final capture")
+		return
 	if domination_requirements_met():
 		apply_ending("domination", "event_ending_domination")
+	elif all_hara_max_ending_requirements_met():
+		apply_ending("all_hara_max", String(settings.get("allHaraMaxEndingEventId", "event_ending_all_hara_max")))
 	else:
-		apply_ending("conquest", String(settings.get("endingEventId", "event_ending")))
+		apply_ending("standard", String(settings.get("endingEventId", "event_ending")))
 	_log("Campaign cleared by character capture: %s" % character_id)
 
 

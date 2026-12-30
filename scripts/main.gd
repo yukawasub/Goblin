@@ -1448,17 +1448,24 @@ func _load_game() -> void:
 func _show_game_over() -> void:
 	screen_mode = "game_over"
 	var box := _clear_content()
-	box.add_child(_label("GAME OVER", 48, COLORS.danger))
-	box.add_child(_label("ゴブリン勢力がゼロになりました。", 20, COLORS.text))
+	if String(model.state.get("endingType", "")) == "defeat":
+		box.add_child(_label("ENDING — 敗北", 48, COLORS.danger))
+		box.add_child(_label("巣穴の灯は消えた。だが、支配の物語はここで終わらせるものではない。", 20, COLORS.text))
+		box.add_child(_button("エピローグを見る", func(): _show_event("event_ending_defeat", _show_title), true))
+	else:
+		box.add_child(_label("GAME OVER", 48, COLORS.danger))
+		box.add_child(_label("ゴブリン勢力がゼロになりました。", 20, COLORS.text))
 	box.add_child(_button("タイトルへ", _show_title, true))
 
 
 func _show_ending() -> void:
 	screen_mode = "ending"
 	var box := _clear_content()
-	var all_hara_max := String(model.state.get("endingType", "standard")) == "all_hara_max"
-	box.add_child(_label("ENDING — ALL 孕値MAX" if all_hara_max else "ENDING — STANDARD", 48, COLORS.accent))
-	var ending_message := "全員の孕値MAX到達履歴を揃え、城の攻略と国の征服を達成しました。" if all_hara_max else "城の攻略と国の征服を達成しました。"
+	var ending_type := String(model.state.get("endingType", "standard"))
+	var ending_titles := {"standard": "ENDING — 制覇", "all_hara_max": "ENDING — ALL 孕値MAX", "domination": "ENDING — 支配", "prosperity": "ENDING — 繁栄", "defeat": "ENDING — 敗北"}
+	var ending_messages := {"standard": "城の攻略と国の征服を達成しました。", "all_hara_max": "全員の孕値MAX到達履歴を揃え、城の攻略と国の征服を達成しました。", "domination": "全員を捕らえ、全員を母とし、巣穴は一つの王国になりました。真の支配エンディングです。", "prosperity": "巣穴の子らが満ち、勢力は王国に並ぶ繁栄を掴みました。", "defeat": "巣穴の灯は消えました。"}
+	box.add_child(_label(String(ending_titles.get(ending_type, "ENDING")), 48, COLORS.accent))
+	var ending_message := String(ending_messages.get(ending_type, "城の攻略と国の征服を達成しました。"))
 	box.add_child(_label(ending_message, 22, COLORS.text))
 	box.add_child(_button("タイトルへ", _show_title, true))
 

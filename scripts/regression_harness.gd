@@ -24,7 +24,9 @@ func _run_self_test() -> void:
 		for failure in checked.failures: push_error(failure)
 		var adult_checked: Dictionary = preload("res://scripts/adult_core_cycle_test.gd").new().run(host.store.data)
 		for failure in adult_checked.failures: push_error(failure)
-		var all_ok: bool = checked.ok and adult_checked.ok
+		var final_checked: Dictionary = preload("res://scripts/final_completion_test.gd").new().run(host.store.data)
+		for failure in final_checked.failures: push_error(failure)
+		var all_ok: bool = checked.ok and adult_checked.ok and final_checked.ok
 		print("MVP_SELF_TEST_PASS" if all_ok else "MVP_SELF_TEST_FAIL")
 		get_tree().quit(0 if all_ok else 1)
 		return
