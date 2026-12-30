@@ -17,6 +17,8 @@ var moving := false
 var last_page := false
 var history_open := false
 var advance_mark: Label
+var white_flash: ColorRect
+var flash_triggered := false
 
 func setup(store, event_data: Dictionary, node_index: int, history: Array, reader_preferences: Dictionary) -> void:
 	preferences = reader_preferences
@@ -52,6 +54,21 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 	illustration.name = "EventCG"
 	UI.anchor(illustration, 0, 0, 1, 1)
 	add_child(illustration)
+	if bool(node.get("whiteFlash", false)):
+		# Climax marker: flash the whole CG area white once (fast strike,
+		# short hold, gentle fade) as this node appears.
+		flash_triggered = true
+		white_flash = ColorRect.new()
+		white_flash.name = "WhiteFlash"
+		white_flash.color = Color(1, 1, 1, 0)
+		white_flash.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		UI.anchor(white_flash, 0, 0, 1, 1)
+		add_child(white_flash)
+		var flash_tween := create_tween()
+		flash_tween.tween_property(white_flash, "color", Color(1, 1, 1, 0.96), 0.06)
+		flash_tween.tween_interval(0.07)
+		flash_tween.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+		flash_tween.tween_property(white_flash, "color", Color(1, 1, 1, 0), 0.65)
 	heading = UI.label("◆  %s     %02d / %02d" % [event_data.get("displayName", ""), node_index + 1, nodes.size()], 15, UI.GOLD)
 	UI.anchor(heading, 0.025, 0.025, 0.83, 0.09)
 	heading.add_theme_color_override("font_shadow_color", Color.BLACK)

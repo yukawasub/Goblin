@@ -66,7 +66,7 @@ func _run() -> void:
 	game._start_character_event("village_girl_01")
 	await wait(0.8)
 	await shot("01_status_renamed")
-	press("言葉で屈服させる")
+	press("無理矢理")
 	await wait(0.9)
 	await shot("02_ze_max_event")
 	await _drain_events()
@@ -75,7 +75,7 @@ func _run() -> void:
 	roster["village_girl_02"]["conditionStates"]["kai"] = "kai_max"
 	game._start_character_event("village_girl_02")
 	await wait(0.8)
-	press("言葉で屈服させる")
+	press("無理矢理")
 	await wait(0.9)
 	await shot("03_kai_max_event")
 	print("ZE_KAI_SCREENSHOTS_DONE")
