@@ -94,8 +94,10 @@ static func small_button_frame(state: String = "normal") -> StyleBox:
 	var style := plate_button_style("stone_dark", state)
 	style.content_margin_left = 14
 	style.content_margin_right = 14
-	style.content_margin_top = 5
-	style.content_margin_bottom = 5
+	# Same +3px downward compensation as plate_button_style (see the
+	# TEXT_LIFT note there): symmetric 5/5 left glyphs riding 3px high.
+	style.content_margin_top = 8
+	style.content_margin_bottom = 2
 	frames[key] = style
 	return style
 
@@ -262,8 +264,15 @@ static func plate_button_style(kind: String, state: String = "normal") -> StyleB
 		"disabled": style.modulate_color = Color(0.55, 0.53, 0.52)
 	style.content_margin_left = 20
 	style.content_margin_right = 20
-	style.content_margin_top = 8
-	style.content_margin_bottom = 8
+	# TEXT_LIFT (2026-12-30): Zen Old Mincho's hhea metrics (ascent 1160 /
+	# descent 288 per 1000 upem; Godot reports 19/5 at 16px) make Button
+	# centre the line box well above the glyphs' visual box (glyphs live
+	# in the 880/-120 typo box). With symmetric content margins the glyphs
+	# measured 3px above the plate centre (top gap 9px vs bottom 15px at
+	# 46px height). Shifting the content rect down 3px -- top +3, bottom
+	# -3, total unchanged -- centres the glyphs on the plate (12px/12px).
+	style.content_margin_top = 11
+	style.content_margin_bottom = 5
 	return style
 
 static func _text_width(text_value: String, font_size: int) -> float:
