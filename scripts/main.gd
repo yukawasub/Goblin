@@ -281,7 +281,7 @@ func _show_title() -> void:
 	title.add_theme_font_override("font", GAME_UI.FONT_BOLD)
 	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	menu.add_child(title)
-	var subtitle := _label(String(store.data.settings.get("presentation", {}).get("subtitle", "最弱の一匹から、城を陥とす勢力へ。")), 18, Color("ddd5c2"))
+	var subtitle := _label(String(store.data.settings.get("presentation", {}).get("subtitle", "最弱の群れから、城を陥とす勢力へ。")), 18, Color("ddd5c2"))
 	subtitle.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	menu.add_child(subtitle)
 	menu.add_spacer(false)
