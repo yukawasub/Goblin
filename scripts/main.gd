@@ -34,6 +34,9 @@ var pending_battle_character_condition: Dictionary = {}
 var reader_preferences: Dictionary = {"auto": false, "fontSize": 22}
 var event_history: Array = []
 var gallery_filter := ""
+var selected_cell_character_id := ""
+var cell_frames: Dictionary = {}
+var cell_status_nodes: Dictionary = {}
 var screen_mode := "title"
 var battle_busy := false
 
@@ -260,7 +263,7 @@ func _show_title() -> void:
 	scene.add_child(shade)
 	var title_panel := PanelContainer.new()
 	_anchor_control(title_panel, 0.05, 0.16, 0.53, 0.87)
-	title_panel.add_theme_stylebox_override("panel", GAME_UI.title_panel_style())
+	title_panel.add_theme_stylebox_override("panel", GAME_UI.title_panel_refstyle())
 	scene.add_child(title_panel)
 	var menu := VBoxContainer.new()
 	menu.add_theme_constant_override("separation", 16)
@@ -274,11 +277,16 @@ func _show_title() -> void:
 	subtitle.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	menu.add_child(subtitle)
 	menu.add_spacer(false)
-	menu.add_child(_button("ゲーム開始", _start_tutorial, true))
+	var start_button := _button("ゲーム開始", _start_tutorial, true)
+	GAME_UI.restyle_button_as_plate(start_button, "red")
+	menu.add_child(start_button)
 	var continue_button := _button("セーブデータから再開", _load_game)
+	GAME_UI.restyle_button_as_plate(continue_button, "stone_dark")
 	continue_button.disabled = not FileAccess.file_exists("user://save_campaign_v4.json")
 	menu.add_child(continue_button)
-	menu.add_child(_button(_menu_label("gallery", "イベントCG回想"), _show_event_gallery))
+	var gallery_button := _button(_menu_label("gallery", "イベントCG回想"), _show_event_gallery)
+	GAME_UI.restyle_button_as_plate(gallery_button, "stone_dark")
+	menu.add_child(gallery_button)
 	var endings_plate := _label("到達エンディング  %d / 5" % model.state.get("endingsUnlocked", []).size(), 14, Color("a89e88"))
 	endings_plate.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	menu.add_child(endings_plate)
@@ -914,53 +922,238 @@ func _do_special_interaction() -> void:
 		_show_base(String(result.get("message", "")))
 
 
+func _character_state_text(progress: Dictionary) -> String:
+	match String(progress.get("pregnancyState", "none")):
+		"pregnant":
+			return "妊娠中"
+		"recovering":
+			return "回復中（あと%dターン）" % int(progress.get("recoveryTurnsRemaining", 0))
+	if int(progress.get("totalBirths", 0)) > 0:
+		return "出産 %d回" % int(progress.get("totalBirths", 0))
+	var hara := int(progress.get("conditionValues", {}).get("hara", 0))
+	if hara > 0:
+		return "孕値 %d / 100" % hara
+	return "捕獲済み"
+
+
+func _counter_plate(caption: String, value: String) -> PanelContainer:
+	var panel := PanelContainer.new()
+	panel.custom_minimum_size = Vector2(128, 84)
+	panel.add_theme_stylebox_override("panel", GAME_UI.plate_style("stone_dark"))
+	var copy := VBoxContainer.new()
+	copy.alignment = BoxContainer.ALIGNMENT_CENTER
+	copy.add_theme_constant_override("separation", 0)
+	panel.add_child(copy)
+	var caption_label := _label(caption, 13, COLORS.muted)
+	caption_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	copy.add_child(caption_label)
+	var value_label := _label(value, 32, Color("ece5d3"))
+	value_label.add_theme_font_override("font", GAME_UI.FONT_BOLD)
+	value_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	copy.add_child(value_label)
+	return panel
+
+
 func _show_character_event_selection() -> void:
 	screen_mode = "rooms"
-	var box := _clear_content()
-	box.add_child(_label(_menu_label("characterEvent", "キャラクターイベント"), 28, COLORS.parchment_light))
-	box.add_child(_label("キャラクターを選んで、イベントと状態を確認する", 15, COLORS.muted))
-	if model.state.flags.get("tutorial_first_character_event", false): box.add_child(_label("まずは村娘のイベントを一度進めましょう。", 18, COLORS.cyan))
+	var box := _clear_content(true)
+	var header := HBoxContainer.new()
+	header.add_theme_constant_override("separation", 14)
+	box.add_child(header)
+	var heading := VBoxContainer.new()
+	heading.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	heading.alignment = BoxContainer.ALIGNMENT_CENTER
+	header.add_child(heading)
+	heading.add_child(_label(_menu_label("characterEvent", "キャラクターイベント"), 28, COLORS.parchment_light))
+	heading.add_child(_label("地下牢 ― キャラクターを選んで、イベントと状態を確認する", 15, COLORS.muted))
+	if model.state.flags.get("tutorial_first_character_event", false): heading.add_child(_label("まずは村娘のイベントを一度進めましょう。", 18, COLORS.cyan))
+	header.add_child(_counter_plate("経過ターン", "%d" % int(model.state.turn)))
+	var action_points := 0
+	if model.can_take_action("character_event"):
+		action_points = maxi(0, 2 - int(model.state.get("turnContext", {}).get("explorationCount", 0)))
+	header.add_child(_counter_plate("行動力", "%d" % action_points))
+	var character_ids: Array = model.state.characters.keys()
+	if not character_ids.has(selected_cell_character_id):
+		selected_cell_character_id = String(character_ids[0]) if not character_ids.is_empty() else ""
+	cell_frames.clear()
+	cell_status_nodes.clear()
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	scroll.follow_focus = true
+	box.add_child(scroll)
 	var grid := GridContainer.new()
-	grid.columns = 4
+	grid.columns = 3
+	grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	grid.add_theme_constant_override("h_separation", 14)
 	grid.add_theme_constant_override("v_separation", 14)
-	box.add_child(grid)
-	for character_id in model.state.characters:
-		var character: Dictionary = model.get_entity("characters", character_id)
-		var actions: Array = model.available_character_actions(character_id)
-		var card := PanelContainer.new()
-		card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		card.add_theme_stylebox_override("panel", GAME_UI.card_style())
-		grid.add_child(card)
-		var column := VBoxContainer.new()
-		card.add_child(column)
-		var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(character, "capturedImageId")))
-		portrait.custom_minimum_size = Vector2(220, 228)
-		column.add_child(portrait)
-		var button := _button(String(character.get("displayName", character_id)), func(id = character_id): _start_character_event(id), not actions.is_empty())
-		button.disabled = actions.is_empty() and not bool(store.data.settings.get("debugToolsEnabled", false))
-		column.add_child(button)
-		var progress_card: Dictionary = model.state.characters.get(character_id, {})
-		var state_text := "捕獲済み"
-		var state_color: Color = COLORS.muted
-		if String(progress_card.get("pregnancyState", "none")) == "pregnant":
-			state_text = "妊娠中"
-			state_color = Color("d8a7e8")
-		elif String(progress_card.get("pregnancyState", "none")) == "recovering":
-			state_text = "回復中（あと%dターン）" % int(progress_card.get("recoveryTurnsRemaining", 0))
-			state_color = Color("e8cf8f")
-		elif int(progress_card.get("totalBirths", 0)) > 0:
-			state_text = "出産 %d回" % int(progress_card.get("totalBirths", 0))
-		column.add_child(_label(state_text, 13, state_color))
-		var haru_bar := _health_bar(Color("e58bb1"))
-		haru_bar.custom_minimum_size.y = 8
-		haru_bar.max_value = 100
-		haru_bar.value = int(progress_card.get("conditionValues", {}).get("hara", 0))
-		column.add_child(haru_bar)
-		column.add_child(_label("孕値 %d / 100" % int(progress_card.get("conditionValues", {}).get("hara", 0)), 12, COLORS.muted))
-		column.add_child(_label("イベントを選べます" if not actions.is_empty() else "次のイベントを待っています", 13, COLORS.muted))
-	if model.state.characters.is_empty(): box.add_child(_label("探索や部下の報告からキャラクターが巣穴へ加わります。", 19, COLORS.muted))
+	scroll.add_child(grid)
+	for character_id in character_ids:
+		grid.add_child(_character_cell(String(character_id)))
+	if character_ids.is_empty():
+		box.add_child(_label("探索や部下の報告からキャラクターが巣穴へ加わります。", 19, COLORS.muted))
+	else:
+		box.add_child(_cell_status_plate())
 	_dock_continue("巣穴へ戻る", _show_base)
+
+
+func _character_cell(character_id: String) -> Control:
+	var character: Dictionary = model.get_entity("characters", character_id)
+	var progress: Dictionary = model.state.characters.get(character_id, {})
+	var wrap := Control.new()
+	wrap.custom_minimum_size = Vector2(300, 252)
+	wrap.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var body := Control.new()
+	body.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	body.offset_top = 28
+	body.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	wrap.add_child(body)
+	var interior := GAME_UI.art(GAME_UI.cell_interior(), true)
+	_anchor_control(interior, 0, 0, 1, 1)
+	body.add_child(interior)
+	# Transparent full-body cutout; the whole figure stays inside the cell
+	# with margin on every side (never clipped by the frame).
+	var captured_id := store.character_asset_id(character, "capturedImageId", "")
+	var portrait_texture := store.load_texture(captured_id + "_cutout")
+	if portrait_texture == null:
+		portrait_texture = store.load_texture(captured_id)
+	var portrait := GAME_UI.art(portrait_texture)
+	portrait.anchor_left = 0.335
+	portrait.anchor_top = 0.045
+	portrait.anchor_right = 0.665
+	portrait.anchor_bottom = 0.955
+	portrait.offset_left = 0
+	portrait.offset_top = 0
+	portrait.offset_right = 0
+	portrait.offset_bottom = 0
+	body.add_child(portrait)
+	# Vertical bars only; faded where they cross the character (mock spec).
+	var bars := GAME_UI.cell_bars(Rect2(0.335, 0.045, 0.33, 0.91))
+	_anchor_control(bars, 0, 0, 1, 1)
+	body.add_child(bars)
+	var frame := Panel.new()
+	frame.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	var frame_style := StyleBoxFlat.new()
+	frame_style.bg_color = Color.TRANSPARENT
+	frame_style.border_color = Color("d83c3c")
+	frame_style.set_border_width_all(3)
+	frame.add_theme_stylebox_override("panel", frame_style)
+	frame.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	frame.visible = character_id == selected_cell_character_id
+	body.add_child(frame)
+	cell_frames[character_id] = frame
+	# Dark-red name plate (name / state) overlapping the cell's top edge.
+	var plate := PanelContainer.new()
+	plate.anchor_left = 0.5
+	plate.anchor_right = 0.5
+	plate.offset_left = -100
+	plate.offset_right = 100
+	plate.offset_top = 0
+	plate.offset_bottom = 56
+	plate.add_theme_stylebox_override("panel", GAME_UI.plate_style("red"))
+	plate.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	wrap.add_child(plate)
+	var plate_copy := VBoxContainer.new()
+	plate_copy.add_theme_constant_override("separation", 0)
+	plate_copy.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	plate.add_child(plate_copy)
+	var name_label := _label(String(character.get("displayName", character_id)), 17, Color("f5f0e2"))
+	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	name_label.add_theme_font_override("font", GAME_UI.FONT_BOLD)
+	plate_copy.add_child(name_label)
+	var state_label := _label(_character_state_text(progress), 13, Color("ffcdbf"))
+	state_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	plate_copy.add_child(state_label)
+	# Click layer: first click selects, second click on the same cell opens.
+	var click := Button.new()
+	click.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	click.flat = true
+	click.text = ""
+	click.tooltip_text = String(character.get("displayName", character_id))
+	click.focus_mode = Control.FOCUS_NONE
+	var empty := StyleBoxEmpty.new()
+	var hover := StyleBoxFlat.new()
+	hover.bg_color = Color(1, 1, 1, 0.07)
+	click.add_theme_stylebox_override("normal", empty)
+	click.add_theme_stylebox_override("hover", hover)
+	click.add_theme_stylebox_override("pressed", empty)
+	click.add_theme_stylebox_override("focus", empty)
+	click.pressed.connect(func(id = character_id): _select_cell_character(id))
+	wrap.add_child(click)
+	return wrap
+
+
+func _select_cell_character(character_id: String) -> void:
+	if character_id == selected_cell_character_id:
+		_start_character_event(character_id)
+		return
+	selected_cell_character_id = character_id
+	for id in cell_frames:
+		(cell_frames[id] as Control).visible = id == character_id
+	_update_cell_status_plate()
+
+
+func _open_selected_cell_character() -> void:
+	if not selected_cell_character_id.is_empty():
+		_start_character_event(selected_cell_character_id)
+
+
+func _cell_status_plate() -> PanelContainer:
+	var panel := PanelContainer.new()
+	panel.add_theme_stylebox_override("panel", GAME_UI.plate_style("stone_dark"))
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 14)
+	panel.add_child(row)
+	var chip := PanelContainer.new()
+	chip.custom_minimum_size = Vector2(86, 42)
+	chip.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	chip.add_theme_stylebox_override("panel", GAME_UI.plate_style("red"))
+	var chip_label := _label("選択中", 15, Color("f5f0e2"))
+	chip_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	chip_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	chip.add_child(chip_label)
+	row.add_child(chip)
+	var copy := VBoxContainer.new()
+	copy.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	copy.add_theme_constant_override("separation", 3)
+	row.add_child(copy)
+	var name_label := _label("", 20, COLORS.text)
+	name_label.add_theme_font_override("font", GAME_UI.FONT_BOLD)
+	copy.add_child(name_label)
+	var bar := _health_bar(Color("e58bb1"))
+	bar.max_value = 100
+	bar.custom_minimum_size.y = 9
+	copy.add_child(bar)
+	var detail_label := _label("", 14, COLORS.muted)
+	copy.add_child(detail_label)
+	var open_button := _button("イベントを開く", _open_selected_cell_character, true)
+	GAME_UI.restyle_button_as_plate(open_button, "red")
+	open_button.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	row.add_child(open_button)
+	cell_status_nodes = {"name": name_label, "detail": detail_label, "bar": bar, "open": open_button}
+	_update_cell_status_plate()
+	return panel
+
+
+func _update_cell_status_plate() -> void:
+	if cell_status_nodes.is_empty():
+		return
+	var character_id := selected_cell_character_id
+	var character: Dictionary = model.get_entity("characters", character_id)
+	var progress: Dictionary = model.state.characters.get(character_id, {})
+	var values: Dictionary = progress.get("conditionValues", {})
+	var hara := int(values.get("hara", 0))
+	(cell_status_nodes.name as Label).text = String(character.get("displayName", character_id)) if not character.is_empty() else "―"
+	(cell_status_nodes.bar as ProgressBar).value = hara
+	var detail := "孕値 %d / 100    ・    %s    ・    出産 %d回" % [hara, _character_state_text(progress), int(progress.get("totalBirths", 0))]
+	if String(progress.get("pregnancyState", "none")) == "pregnant":
+		detail += "    ・    ターン終了で出産イベントが発生します"
+	elif String(progress.get("pregnancyState", "none")) == "recovering":
+		detail += "    ・    回復期間中は孕値が上がりません"
+	(cell_status_nodes.detail as Label).text = detail
+	var actions: Array = model.available_character_actions(character_id)
+	(cell_status_nodes.open as Button).disabled = character.is_empty() or (actions.is_empty() and not bool(store.data.settings.get("debugToolsEnabled", false)))
 
 
 func _start_character_event(character_id: String, notice: String = "") -> void:
@@ -1303,14 +1496,33 @@ func _show_rooms() -> void:
 	_show_character_event_selection()
 
 
+func _map_target_stage_id() -> String:
+	# The current target: first available stage that is not cleared yet.
+	for stage in store.data.stages:
+		var stage_id := String(stage.id)
+		if model.stage_is_available(stage_id) and not bool(model.stage_guidance(stage_id).get("cleared", false)):
+			return stage_id
+	return ""
+
+
+func _map_next_unlock_text() -> String:
+	# Unlock condition of the first still-locked region, for the header strip.
+	for stage in store.data.stages:
+		var stage_id := String(stage.id)
+		if not model.stage_is_available(stage_id):
+			return String(model.stage_guidance(stage_id).get("detail", ""))
+	return "全ての地域が解放されています"
+
+
 func _show_map() -> void:
 	screen_mode = "map"
 	var box := _clear_content(true)
 	var scene := Control.new()
 	scene.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	box.add_child(scene)
+	var target_id := _map_target_stage_id()
 	var map := GAME_UI.art(store.load_texture(String(store.data.settings.get("worldMapImageId", "map_01"))))
-	_anchor_control(map, 0, 0.16, 0.60, 0.90)
+	_anchor_control(map, 0, 0.21, 0.60, 0.90)
 	scene.add_child(map)
 	var routes = MAP_ROUTES.new()
 	routes.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -1326,25 +1538,37 @@ func _show_map() -> void:
 	routes.set_route(route_points, reached)
 	for stage in store.data.stages:
 		var pos2: Array = stage.get("mapPosition", [0.5, 0.5])
-		var unlocked2 := model.stage_is_available(String(stage.id))
-		var marker := _button("◆ " + String(stage.displayName), func(id = stage.id): _show_stage(id), unlocked2)
+		var stage_id2 := String(stage.id)
+		var unlocked2 := model.stage_is_available(stage_id2)
+		# Locked regions stay in shadow: the name itself is hidden.
+		var marker_text := String(stage.displayName) if unlocked2 else "？？？"
+		var marker := _button(marker_text, func(id = stage_id2): _show_stage(id), stage_id2 == target_id)
+		GAME_UI.restyle_button_as_plate(marker, "red" if stage_id2 == target_id else ("stone" if unlocked2 else "stone_dim"))
 		marker.add_theme_font_size_override("font_size", 13)
 		marker.disabled = not unlocked2
-		marker.tooltip_text = String(model.stage_guidance(String(stage.id)).get("detail", ""))
+		marker.tooltip_text = String(model.stage_guidance(stage_id2).get("detail", ""))
 		marker.anchor_left = float(pos2[0])
 		marker.anchor_top = float(pos2[1])
 		marker.anchor_right = float(pos2[0])
 		marker.anchor_bottom = float(pos2[1])
-		marker.offset_left = -64
-		marker.offset_top = 16
-		marker.offset_right = 64
-		marker.offset_bottom = 48
+		marker.offset_left = -70
+		marker.offset_top = 14
+		marker.offset_right = 70
+		marker.offset_bottom = 56
 		map.add_child(marker)
 	var title := _label(_menu_label("map", "ワールドマップ"), 34, COLORS.parchment_light)
-	_anchor_control(title, 0.03, 0.05, 0.59, 0.14)
+	_anchor_control(title, 0.03, 0.03, 0.59, 0.11)
 	scene.add_child(title)
+	var unlock_plate := PanelContainer.new()
+	_anchor_control(unlock_plate, 0.03, 0.115, 0.59, 0.195)
+	unlock_plate.add_theme_stylebox_override("panel", GAME_UI.plate_style("stone_dark"))
+	scene.add_child(unlock_plate)
+	var unlock_label := _label("次の解放条件：%s" % _map_next_unlock_text().trim_prefix("開放条件："), 15, Color("ffcdbf"))
+	unlock_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	unlock_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	unlock_plate.add_child(unlock_label)
 	var route_hint := _label("村から街へ、そして城へ。\n各地の出会いと、巣穴で得た能力が道を開く。", 17, COLORS.muted)
-	_anchor_control(route_hint, 0.03, 0.87, 0.58, 0.98)
+	_anchor_control(route_hint, 0.03, 0.90, 0.58, 0.99)
 	scene.add_child(route_hint)
 	var panel := PanelContainer.new()
 	_anchor_control(panel, 0.615, 0.035, 0.985, 0.975)
@@ -1358,9 +1582,14 @@ func _show_map() -> void:
 		var guidance: Dictionary = model.stage_guidance(String(stage.id))
 		var runtime: Dictionary = model.state.stages[stage.id]
 		var unlocked := model.stage_is_available(String(stage.id))
-		var label_text := "%s   /   %s" % [stage.displayName, "進行 %d / %d" % [runtime.progress, stage.clearProgress] if unlocked else "未開放"]
-		if not unlocked: label_text += "\n" + String(guidance.get("detail", "解放条件を進める")).trim_prefix("開放条件：")
-		var button := _button(label_text, func(id = stage.id): _show_stage(id), unlocked)
+		var stage_id := String(stage.id)
+		var label_text := ""
+		if unlocked:
+			label_text = "%s   /   進行 %d / %d" % [stage.displayName, runtime.progress, stage.clearProgress]
+		else:
+			label_text = "？？？   /   未開放\n" + String(guidance.get("detail", "解放条件を進める")).trim_prefix("開放条件：")
+		var button := _button(label_text, func(id = stage_id): _show_stage(id), stage_id == target_id)
+		GAME_UI.restyle_button_as_plate(button, "red" if stage_id == target_id else ("brown" if unlocked else "stone_dim"))
 		button.add_theme_font_size_override("font_size", 14)
 		button.tooltip_text = String(guidance.get("detail", ""))
 		button.disabled = not unlocked

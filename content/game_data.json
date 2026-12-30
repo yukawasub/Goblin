@@ -1005,6 +1005,123 @@
       "width": 1024,
       "height": 1536,
       "alt": "鍵束と細工道具を持つ小型のゴブリン"
+    },
+    {
+      "id": "village_adult_frightened_cutout",
+      "displayName": "成人村娘・怯え・透過",
+      "type": "character",
+      "path": "assets/generated/characters/village_adult_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "怯えた成人の村娘キャラクター"
+    },
+    {
+      "id": "village_adult_02_frightened_cutout",
+      "displayName": "リタ・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/village_adult_02_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "リタ・怯え差分"
+    },
+    {
+      "id": "campaign_mage_apprentice_frightened_cutout",
+      "displayName": "ルルナ・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/mage_apprentice_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "ルルナ・怯え差分"
+    },
+    {
+      "id": "town_adult_frightened_cutout",
+      "displayName": "サラ・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/town_adult_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "サラ・怯え差分"
+    },
+    {
+      "id": "campaign_town_02_frightened_cutout",
+      "displayName": "ティア・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/town_02_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "ティア・怯え差分"
+    },
+    {
+      "id": "apprentice_adventurer_adult_frightened_cutout",
+      "displayName": "カノン・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/apprentice_adventurer_adult_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "カノン・怯え差分"
+    },
+    {
+      "id": "adventurer_adult_frightened_cutout",
+      "displayName": "レイラ・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/adventurer_adult_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "レイラ・怯え差分"
+    },
+    {
+      "id": "sister_adult_frightened_cutout",
+      "displayName": "セレス・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/sister_adult_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "セレス・怯え差分"
+    },
+    {
+      "id": "campaign_mage_frightened_cutout",
+      "displayName": "エルミナ・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/mage_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "エルミナ・怯え差分"
+    },
+    {
+      "id": "campaign_knight_frightened_cutout",
+      "displayName": "アーディス・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/knight_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "アーディス・怯え差分"
+    },
+    {
+      "id": "campaign_maid_frightened_cutout",
+      "displayName": "メイファ・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/maid_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "メイファ・怯え差分"
+    },
+    {
+      "id": "campaign_thief_frightened_cutout",
+      "displayName": "シルヴィ・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/thief_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "シルヴィ・怯え差分"
+    },
+    {
+      "id": "campaign_princess_frightened_cutout",
+      "displayName": "リーリア・怯え差分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/princess_frightened_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "リーリア・怯え差分"
     }
   ],
   "characters": [
@@ -1224,7 +1341,8 @@
         "standingImageId": "village_adult_frightened",
         "battleImageId": "village_adult_frightened",
         "halfHpImageId": "village_adult_damaged",
-        "cutinImageId": "village_adult_cutin"
+        "cutinImageId": "village_adult_cutin",
+        "capturedImageId": "village_adult_frightened"
       },
       "eventScenes": [
         {
@@ -1668,7 +1786,8 @@
         "standingImageId": "village_adult_02",
         "battleImageId": "village_adult_02",
         "halfHpImageId": "village_adult_02",
-        "cutinImageId": "village_adult_02"
+        "cutinImageId": "village_adult_02",
+        "capturedImageId": "village_adult_02_frightened"
       },
       "eventScenes": [
         {
@@ -2118,7 +2237,8 @@
         "standingImageId": "campaign_mage_apprentice",
         "battleImageId": "campaign_mage_apprentice",
         "halfHpImageId": "campaign_mage_apprentice",
-        "cutinImageId": "campaign_mage_apprentice"
+        "cutinImageId": "campaign_mage_apprentice",
+        "capturedImageId": "campaign_mage_apprentice_frightened"
       },
       "eventScenes": [
         {
@@ -2580,7 +2700,8 @@
         "standingImageId": "town_adult",
         "battleImageId": "town_adult",
         "halfHpImageId": "town_adult",
-        "cutinImageId": "town_adult"
+        "cutinImageId": "town_adult",
+        "capturedImageId": "town_adult_frightened"
       },
       "eventScenes": [
         {
@@ -3042,7 +3163,8 @@
         "standingImageId": "campaign_town_02",
         "battleImageId": "campaign_town_02",
         "halfHpImageId": "campaign_town_02",
-        "cutinImageId": "campaign_town_02"
+        "cutinImageId": "campaign_town_02",
+        "capturedImageId": "campaign_town_02_frightened"
       },
       "eventScenes": [
         {
@@ -3486,7 +3608,8 @@
         "standingImageId": "apprentice_adventurer_adult",
         "battleImageId": "apprentice_adventurer_adult",
         "halfHpImageId": "apprentice_adventurer_adult",
-        "cutinImageId": "apprentice_adventurer_adult"
+        "cutinImageId": "apprentice_adventurer_adult",
+        "capturedImageId": "apprentice_adventurer_adult_frightened"
       },
       "eventScenes": [
         {
@@ -3948,7 +4071,8 @@
         "standingImageId": "adventurer_adult",
         "battleImageId": "adventurer_adult",
         "halfHpImageId": "adventurer_adult",
-        "cutinImageId": "adventurer_adult"
+        "cutinImageId": "adventurer_adult",
+        "capturedImageId": "adventurer_adult_frightened"
       },
       "eventScenes": [
         {
@@ -4410,7 +4534,8 @@
         "standingImageId": "sister_adult",
         "battleImageId": "sister_adult",
         "halfHpImageId": "sister_adult",
-        "cutinImageId": "sister_adult"
+        "cutinImageId": "sister_adult",
+        "capturedImageId": "sister_adult_frightened"
       },
       "eventScenes": [
         {
@@ -4878,7 +5003,8 @@
         "standingImageId": "campaign_mage",
         "battleImageId": "campaign_mage",
         "halfHpImageId": "campaign_mage",
-        "cutinImageId": "campaign_mage"
+        "cutinImageId": "campaign_mage",
+        "capturedImageId": "campaign_mage_frightened"
       },
       "eventScenes": [
         {
@@ -5340,7 +5466,8 @@
         "standingImageId": "campaign_knight",
         "battleImageId": "campaign_knight",
         "halfHpImageId": "campaign_knight",
-        "cutinImageId": "campaign_knight"
+        "cutinImageId": "campaign_knight",
+        "capturedImageId": "campaign_knight_frightened"
       },
       "eventScenes": [
         {
@@ -5802,7 +5929,8 @@
         "standingImageId": "campaign_maid",
         "battleImageId": "campaign_maid",
         "halfHpImageId": "campaign_maid",
-        "cutinImageId": "campaign_maid"
+        "cutinImageId": "campaign_maid",
+        "capturedImageId": "campaign_maid_frightened"
       },
       "eventScenes": [
         {
@@ -6264,7 +6392,8 @@
         "standingImageId": "campaign_thief",
         "battleImageId": "campaign_thief",
         "halfHpImageId": "campaign_thief",
-        "cutinImageId": "campaign_thief"
+        "cutinImageId": "campaign_thief",
+        "capturedImageId": "campaign_thief_frightened"
       },
       "eventScenes": [
         {
@@ -6726,7 +6855,8 @@
         "standingImageId": "campaign_princess",
         "battleImageId": "campaign_princess",
         "halfHpImageId": "campaign_princess",
-        "cutinImageId": "campaign_princess"
+        "cutinImageId": "campaign_princess",
+        "capturedImageId": "campaign_princess_frightened"
       },
       "eventScenes": [
         {
