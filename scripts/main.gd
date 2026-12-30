@@ -1204,10 +1204,9 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	column.add_child(_label(String(character.get("displayName", character_id)), 32, COLORS.parchment_light))
 	var growth_count := int(character.get("haraGeneration", {}).get("count", 1))
 	column.add_child(_label("孕値100（妊娠）→ ターン終了 → 出産イベントで ゴブリン +%d体" % growth_count, 16, COLORS.cyan))
-	var growth_bar := _health_bar(Color("e58bb1"))
-	growth_bar.max_value = int(stats.get("hara", {}).get("max", 100))
-	growth_bar.value = int(values.get("hara", 0))
-	column.add_child(growth_bar)
+	# No separate "growth" bar here: the hara row in the stat list below
+	# shows the same value with its label, and the unlabeled duplicate
+	# bar read as a stray element floating under the caption.
 	var bar_colors := {"ze": Color("d2a94e"), "kai": Color("7fae56"), "hara": Color("e58bb1")}
 	for key in ["ze", "kai", "hara"]:
 		var definition: Dictionary = stats.get(key, {})
@@ -1470,12 +1469,11 @@ func _turn_result_character_card(character_id: String) -> PanelContainer:
 	var panel := PanelContainer.new()
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	var card := GAME_UI.card_style()
-	# The card frame's drawn border is thick; the default content margins
-	# left the character name sitting on the frame line. Give the copy
-	# clear room inside the frame on every side.
-	card.content_margin_left = 58
-	card.content_margin_right = 58
-	card.content_margin_top = 40
+	# Keep clear room inside the card frame on every side so the name
+	# and copy never sit on the frame's gold lines.
+	card.content_margin_left = 44
+	card.content_margin_right = 44
+	card.content_margin_top = 36
 	card.content_margin_bottom = 30
 	panel.add_theme_stylebox_override("panel", card)
 	var row := HBoxContainer.new()
@@ -1809,7 +1807,7 @@ func _show_stage(stage_id: String) -> void:
 	_anchor_control(background, 0, 0, 1, 1)
 	scene.add_child(background)
 	var caption := PanelContainer.new()
-	_anchor_control(caption, 0.025, 0.025, 0.61, 0.19)
+	_anchor_control(caption, 0.025, 0.025, 0.61, 0.155)
 	caption.add_theme_stylebox_override("panel", GAME_UI.panel(Color("141d12e8")))
 	scene.add_child(caption)
 	var caption_box := VBoxContainer.new()
@@ -1940,6 +1938,11 @@ func _show_game_over() -> void:
 	screen_mode = "game_over"
 	var box := _clear_content()
 	message_label.text = ""
+	# Centre the short block vertically instead of leaving it at the top
+	# of a tall empty panel.
+	var top_spacer := Control.new()
+	top_spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	box.add_child(top_spacer)
 	if String(model.state.get("endingType", "")) == "defeat":
 		box.add_child(_label("ENDING — 敗北", 48, COLORS.danger))
 		box.add_child(_label("巣穴の灯は消えた。だが、支配の物語はここで終わらせるものではない。", 20, COLORS.text))
@@ -1948,6 +1951,9 @@ func _show_game_over() -> void:
 		box.add_child(_label("GAME OVER", 48, COLORS.danger))
 		box.add_child(_label("ゴブリン勢力がゼロになりました。", 20, COLORS.text))
 	box.add_child(_button("タイトルへ", _show_title, true))
+	var bottom_spacer := Control.new()
+	bottom_spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	box.add_child(bottom_spacer)
 
 
 func _show_ending() -> void:
@@ -1959,10 +1965,17 @@ func _show_ending() -> void:
 	var ending_type := String(model.state.get("endingType", "standard"))
 	var ending_titles := {"standard": "ENDING — 制覇", "all_hara_max": "ENDING — ALL 孕値MAX", "domination": "ENDING — 支配", "prosperity": "ENDING — 繁栄", "defeat": "ENDING — 敗北"}
 	var ending_messages := {"standard": "城の攻略と国の征服を達成しました。", "all_hara_max": "全員の孕値MAX到達履歴を揃え、城の攻略と国の征服を達成しました。", "domination": "全員を捕らえ、全員を母とし、巣穴は一つの王国になりました。真の支配エンディングです。", "prosperity": "巣穴の子らが満ち、勢力は王国に並ぶ繁栄を掴みました。", "defeat": "巣穴の灯は消えました。"}
+	# Centre the short block vertically (see _show_game_over).
+	var top_spacer := Control.new()
+	top_spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	box.add_child(top_spacer)
 	box.add_child(_label(String(ending_titles.get(ending_type, "ENDING")), 48, COLORS.accent))
 	var ending_message := String(ending_messages.get(ending_type, "城の攻略と国の征服を達成しました。"))
 	box.add_child(_label(ending_message, 22, COLORS.text))
 	box.add_child(_button("タイトルへ", _show_title, true))
+	var bottom_spacer := Control.new()
+	bottom_spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	box.add_child(bottom_spacer)
 
 
 func _show_fatal_error(message: String) -> void:
@@ -2032,10 +2045,10 @@ func _portrait_texture(asset_id: String) -> Texture2D:
 func _style(color: Color, radius: int, border_color: Color, border_width := 1) -> StyleBox:
 	if color.get_luminance() <= 0.55:
 		var textured := GAME_UI.panel(color, border_color)
-		textured.set_texture_margin(SIDE_LEFT, 40)
-		textured.set_texture_margin(SIDE_RIGHT, 40)
-		textured.set_texture_margin(SIDE_TOP, 40)
-		textured.set_texture_margin(SIDE_BOTTOM, 40)
+		textured.set_texture_margin(SIDE_LEFT, 22)
+		textured.set_texture_margin(SIDE_RIGHT, 22)
+		textured.set_texture_margin(SIDE_TOP, 22)
+		textured.set_texture_margin(SIDE_BOTTOM, 22)
 		textured.content_margin_left = 12
 		textured.content_margin_right = 12
 		textured.content_margin_top = 9

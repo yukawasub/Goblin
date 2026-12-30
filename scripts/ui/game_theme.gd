@@ -145,11 +145,16 @@ static func _tint_from(fill: Color) -> Color:
 		clampf(0.38 + fill.b * 1.05, 0.3, 1.2), 1.0)
 
 static func panel(fill: Color = Color("131813ed"), border: Color = GOLD) -> StyleBoxTexture:
-	var style := _tex_style(PANEL_DARK, 100, 100, 100, 100, _tint_from(fill))
+	# panel_dark.png is a true 9-slice texture: uniform fill, decorations
+	# (edge, gold line, corner rivets) confined to the outer 20px, so the
+	# margins stay at 22 and no frame element can leak into the content
+	# area at any panel size. (The retired framed texture put its gold
+	# lines in the centre region and squashed them across small panels.)
+	var style := _tex_style(PANEL_DARK, 22, 22, 22, 22, _tint_from(fill))
 	style.content_margin_left = 18
 	style.content_margin_right = 18
-	style.content_margin_top = 12
-	style.content_margin_bottom = 12
+	style.content_margin_top = 16
+	style.content_margin_bottom = 16
 	return style
 
 static func flat(fill: Color = Color("131813ed"), border: Color = GOLD) -> StyleBoxFlat:
@@ -169,19 +174,21 @@ static func flat(fill: Color = Color("131813ed"), border: Color = GOLD) -> Style
 	return style
 
 static func panel_texture(tint: Color = Color(0.55, 0.52, 0.48, 1.0)) -> StyleBoxTexture:
-	var style := _tex_style(PANEL_DARK, 100, 100, 100, 100, tint)
+	var style := _tex_style(PANEL_DARK, 22, 22, 22, 22, tint)
 	style.content_margin_left = 18
 	style.content_margin_right = 18
-	style.content_margin_top = 12
-	style.content_margin_bottom = 12
+	style.content_margin_top = 16
+	style.content_margin_bottom = 16
 	return style
 
 static func card_style(tint: Color = Color.WHITE) -> StyleBoxTexture:
-	var style := _tex_style(CARD_FRAME, 64, 64, 64, 64, tint)
-	style.content_margin_left = 16
-	style.content_margin_right = 16
-	style.content_margin_top = 12
-	style.content_margin_bottom = 12
+	# card_frame.png: gold lines at 15/23px inset, inside the 28px
+	# texture margins; content margins keep text clear of the inner line.
+	var style := _tex_style(CARD_FRAME, 28, 28, 28, 28, tint)
+	style.content_margin_left = 34
+	style.content_margin_right = 34
+	style.content_margin_top = 30
+	style.content_margin_bottom = 30
 	return style
 
 static func textwindow_style() -> StyleBoxTexture:
