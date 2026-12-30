@@ -33,7 +33,7 @@
     "initialGoblins": 3,
     "starvationLoss": 2,
     "debugToolsEnabled": false,
-    "worldMapImageId": "world_map_human_kingdom",
+    "worldMapImageId": "world_map_pop",
     "hideoutBackgroundImageId": "goblin_hideout_dark",
     "dispatchFoodReward": 9,
     "foodCosts": {
@@ -339,6 +339,15 @@
       "width": 1672,
       "height": 941,
       "alt": "村・町・畑・礼拝堂・市場・ダンジョン・城を結ぶ明るい王国全体マップ"
+    },
+    {
+      "id": "world_map_pop",
+      "displayName": "人間王国・全体マップ（ポップ）",
+      "type": "map",
+      "path": "assets/generated/backgrounds/world_map_pop.png",
+      "width": 1672,
+      "height": 941,
+      "alt": "青空と鮮やかな緑の農場、オレンジ屋根の町、崖の上の砦、白金ピンク屋根の城を描くポップな王国全体マップ"
     },
     {
       "id": "goblin_hideout_dark",
@@ -16815,8 +16824,8 @@
       "clearProgress": 2,
       "advanceLocks": [],
       "mapPosition": [
-        0.12,
-        0.78
+        0.203,
+        0.458
       ]
     },
     {
@@ -16852,8 +16861,8 @@
         }
       ],
       "mapPosition": [
-        0.27,
-        0.6
+        0.484,
+        0.653
       ]
     },
     {
@@ -16880,8 +16889,8 @@
       "clearProgress": 2,
       "advanceLocks": [],
       "mapPosition": [
-        0.41,
-        0.71
+        0.426,
+        0.285
       ]
     },
     {
@@ -16916,8 +16925,8 @@
       "clearProgress": 2,
       "advanceLocks": [],
       "mapPosition": [
-        0.53,
-        0.47
+        0.633,
+        0.201
       ]
     },
     {
@@ -16953,8 +16962,8 @@
         }
       ],
       "mapPosition": [
-        0.64,
-        0.6
+        0.754,
+        0.667
       ]
     },
     {
@@ -16989,8 +16998,8 @@
       "clearProgress": 2,
       "advanceLocks": [],
       "mapPosition": [
-        0.77,
-        0.35
+        0.785,
+        0.438
       ]
     },
     {
@@ -17034,8 +17043,8 @@
         }
       ],
       "mapPosition": [
-        0.89,
-        0.16
+        0.887,
+        0.271
       ]
     }
   ],

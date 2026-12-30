@@ -1514,6 +1514,62 @@ func _map_next_unlock_text() -> String:
 	return "全ての地域が解放されています"
 
 
+func _map_final_stage_id() -> String:
+	# The castle: last region in campaign order, always shown as the goal.
+	if store.data.stages.is_empty():
+		return ""
+	return String(store.data.stages[store.data.stages.size() - 1].id)
+
+
+func _map_unlocked_count() -> int:
+	var count := 0
+	for stage in store.data.stages:
+		if model.stage_is_available(String(stage.id)):
+			count += 1
+	return count
+
+
+func _map_stage_status_text(stage_id: String, target_id: String) -> String:
+	var guidance: Dictionary = model.stage_guidance(stage_id)
+	if stage_id == _map_final_stage_id():
+		# The final goal is never hidden behind "???".
+		return "解放済" if bool(guidance.get("cleared", false)) else "最終目標：姫がいる"
+	if bool(guidance.get("cleared", false)):
+		return "解放済"
+	if stage_id == target_id:
+		return "現在の標的"
+	if model.stage_is_available(stage_id):
+		return "攻略可能"
+	var requirements: Array = guidance.get("requirements", [])
+	if requirements.is_empty():
+		return "未解放"
+	var status := "未解放：%s" % String(requirements[0])
+	if requirements.size() > 1:
+		status += " ほか"
+	return status
+
+
+func _map_castle_remaining() -> int:
+	# Regions before the castle that are not cleared yet.
+	var remaining := 0
+	for stage in store.data.stages:
+		var stage_id := String(stage.id)
+		if stage_id == _map_final_stage_id():
+			break
+		if not bool(model.stage_guidance(stage_id).get("cleared", false)):
+			remaining += 1
+	return remaining
+
+
+func _map_plate_style() -> StyleBoxTexture:
+	var style := GAME_UI.plate_style("stone_dark")
+	style.content_margin_left = 20
+	style.content_margin_right = 20
+	style.content_margin_top = 6
+	style.content_margin_bottom = 6
+	return style
+
+
 func _show_map() -> void:
 	screen_mode = "map"
 	var box := _clear_content(true)
@@ -1521,8 +1577,12 @@ func _show_map() -> void:
 	scene.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	box.add_child(scene)
 	var target_id := _map_target_stage_id()
-	var map := GAME_UI.art(store.load_texture(String(store.data.settings.get("worldMapImageId", "map_01"))))
-	_anchor_control(map, 0, 0.21, 0.60, 0.90)
+	var final_id := _map_final_stage_id()
+	# Painted pop world map fills the whole screen; region nodes sit on the
+	# landmarks drawn in the art (positions come from stage.mapPosition).
+	var map := GAME_UI.art(store.load_texture(String(store.data.settings.get("worldMapImageId", "map_01"))), true)
+	map.stretch_mode = TextureRect.STRETCH_SCALE
+	_anchor_control(map, 0, 0, 1, 1)
 	scene.add_child(map)
 	var routes = MAP_ROUTES.new()
 	routes.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -1540,45 +1600,92 @@ func _show_map() -> void:
 		var pos2: Array = stage.get("mapPosition", [0.5, 0.5])
 		var stage_id2 := String(stage.id)
 		var unlocked2 := model.stage_is_available(stage_id2)
-		# Locked regions stay in shadow: the name itself is hidden.
-		var marker_text := String(stage.displayName) if unlocked2 else "？？？"
-		var marker := _button(marker_text, func(id = stage_id2): _show_stage(id), stage_id2 == target_id)
-		GAME_UI.restyle_button_as_plate(marker, "red" if stage_id2 == target_id else ("stone" if unlocked2 else "stone_dim"))
-		marker.add_theme_font_size_override("font_size", 13)
+		var is_final := stage_id2 == final_id
+		# Every region keeps its name visible -- the castle above all, which
+		# always reads as the final goal instead of hiding behind "???".
+		# Locked regions stay unselectable but show their unlock condition.
+		var marker := _button(String(stage.displayName) + "\n", func(id = stage_id2): _show_stage(id), stage_id2 == target_id)
+		GAME_UI.restyle_button_as_plate(marker, "red" if stage_id2 == target_id or is_final else "stone")
+		marker.add_theme_font_size_override("font_size", 15)
 		marker.disabled = not unlocked2
 		marker.tooltip_text = String(model.stage_guidance(stage_id2).get("detail", ""))
 		marker.anchor_left = float(pos2[0])
 		marker.anchor_top = float(pos2[1])
 		marker.anchor_right = float(pos2[0])
 		marker.anchor_bottom = float(pos2[1])
-		marker.offset_left = -70
-		marker.offset_top = 14
-		marker.offset_right = 70
-		marker.offset_bottom = 56
+		var half_width := 105.0 if is_final else 95.0
+		marker.offset_left = -half_width
+		marker.offset_top = -70
+		marker.offset_right = half_width
+		marker.offset_bottom = -10
 		map.add_child(marker)
-	var title := _label(_menu_label("map", "ワールドマップ"), 34, COLORS.parchment_light)
-	_anchor_control(title, 0.03, 0.03, 0.59, 0.11)
-	scene.add_child(title)
-	var unlock_plate := PanelContainer.new()
-	_anchor_control(unlock_plate, 0.03, 0.115, 0.59, 0.195)
-	unlock_plate.add_theme_stylebox_override("panel", GAME_UI.plate_style("stone_dark"))
-	scene.add_child(unlock_plate)
-	var unlock_label := _label("次の解放条件：%s" % _map_next_unlock_text().trim_prefix("開放条件："), 15, Color("ffcdbf"))
+		var status_label := _label(_map_stage_status_text(stage_id2, target_id), 10, Color("ffd6aa") if is_final else Color("e8dfc8"))
+		status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		status_label.add_theme_color_override("font_outline_color", Color(0.08, 0.05, 0.02, 0.9))
+		status_label.add_theme_constant_override("outline_size", 4)
+		status_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		status_label.anchor_left = float(pos2[0])
+		status_label.anchor_top = float(pos2[1])
+		status_label.anchor_right = float(pos2[0])
+		status_label.anchor_bottom = float(pos2[1])
+		status_label.offset_left = -130
+		status_label.offset_top = -33
+		status_label.offset_right = 130
+		status_label.offset_bottom = -13
+		map.add_child(status_label)
+		if is_final and not bool(model.stage_guidance(stage_id2).get("cleared", false)):
+			var remaining := _map_castle_remaining()
+			var goal_text := ("最終目標まで あと%d地域" % remaining) if remaining > 0 else "いよいよ最終目標"
+			var goal_label := _label(goal_text, 13, Color("fff3cf"))
+			goal_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			goal_label.add_theme_color_override("font_outline_color", Color(0.08, 0.05, 0.02, 0.9))
+			goal_label.add_theme_constant_override("outline_size", 5)
+			goal_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			goal_label.anchor_left = float(pos2[0])
+			goal_label.anchor_top = float(pos2[1])
+			goal_label.anchor_right = float(pos2[0])
+			goal_label.anchor_bottom = float(pos2[1])
+			goal_label.offset_left = -110
+			goal_label.offset_top = 14
+			goal_label.offset_right = 110
+			goal_label.offset_bottom = 32
+			map.add_child(goal_label)
+	# Header strips: liberated count on the left, next unlock condition on the right.
+	var header_left := PanelContainer.new()
+	_anchor_control(header_left, 0.012, 0.018, 0.345, 0.10)
+	header_left.add_theme_stylebox_override("panel", _map_plate_style())
+	scene.add_child(header_left)
+	var header_left_label := _label("世界地図 ― 解放 %d / %d 地域" % [_map_unlocked_count(), store.data.stages.size()], 17, COLORS.parchment_light)
+	header_left_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	header_left.add_child(header_left_label)
+	var header_right := PanelContainer.new()
+	_anchor_control(header_right, 0.42, 0.018, 0.988, 0.10)
+	header_right.add_theme_stylebox_override("panel", _map_plate_style())
+	scene.add_child(header_right)
+	var unlock_text := "全ての地域が解放されています"
+	if _map_unlocked_count() < store.data.stages.size():
+		unlock_text = "次の解放条件：%s" % _map_next_unlock_text().trim_prefix("開放条件：")
+	var unlock_label := _label(unlock_text, 15, Color("ffcdbf"))
 	unlock_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	unlock_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	unlock_plate.add_child(unlock_label)
-	var route_hint := _label("村から街へ、そして城へ。\n各地の出会いと、巣穴で得た能力が道を開く。", 17, COLORS.muted)
-	_anchor_control(route_hint, 0.03, 0.90, 0.58, 0.99)
-	scene.add_child(route_hint)
-	var panel := PanelContainer.new()
-	_anchor_control(panel, 0.615, 0.035, 0.985, 0.975)
-	panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("111b12ee")))
-	scene.add_child(panel)
-	var stages := VBoxContainer.new()
-	stages.add_theme_constant_override("separation", 9)
-	panel.add_child(stages)
-	stages.add_child(_label("◆  探索する地域を選ぶ", 19, COLORS.cyan))
-	for stage in store.data.stages:
+	header_right.add_child(unlock_label)
+	# Bottom index strip: exact progress numbers and conditions for every
+	# region in compact rows. The painted nodes above are the primary
+	# selection UI; this strip is the detailed index, not a second map.
+	var strip := PanelContainer.new()
+	_anchor_control(strip, 0.012, 0.862, 0.988, 0.99)
+	strip.add_theme_stylebox_override("panel", _map_plate_style())
+	scene.add_child(strip)
+	var strip_rows := VBoxContainer.new()
+	strip_rows.add_theme_constant_override("separation", 5)
+	strip.add_child(strip_rows)
+	var strip_row: HBoxContainer = null
+	for stage_index in range(store.data.stages.size()):
+		if stage_index % 4 == 0:
+			strip_row = HBoxContainer.new()
+			strip_row.add_theme_constant_override("separation", 6)
+			strip_rows.add_child(strip_row)
+		var stage: Dictionary = store.data.stages[stage_index]
 		var guidance: Dictionary = model.stage_guidance(String(stage.id))
 		var runtime: Dictionary = model.state.stages[stage.id]
 		var unlocked := model.stage_is_available(String(stage.id))
@@ -1587,15 +1694,22 @@ func _show_map() -> void:
 		if unlocked:
 			label_text = "%s   /   進行 %d / %d" % [stage.displayName, runtime.progress, stage.clearProgress]
 		else:
-			label_text = "？？？   /   未開放\n" + String(guidance.get("detail", "解放条件を進める")).trim_prefix("開放条件：")
+			label_text = "%s   /   未開放" % stage.displayName
 		var button := _button(label_text, func(id = stage_id): _show_stage(id), stage_id == target_id)
 		GAME_UI.restyle_button_as_plate(button, "red" if stage_id == target_id else ("brown" if unlocked else "stone_dim"))
-		button.add_theme_font_size_override("font_size", 14)
+		button.add_theme_font_size_override("font_size", 12)
 		button.tooltip_text = String(guidance.get("detail", ""))
 		button.disabled = not unlocked
+		button.custom_minimum_size.y = 0
+		button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		button.size_flags_vertical = Control.SIZE_EXPAND_FILL
-		stages.add_child(button)
-	stages.add_child(_button("巣穴へ戻る", _show_base))
+		strip_row.add_child(button)
+	var back_button := _button("巣穴へ戻る", _show_base)
+	GAME_UI.restyle_button_as_plate(back_button, "stone_dark")
+	back_button.add_theme_font_size_override("font_size", 12)
+	back_button.custom_minimum_size = Vector2(110, 0)
+	back_button.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	strip_row.add_child(back_button)
 
 
 func _show_stage(stage_id: String) -> void:
