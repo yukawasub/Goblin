@@ -1,6 +1,7 @@
 extends Control
 
 const GAME_UI = preload("res://scripts/ui/game_theme.gd")
+const MAP_ROUTES = preload("res://scripts/ui/map_routes.gd")
 const EVENT_READER = preload("res://scripts/ui/event_reader.gd")
 const GOBLIN_SQUAD = preload("res://scripts/ui/goblin_squad.gd")
 
@@ -226,7 +227,7 @@ func _clear_content(immersive := false) -> VBoxContainer:
 		content_panel.add_child(box)
 		content_root = box
 	else:
-		content_panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("0b110cc9"), Color("536046")))
+		content_panel.add_theme_stylebox_override("panel", GAME_UI.panel_texture(Color(0.34, 0.33, 0.30, 1.0)))
 		var scroll := ScrollContainer.new()
 		scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -259,7 +260,7 @@ func _show_title() -> void:
 	scene.add_child(shade)
 	var title_panel := PanelContainer.new()
 	_anchor_control(title_panel, 0.05, 0.16, 0.53, 0.87)
-	title_panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("10170fe8")))
+	title_panel.add_theme_stylebox_override("panel", GAME_UI.panel_texture(Color(0.62, 0.58, 0.52, 1.0)))
 	scene.add_child(title_panel)
 	var menu := VBoxContainer.new()
 	menu.add_theme_constant_override("separation", 16)
@@ -277,6 +278,9 @@ func _show_title() -> void:
 	continue_button.disabled = not FileAccess.file_exists("user://save_campaign_v4.json")
 	menu.add_child(continue_button)
 	menu.add_child(_button(_menu_label("gallery", "イベントCG回想"), _show_event_gallery))
+	var endings_plate := _label("到達エンディング  %d / 5" % model.state.get("endingsUnlocked", []).size(), 14, COLORS.muted)
+	menu.add_child(endings_plate)
+	menu.add_child(_label("Ver. %s" % String(store.data.get("meta", {}).get("contentVersion", "")), 12, COLORS.muted))
 	var footnote := _label("探索  ─  イベント  ─  勢力強化  ─  城の攻略", 16, COLORS.parchment_light)
 	_anchor_control(footnote, 0.59, 0.87, 0.98, 0.97)
 	footnote.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -309,8 +313,10 @@ func _show_event_gallery() -> void:
 	var separator := HSeparator.new()
 	separator.add_theme_color_override("separator", COLORS.line)
 	box.add_child(separator)
-	var filters := HBoxContainer.new()
-	filters.add_theme_constant_override("separation", 8)
+	var filters := GridContainer.new()
+	filters.columns = 5
+	filters.add_theme_constant_override("h_separation", 8)
+	filters.add_theme_constant_override("v_separation", 8)
 	box.add_child(filters)
 	filters.add_child(_gallery_filter_button("全て", ""))
 	filters.add_child(_gallery_filter_button("物語", "story"))
@@ -927,6 +933,24 @@ func _show_character_event_selection() -> void:
 		var button := _button(String(character.get("displayName", character_id)), func(id = character_id): _start_character_event(id), not actions.is_empty())
 		button.disabled = actions.is_empty() and not bool(store.data.settings.get("debugToolsEnabled", false))
 		column.add_child(button)
+		var progress_card: Dictionary = model.state.characters.get(character_id, {})
+		var state_text := "捕獲済み"
+		var state_color: Color = COLORS.muted
+		if String(progress_card.get("pregnancyState", "none")) == "pregnant":
+			state_text = "妊娠中"
+			state_color = Color("d8a7e8")
+		elif String(progress_card.get("pregnancyState", "none")) == "recovering":
+			state_text = "回復中（あと%dターン）" % int(progress_card.get("recoveryTurnsRemaining", 0))
+			state_color = Color("e8cf8f")
+		elif int(progress_card.get("totalBirths", 0)) > 0:
+			state_text = "出産 %d回" % int(progress_card.get("totalBirths", 0))
+		column.add_child(_label(state_text, 13, state_color))
+		var haru_bar := _health_bar(Color("9a6fd0"))
+		haru_bar.custom_minimum_size.y = 8
+		haru_bar.max_value = 100
+		haru_bar.value = int(progress_card.get("conditionValues", {}).get("hara", 0))
+		column.add_child(haru_bar)
+		column.add_child(_label("孕値 %d / 100" % int(progress_card.get("conditionValues", {}).get("hara", 0)), 12, COLORS.muted))
 		column.add_child(_label("イベントを選べます" if not actions.is_empty() else "次のイベントを待っています", 13, COLORS.muted))
 	if model.state.characters.is_empty(): box.add_child(_label("探索や部下の報告からキャラクターが巣穴へ加わります。", 19, COLORS.muted))
 	_dock_continue("巣穴へ戻る", _show_base)
@@ -957,13 +981,19 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	column.add_child(_label(String(character.get("displayName", character_id)), 32, COLORS.parchment_light))
 	var growth_count := int(character.get("haraGeneration", {}).get("count", 1))
 	column.add_child(_label("孕値100（妊娠）→ ターン終了 → 出産イベントで ゴブリン +%d体" % growth_count, 16, COLORS.cyan))
-	var growth_bar := _health_bar(COLORS.cyan)
+	var growth_bar := _health_bar(Color("9a6fd0"))
 	growth_bar.max_value = int(stats.get("hara", {}).get("max", 100))
 	growth_bar.value = int(values.get("hara", 0))
 	column.add_child(growth_bar)
+	var bar_colors := {"ze": Color("d2a94e"), "kai": Color("7fae56"), "hara": Color("9a6fd0")}
 	for key in ["ze", "kai", "hara"]:
 		var definition: Dictionary = stats.get(key, {})
 		column.add_child(_label("%s   %d / %d" % [definition.get("displayName", String(key).to_upper()), values.get(key, 0), definition.get("max", 100)], 15, COLORS.muted))
+		var stat_bar := _health_bar(bar_colors[key])
+		stat_bar.custom_minimum_size.y = 9
+		stat_bar.max_value = int(definition.get("max", 100))
+		stat_bar.value = int(values.get(key, 0))
+		column.add_child(stat_bar)
 	column.add_child(HSeparator.new())
 	column.add_child(_label("イベントを選ぶ", 20, COLORS.cyan))
 	for action in actions:
@@ -1275,6 +1305,34 @@ func _show_map() -> void:
 	var map := GAME_UI.art(store.load_texture(String(store.data.settings.get("worldMapImageId", "map_01"))))
 	_anchor_control(map, 0, 0.16, 0.60, 0.90)
 	scene.add_child(map)
+	var routes = MAP_ROUTES.new()
+	routes.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_anchor_control(routes, 0, 0, 1, 1)
+	map.add_child(routes)
+	var route_points: Array = []
+	var reached := 0
+	for stage in store.data.stages:
+		var pos: Array = stage.get("mapPosition", [0.5, 0.5])
+		route_points.append(Vector2(float(pos[0]), float(pos[1])))
+		if model.stage_is_available(String(stage.id)):
+			reached += 1
+	routes.set_route(route_points, reached)
+	for stage in store.data.stages:
+		var pos2: Array = stage.get("mapPosition", [0.5, 0.5])
+		var unlocked2 := model.stage_is_available(String(stage.id))
+		var marker := _button("◆ " + String(stage.displayName), func(id = stage.id): _show_stage(id), unlocked2)
+		marker.add_theme_font_size_override("font_size", 13)
+		marker.disabled = not unlocked2
+		marker.tooltip_text = String(model.stage_guidance(String(stage.id)).get("detail", ""))
+		marker.anchor_left = float(pos2[0])
+		marker.anchor_top = float(pos2[1])
+		marker.anchor_right = float(pos2[0])
+		marker.anchor_bottom = float(pos2[1])
+		marker.offset_left = -64
+		marker.offset_top = 16
+		marker.offset_right = 64
+		marker.offset_bottom = 48
+		map.add_child(marker)
 	var title := _label(_menu_label("map", "ワールドマップ"), 34, COLORS.parchment_light)
 	_anchor_control(title, 0.03, 0.05, 0.59, 0.14)
 	scene.add_child(title)

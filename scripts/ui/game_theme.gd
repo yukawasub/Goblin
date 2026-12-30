@@ -6,6 +6,8 @@ const GOLD := Color("c8ac70")
 const TEXT := Color("f0eadb")
 const MUTED := Color("b4b8a2")
 const ICONS = preload("res://scripts/ui/engraved_icons.gd")
+const FONT_BOLD: Font = preload("res://assets/fonts/ZenOldMincho-Bold.ttf")
+const PANEL_TEXTURE: Texture2D = preload("res://assets/ui/nest_panel_texture.png")
 # Exported builds do not ship the raw .svg source inside the PCK (it is imported
 # as a texture), so FileAccess on res:// returns "". Keep the frame artwork
 # embedded here so the recolorable nine-patch works in every build flavour.
@@ -53,9 +55,34 @@ static func panel(fill: Color = Color("131813ed"), border: Color = GOLD) -> Styl
 	style.shadow_size = 4
 	return style
 
+static func panel_texture(tint: Color = Color(0.55, 0.52, 0.48, 1.0)) -> StyleBoxTexture:
+	var style := StyleBoxTexture.new()
+	style.texture = PANEL_TEXTURE
+	style.modulate_color = tint
+	for side in range(4): style.set_texture_margin(side, 28)
+	style.content_margin_left = 18
+	style.content_margin_right = 18
+	style.content_margin_top = 12
+	style.content_margin_bottom = 12
+	return style
+
+static func name_plate() -> StyleBoxFlat:
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color("2a1e12f2")
+	style.border_color = GOLD
+	style.set_border_width_all(1)
+	style.border_width_bottom = 3
+	style.content_margin_left = 16
+	style.content_margin_right = 16
+	style.content_margin_top = 5
+	style.content_margin_bottom = 5
+	return style
+
 static func label(copy: String, font_size: int = 18, color: Color = TEXT) -> Label:
 	var result := Label.new()
 	result.text = copy
+	if font_size >= 26:
+		result.add_theme_font_override("font", FONT_BOLD)
 	result.add_theme_font_size_override("font_size", font_size)
 	result.add_theme_color_override("font_color", color)
 	result.mouse_filter = Control.MOUSE_FILTER_IGNORE

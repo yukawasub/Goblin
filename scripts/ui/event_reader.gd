@@ -16,6 +16,7 @@ var elapsed := 0.0
 var moving := false
 var last_page := false
 var history_open := false
+var advance_mark: Label
 
 func setup(store, event_data: Dictionary, node_index: int, history: Array, reader_preferences: Dictionary) -> void:
 	preferences = reader_preferences
@@ -49,15 +50,25 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 	UI.anchor(dialogue, 0.035, 0.69, 0.965, 0.91)
 	dialogue.add_theme_stylebox_override("panel", UI.panel(Color("101711ed")))
 	add_child(dialogue)
+	var speaker_name := String(node.get("speaker", ""))
+	if not speaker_name.is_empty() and speaker_name != "地の文":
+		var plate := PanelContainer.new()
+		plate.name = "NamePlate"
+		plate.add_theme_stylebox_override("panel", UI.name_plate())
+		UI.anchor(plate, 0.055, 0.648, 0.42, 0.70)
+		add_child(plate)
+		var plate_label := UI.label(speaker_name, 19, Color("f4e8c5"))
+		plate_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		plate.add_child(plate_label)
 	var column := VBoxContainer.new()
 	column.add_theme_constant_override("separation", 7)
 	dialogue.add_child(column)
-	column.add_child(UI.label(String(node.get("speaker", "")), 18, UI.GOLD))
 	var scroll := ScrollContainer.new()
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	column.add_child(scroll)
 	copy = UI.label(String(node.get("text", "")), int(preferences.get("fontSize", 22)))
+	copy.add_theme_constant_override("line_spacing", 10)
 	copy.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	copy.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	copy.visible_characters = 0
@@ -67,6 +78,11 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 			_forward()
 			accept_event()
 	)
+	advance_mark = UI.label("▼", 16, UI.GOLD)
+	advance_mark.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	UI.anchor(advance_mark, 0.90, 0.845, 0.955, 0.90)
+	advance_mark.visible = false
+	add_child(advance_mark)
 	toolbar = HBoxContainer.new()
 	UI.anchor(toolbar, 0.035, 0.925, 0.965, 0.985)
 	toolbar.add_theme_constant_override("separation", 8)
@@ -126,6 +142,11 @@ func _process(delta: float) -> void:
 	if moving or history_open or not dialogue.visible: return
 	reveal += delta * 48.0
 	copy.visible_characters = mini(int(reveal), copy.text.length())
+	if advance_mark:
+		var done := copy.visible_characters >= copy.text.length()
+		advance_mark.visible = done and dialogue.visible
+		if done:
+			advance_mark.modulate.a = 0.45 + 0.55 * absf(sin(Time.get_ticks_msec() * 0.004))
 	if copy.visible_characters >= copy.text.length():
 		elapsed += delta
 		# Event completion stays explicit: it may resolve a turn or start a battle.
