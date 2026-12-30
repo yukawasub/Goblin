@@ -13,6 +13,14 @@ const BTN_NORMAL: Texture2D = preload("res://assets/ui/btn_normal.png")
 const BTN_HOVER: Texture2D = preload("res://assets/ui/btn_hover.png")
 const BTN_PRESSED: Texture2D = preload("res://assets/ui/btn_pressed.png")
 const BTN_ACCENT: Texture2D = preload("res://assets/ui/btn_accent.png")
+const BTN_SMALL: Texture2D = preload("res://assets/ui/btn_small.png")
+const PANEL_PARCHMENT: Texture2D = preload("res://assets/ui/panel_parchment.png")
+# Parchment-button ink colours (doujin parchment window style, 2026-12-30).
+const INK_PURPLE := Color("3c2340")
+const INK_PURPLE_HOVER := Color("7a1c66")
+const INK_PURPLE_PRESSED := Color("2a1730")
+const INK_DISABLED := Color("8a7d8c")
+const ACCENT_TEXT := Color("fff6ec")
 const PANEL_DARK: Texture2D = preload("res://assets/ui/panel_dark.png")
 const CARD_FRAME: Texture2D = preload("res://assets/ui/card_frame.png")
 const TEXTWINDOW: Texture2D = preload("res://assets/ui/textwindow.png")
@@ -42,23 +50,54 @@ static func button_frame(primary: bool, state: String = "normal") -> StyleBox:
 	if frames.has(key): return frames[key]
 	var style: StyleBoxTexture
 	if primary:
-		style = _tex_style(BTN_ACCENT, 40, 40, 16, 16)
-		if state == "hover": style.modulate_color = Color(1.18, 1.14, 1.1)
-		elif state == "pressed": style.modulate_color = Color(.72, .68, .66)
-		elif state == "disabled": style.modulate_color = Color(.48, .46, .46)
+		# Red stamp accent: keep the seal motif in the left margin intact.
+		style = _tex_style(BTN_ACCENT, 118, 16, 58, 58)
+		if state == "hover": style.modulate_color = Color(1.16, 1.1, 1.08)
+		elif state == "pressed": style.modulate_color = Color(.74, .7, .7)
+		elif state == "disabled": style.modulate_color = Color(.5, .48, .48)
+		style.content_margin_left = 124
+		style.content_margin_right = 18
 	else:
 		match state:
-			"hover": style = _tex_style(BTN_HOVER, 40, 40, 14, 14)
-			"pressed": style = _tex_style(BTN_PRESSED, 40, 40, 14, 14)
+			"hover": style = _tex_style(BTN_HOVER, 78, 78, 52, 52)
+			"pressed": style = _tex_style(BTN_PRESSED, 60, 60, 50, 50)
 			"disabled":
-				style = _tex_style(BTN_NORMAL, 40, 40, 14, 14)
-				style.modulate_color = Color(.45, .47, .44)
-			_: style = _tex_style(BTN_NORMAL, 40, 40, 14, 14)
-	style.content_margin_left = 22
-	style.content_margin_right = 22
+				style = _tex_style(BTN_NORMAL, 60, 60, 50, 50)
+				style.modulate_color = Color(.82, .8, .82)
+			_: style = _tex_style(BTN_NORMAL, 60, 60, 50, 50)
+		style.content_margin_left = 26
+		style.content_margin_right = 26
 	style.content_margin_top = 6
 	style.content_margin_bottom = 6
 	frames[key] = style
+	return style
+
+static func small_button_frame(state: String = "normal") -> StyleBox:
+	var key := "small" + state
+	if frames.has(key): return frames[key]
+	var style: StyleBoxTexture
+	match state:
+		"hover": style = _tex_style(BTN_SMALL, 44, 44, 38, 38)
+		"pressed": style = _tex_style(BTN_SMALL, 44, 44, 38, 38)
+		"disabled":
+			style = _tex_style(BTN_SMALL, 44, 44, 38, 38)
+			style.modulate_color = Color(.82, .8, .82)
+		_: style = _tex_style(BTN_SMALL, 44, 44, 38, 38)
+	if state == "hover": style.modulate_color = Color(1.1, 1.02, 1.08)
+	elif state == "pressed": style.modulate_color = Color(.8, .78, .8)
+	style.content_margin_left = 14
+	style.content_margin_right = 14
+	style.content_margin_top = 3
+	style.content_margin_bottom = 3
+	frames[key] = style
+	return style
+
+static func parchment_panel() -> StyleBoxTexture:
+	var style := _tex_style(PANEL_PARCHMENT, 120, 120, 120, 120)
+	style.content_margin_left = 60
+	style.content_margin_right = 60
+	style.content_margin_top = 46
+	style.content_margin_bottom = 46
 	return style
 
 static func _tint_from(fill: Color) -> Color:
@@ -165,15 +204,39 @@ static func button(copy: String, action: Callable, primary := false) -> Button:
 		result.add_theme_constant_override("h_separation", 9)
 	result.custom_minimum_size.y = 40
 	result.add_theme_font_size_override("font_size", 16)
-	result.add_theme_color_override("font_color", Color("f7ead2") if primary else TEXT)
-	result.add_theme_color_override("font_hover_color", TEXT)
-	result.add_theme_color_override("font_pressed_color", TEXT)
-	result.add_theme_color_override("font_disabled_color", Color("777e70"))
+	if primary:
+		result.add_theme_color_override("font_color", ACCENT_TEXT)
+		result.add_theme_color_override("font_hover_color", ACCENT_TEXT)
+		result.add_theme_color_override("font_pressed_color", Color("ffd9d0"))
+	else:
+		result.add_theme_color_override("font_color", INK_PURPLE)
+		result.add_theme_color_override("font_hover_color", INK_PURPLE_HOVER)
+		result.add_theme_color_override("font_pressed_color", INK_PURPLE_PRESSED)
+	result.add_theme_color_override("font_disabled_color", INK_DISABLED)
 	result.add_theme_stylebox_override("normal", button_frame(primary))
 	result.add_theme_stylebox_override("hover", button_frame(primary, "hover"))
 	result.add_theme_stylebox_override("pressed", button_frame(primary, "pressed"))
-	result.add_theme_stylebox_override("disabled", button_frame(false, "disabled"))
-	var focus := flat(Color.TRANSPARENT, Color("f1d598"))
+	result.add_theme_stylebox_override("disabled", button_frame(primary, "disabled"))
+	var focus := flat(Color.TRANSPARENT, Color("ff5f9e"))
+	focus.set_border_width_all(2)
+	result.add_theme_stylebox_override("focus", focus)
+	if action.is_valid(): result.pressed.connect(action)
+	return result
+
+static func small_button(copy: String, action: Callable) -> Button:
+	var result := Button.new()
+	result.text = copy
+	result.custom_minimum_size.y = 30
+	result.add_theme_font_size_override("font_size", 14)
+	result.add_theme_color_override("font_color", INK_PURPLE)
+	result.add_theme_color_override("font_hover_color", INK_PURPLE_HOVER)
+	result.add_theme_color_override("font_pressed_color", INK_PURPLE_PRESSED)
+	result.add_theme_color_override("font_disabled_color", INK_DISABLED)
+	result.add_theme_stylebox_override("normal", small_button_frame())
+	result.add_theme_stylebox_override("hover", small_button_frame("hover"))
+	result.add_theme_stylebox_override("pressed", small_button_frame("pressed"))
+	result.add_theme_stylebox_override("disabled", small_button_frame("disabled"))
+	var focus := flat(Color.TRANSPARENT, Color("ff5f9e"))
 	focus.set_border_width_all(2)
 	result.add_theme_stylebox_override("focus", focus)
 	if action.is_valid(): result.pressed.connect(action)
