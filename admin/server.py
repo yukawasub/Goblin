@@ -141,7 +141,7 @@ def normalize_character_schema(data: dict[str, Any]) -> dict[str, Any]:
                 action_id = ("action_a", "action_b", "action_c")[action_index]
                 action["id"] = action_id
                 action.setdefault("displayName", f"行動{'ABC'[action_index]}")
-                for variant, variant_label in (("default", "通常"), ("zeMax", "ZE最大"), ("kaiMax", "KAI最大")):
+                for variant, variant_label in (("default", "通常"), ("zeMax", "絶望値最大"), ("kaiMax", "快楽値最大")):
                     variant_data = action.setdefault(variant, {"eventId": "", "conditionDeltas": {"ze": 0, "kai": 0, "hara": 0}})
                     variant_data.setdefault("conditionDeltas", {"ze": 0, "kai": 0, "hara": 0})
                     previous_id = str(variant_data.get("eventId", ""))
@@ -211,7 +211,7 @@ def classify_event(event: dict[str, Any]) -> tuple[str, str, str]:
         match = re.search(r"_(\d+)$", event_id)
         return "hara_stage", "孕値段階", f"孕値{match.group(1)}到達" if match else ""
     if event_id.startswith("room_"):
-        for suffix, label in (("_default", "通常"), ("_zemax", "ZE最大"), ("_kaimax", "KAI最大")):
+        for suffix, label in (("_default", "通常"), ("_zemax", "絶望値段階"), ("_kaimax", "快楽値段階"), ("_ze_max", "絶望値最大"), ("_kai_max", "快楽値最大")):
             if event_id.endswith(suffix):
                 return "room", "部屋・行動", label
         return "room", "部屋・行動", ""

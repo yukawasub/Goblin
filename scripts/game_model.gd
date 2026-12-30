@@ -375,7 +375,7 @@ func debug_maximize_character_stat(character_id: String, stat_key: String) -> Di
 	if stat_key == "hara":
 		_queue_haru_milestones(character_id, hara_before_debug, maximum)
 	_log("Debug stat maximized: %s.%s" % [character_id, stat_key])
-	var stat_label := haru_display_name() if stat_key == "hara" else stat_key.to_upper()
+	var stat_label: String = haru_display_name() if stat_key == "hara" else String({"ze": "絶望値", "kai": "快楽値"}.get(stat_key, stat_key.to_upper()))
 	return {"ok": true, "message": "%s値を最大化しました（ターン・食料消費なし）。" % stat_label}
 
 
@@ -393,7 +393,7 @@ func debug_reset_character_stats(character_id: String) -> Dictionary:
 	progress["haruMilestonesReached"] = []
 	state.characters[character_id] = progress
 	_log("Debug stats reset: %s" % character_id)
-	return {"ok": true, "message": "ZE・KAI・孕値を初期値へ戻しました（ターン・食料消費なし）。"}
+	return {"ok": true, "message": "絶望値・快楽値・孕値を初期値へ戻しました（ターン・食料消費なし）。"}
 
 
 func complete_character_action(character_id: String, action_id: String) -> Dictionary:

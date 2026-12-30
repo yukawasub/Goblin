@@ -1275,6 +1275,195 @@
       "width": 1024,
       "height": 1536,
       "alt": "革鎧と斧を装備したゴブリン戦士"
+    },
+    {
+      "id": "cg_ze_max_village_girl_01",
+      "displayName": "ミナ・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_village_girl_01.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "ミナ・絶望値最大CG"
+    },
+    {
+      "id": "cg_ze_max_village_girl_02",
+      "displayName": "リタ・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_village_girl_02.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "リタ・絶望値最大CG"
+    },
+    {
+      "id": "cg_kai_max_village_girl_02",
+      "displayName": "リタ・快楽値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/kai_max_village_girl_02.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "リタ・快楽値最大CG"
+    },
+    {
+      "id": "cg_ze_max_mage_apprentice",
+      "displayName": "ルルナ・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_mage_apprentice.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "ルルナ・絶望値最大CG"
+    },
+    {
+      "id": "cg_ze_max_town_girl_01",
+      "displayName": "サラ・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_town_girl_01.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "サラ・絶望値最大CG"
+    },
+    {
+      "id": "cg_ze_max_town_girl_02",
+      "displayName": "ティア・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_town_girl_02.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "ティア・絶望値最大CG"
+    },
+    {
+      "id": "cg_kai_max_town_girl_02",
+      "displayName": "ティア・快楽値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/kai_max_town_girl_02.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "ティア・快楽値最大CG"
+    },
+    {
+      "id": "cg_ze_max_adventurer_apprentice",
+      "displayName": "カノン・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_adventurer_apprentice.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "カノン・絶望値最大CG"
+    },
+    {
+      "id": "cg_ze_max_swordswoman",
+      "displayName": "レイラ・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_swordswoman.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "レイラ・絶望値最大CG"
+    },
+    {
+      "id": "cg_kai_max_swordswoman",
+      "displayName": "レイラ・快楽値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/kai_max_swordswoman.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "レイラ・快楽値最大CG"
+    },
+    {
+      "id": "cg_ze_max_sister",
+      "displayName": "セレス・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_sister.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "セレス・絶望値最大CG"
+    },
+    {
+      "id": "cg_kai_max_sister",
+      "displayName": "セレス・快楽値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/kai_max_sister.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "セレス・快楽値最大CG"
+    },
+    {
+      "id": "cg_ze_max_mage",
+      "displayName": "エルミナ・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_mage.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "エルミナ・絶望値最大CG"
+    },
+    {
+      "id": "cg_ze_max_knight",
+      "displayName": "アーディス・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_knight.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "アーディス・絶望値最大CG"
+    },
+    {
+      "id": "cg_kai_max_knight",
+      "displayName": "アーディス・快楽値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/kai_max_knight.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "アーディス・快楽値最大CG"
+    },
+    {
+      "id": "cg_ze_max_maid",
+      "displayName": "メイファ・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_maid.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "メイファ・絶望値最大CG"
+    },
+    {
+      "id": "cg_kai_max_maid",
+      "displayName": "メイファ・快楽値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/kai_max_maid.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "メイファ・快楽値最大CG"
+    },
+    {
+      "id": "cg_ze_max_thief",
+      "displayName": "シルヴィ・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_thief.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "シルヴィ・絶望値最大CG"
+    },
+    {
+      "id": "cg_kai_max_thief",
+      "displayName": "シルヴィ・快楽値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/kai_max_thief.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "シルヴィ・快楽値最大CG"
+    },
+    {
+      "id": "cg_ze_max_princess",
+      "displayName": "リーリア・絶望値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/ze_max_princess.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "リーリア・絶望値最大CG"
+    },
+    {
+      "id": "cg_kai_max_princess",
+      "displayName": "リーリア・快楽値最大CG",
+      "type": "event_cg",
+      "path": "assets/generated/cg/kai_max_princess.png",
+      "width": 1024,
+      "height": 640,
+      "alt": "リーリア・快楽値最大CG"
     }
   ],
   "characters": [
@@ -1320,13 +1509,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -1514,7 +1705,7 @@
         {
           "id": "scene_room_village_girl_01_action_a_zemax",
           "eventId": "room_village_girl_01_action_a_zemax",
-          "displayName": "ミナ・行動A・対話・ZE最大",
+          "displayName": "ミナ・行動A・対話・絶望値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1527,7 +1718,7 @@
         {
           "id": "scene_room_village_girl_01_action_a_kaimax",
           "eventId": "room_village_girl_01_action_a_kaimax",
-          "displayName": "ミナ・行動A・対話・KAI最大",
+          "displayName": "ミナ・行動A・対話・快楽値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1553,7 +1744,7 @@
         {
           "id": "scene_room_village_girl_01_action_b_zemax",
           "eventId": "room_village_girl_01_action_b_zemax",
-          "displayName": "ミナ・行動B・訓練・ZE最大",
+          "displayName": "ミナ・行動B・訓練・絶望値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1566,7 +1757,7 @@
         {
           "id": "scene_room_village_girl_01_action_b_kaimax",
           "eventId": "room_village_girl_01_action_b_kaimax",
-          "displayName": "ミナ・行動B・訓練・KAI最大",
+          "displayName": "ミナ・行動B・訓練・快楽値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1592,7 +1783,7 @@
         {
           "id": "scene_room_village_girl_01_action_c_zemax",
           "eventId": "room_village_girl_01_action_c_zemax",
-          "displayName": "ミナ・行動C・生活支援・ZE最大",
+          "displayName": "ミナ・行動C・生活支援・絶望値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1605,7 +1796,7 @@
         {
           "id": "scene_room_village_girl_01_action_c_kaimax",
           "eventId": "room_village_girl_01_action_c_kaimax",
-          "displayName": "ミナ・行動C・生活支援・KAI最大",
+          "displayName": "ミナ・行動C・生活支援・快楽値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1631,7 +1822,7 @@
         {
           "id": "scene_room_village_girl_01_action_a_ze_max",
           "eventId": "room_village_girl_01_action_a_ze_max",
-          "displayName": "ミナ・行動A・対話・ZE最大",
+          "displayName": "ミナ・行動A・対話・絶望値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1644,7 +1835,7 @@
         {
           "id": "scene_room_village_girl_01_action_a_kai_max",
           "eventId": "room_village_girl_01_action_a_kai_max",
-          "displayName": "ミナ・行動A・対話・KAI最大",
+          "displayName": "ミナ・行動A・対話・快楽値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1657,7 +1848,7 @@
         {
           "id": "scene_room_village_girl_01_action_b_ze_max",
           "eventId": "room_village_girl_01_action_b_ze_max",
-          "displayName": "ミナ・行動B・訓練・ZE最大",
+          "displayName": "ミナ・行動B・訓練・絶望値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1670,7 +1861,7 @@
         {
           "id": "scene_room_village_girl_01_action_b_kai_max",
           "eventId": "room_village_girl_01_action_b_kai_max",
-          "displayName": "ミナ・行動B・訓練・KAI最大",
+          "displayName": "ミナ・行動B・訓練・快楽値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1683,7 +1874,7 @@
         {
           "id": "scene_room_village_girl_01_action_c_ze_max",
           "eventId": "room_village_girl_01_action_c_ze_max",
-          "displayName": "ミナ・行動C・生活支援・ZE最大",
+          "displayName": "ミナ・行動C・生活支援・絶望値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1696,7 +1887,7 @@
         {
           "id": "scene_room_village_girl_01_action_c_kai_max",
           "eventId": "room_village_girl_01_action_c_kai_max",
-          "displayName": "ミナ・行動C・生活支援・KAI最大",
+          "displayName": "ミナ・行動C・生活支援・快楽値最大",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1765,13 +1956,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -1959,7 +2152,7 @@
         {
           "id": "scene_room_village_girl_02_action_a_zemax",
           "eventId": "room_village_girl_02_action_a_zemax",
-          "displayName": "リタ・行動A・対話・ZE最大",
+          "displayName": "リタ・行動A・対話・絶望値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -1972,7 +2165,7 @@
         {
           "id": "scene_room_village_girl_02_action_a_kaimax",
           "eventId": "room_village_girl_02_action_a_kaimax",
-          "displayName": "リタ・行動A・対話・KAI最大",
+          "displayName": "リタ・行動A・対話・快楽値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -1998,7 +2191,7 @@
         {
           "id": "scene_room_village_girl_02_action_b_zemax",
           "eventId": "room_village_girl_02_action_b_zemax",
-          "displayName": "リタ・行動B・訓練・ZE最大",
+          "displayName": "リタ・行動B・訓練・絶望値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2011,7 +2204,7 @@
         {
           "id": "scene_room_village_girl_02_action_b_kaimax",
           "eventId": "room_village_girl_02_action_b_kaimax",
-          "displayName": "リタ・行動B・訓練・KAI最大",
+          "displayName": "リタ・行動B・訓練・快楽値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2037,7 +2230,7 @@
         {
           "id": "scene_room_village_girl_02_action_c_zemax",
           "eventId": "room_village_girl_02_action_c_zemax",
-          "displayName": "リタ・行動C・生活支援・ZE最大",
+          "displayName": "リタ・行動C・生活支援・絶望値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2050,7 +2243,7 @@
         {
           "id": "scene_room_village_girl_02_action_c_kaimax",
           "eventId": "room_village_girl_02_action_c_kaimax",
-          "displayName": "リタ・行動C・生活支援・KAI最大",
+          "displayName": "リタ・行動C・生活支援・快楽値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2076,7 +2269,7 @@
         {
           "id": "scene_room_village_girl_02_action_a_ze_max",
           "eventId": "room_village_girl_02_action_a_ze_max",
-          "displayName": "リタ・行動A・対話・ZE最大",
+          "displayName": "リタ・行動A・対話・絶望値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2089,7 +2282,7 @@
         {
           "id": "scene_room_village_girl_02_action_a_kai_max",
           "eventId": "room_village_girl_02_action_a_kai_max",
-          "displayName": "リタ・行動A・対話・KAI最大",
+          "displayName": "リタ・行動A・対話・快楽値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2102,7 +2295,7 @@
         {
           "id": "scene_room_village_girl_02_action_b_ze_max",
           "eventId": "room_village_girl_02_action_b_ze_max",
-          "displayName": "リタ・行動B・訓練・ZE最大",
+          "displayName": "リタ・行動B・訓練・絶望値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2115,7 +2308,7 @@
         {
           "id": "scene_room_village_girl_02_action_b_kai_max",
           "eventId": "room_village_girl_02_action_b_kai_max",
-          "displayName": "リタ・行動B・訓練・KAI最大",
+          "displayName": "リタ・行動B・訓練・快楽値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2128,7 +2321,7 @@
         {
           "id": "scene_room_village_girl_02_action_c_ze_max",
           "eventId": "room_village_girl_02_action_c_ze_max",
-          "displayName": "リタ・行動C・生活支援・ZE最大",
+          "displayName": "リタ・行動C・生活支援・絶望値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2141,7 +2334,7 @@
         {
           "id": "scene_room_village_girl_02_action_c_kai_max",
           "eventId": "room_village_girl_02_action_c_kai_max",
-          "displayName": "リタ・行動C・生活支援・KAI最大",
+          "displayName": "リタ・行動C・生活支援・快楽値最大",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -2214,13 +2407,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -2410,7 +2605,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_zemax",
           "eventId": "room_mage_apprentice_action_a_zemax",
-          "displayName": "ルルナ・行動A・対話・ZE最大",
+          "displayName": "ルルナ・行動A・対話・絶望値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2423,7 +2618,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_kaimax",
           "eventId": "room_mage_apprentice_action_a_kaimax",
-          "displayName": "ルルナ・行動A・対話・KAI最大",
+          "displayName": "ルルナ・行動A・対話・快楽値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2449,7 +2644,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_zemax",
           "eventId": "room_mage_apprentice_action_b_zemax",
-          "displayName": "ルルナ・行動B・訓練・ZE最大",
+          "displayName": "ルルナ・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2462,7 +2657,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_kaimax",
           "eventId": "room_mage_apprentice_action_b_kaimax",
-          "displayName": "ルルナ・行動B・訓練・KAI最大",
+          "displayName": "ルルナ・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2488,7 +2683,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_zemax",
           "eventId": "room_mage_apprentice_action_c_zemax",
-          "displayName": "ルルナ・行動C・生活支援・ZE最大",
+          "displayName": "ルルナ・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2501,7 +2696,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_kaimax",
           "eventId": "room_mage_apprentice_action_c_kaimax",
-          "displayName": "ルルナ・行動C・生活支援・KAI最大",
+          "displayName": "ルルナ・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2527,7 +2722,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_ze_max",
           "eventId": "room_mage_apprentice_action_a_ze_max",
-          "displayName": "ルルナ・行動A・対話・ZE最大",
+          "displayName": "ルルナ・行動A・対話・絶望値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2540,7 +2735,7 @@
         {
           "id": "scene_room_mage_apprentice_action_a_kai_max",
           "eventId": "room_mage_apprentice_action_a_kai_max",
-          "displayName": "ルルナ・行動A・対話・KAI最大",
+          "displayName": "ルルナ・行動A・対話・快楽値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2553,7 +2748,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_ze_max",
           "eventId": "room_mage_apprentice_action_b_ze_max",
-          "displayName": "ルルナ・行動B・訓練・ZE最大",
+          "displayName": "ルルナ・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2566,7 +2761,7 @@
         {
           "id": "scene_room_mage_apprentice_action_b_kai_max",
           "eventId": "room_mage_apprentice_action_b_kai_max",
-          "displayName": "ルルナ・行動B・訓練・KAI最大",
+          "displayName": "ルルナ・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2579,7 +2774,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_ze_max",
           "eventId": "room_mage_apprentice_action_c_ze_max",
-          "displayName": "ルルナ・行動C・生活支援・ZE最大",
+          "displayName": "ルルナ・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2592,7 +2787,7 @@
         {
           "id": "scene_room_mage_apprentice_action_c_kai_max",
           "eventId": "room_mage_apprentice_action_c_kai_max",
-          "displayName": "ルルナ・行動C・生活支援・KAI最大",
+          "displayName": "ルルナ・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -2679,13 +2874,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -2873,7 +3070,7 @@
         {
           "id": "scene_room_town_girl_01_action_a_zemax",
           "eventId": "room_town_girl_01_action_a_zemax",
-          "displayName": "サラ・行動A・対話・ZE最大",
+          "displayName": "サラ・行動A・対話・絶望値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -2886,7 +3083,7 @@
         {
           "id": "scene_room_town_girl_01_action_a_kaimax",
           "eventId": "room_town_girl_01_action_a_kaimax",
-          "displayName": "サラ・行動A・対話・KAI最大",
+          "displayName": "サラ・行動A・対話・快楽値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -2912,7 +3109,7 @@
         {
           "id": "scene_room_town_girl_01_action_b_zemax",
           "eventId": "room_town_girl_01_action_b_zemax",
-          "displayName": "サラ・行動B・訓練・ZE最大",
+          "displayName": "サラ・行動B・訓練・絶望値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -2925,7 +3122,7 @@
         {
           "id": "scene_room_town_girl_01_action_b_kaimax",
           "eventId": "room_town_girl_01_action_b_kaimax",
-          "displayName": "サラ・行動B・訓練・KAI最大",
+          "displayName": "サラ・行動B・訓練・快楽値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -2951,7 +3148,7 @@
         {
           "id": "scene_room_town_girl_01_action_c_zemax",
           "eventId": "room_town_girl_01_action_c_zemax",
-          "displayName": "サラ・行動C・生活支援・ZE最大",
+          "displayName": "サラ・行動C・生活支援・絶望値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -2964,7 +3161,7 @@
         {
           "id": "scene_room_town_girl_01_action_c_kaimax",
           "eventId": "room_town_girl_01_action_c_kaimax",
-          "displayName": "サラ・行動C・生活支援・KAI最大",
+          "displayName": "サラ・行動C・生活支援・快楽値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -2990,7 +3187,7 @@
         {
           "id": "scene_room_town_girl_01_action_a_ze_max",
           "eventId": "room_town_girl_01_action_a_ze_max",
-          "displayName": "サラ・行動A・対話・ZE最大",
+          "displayName": "サラ・行動A・対話・絶望値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -3003,7 +3200,7 @@
         {
           "id": "scene_room_town_girl_01_action_a_kai_max",
           "eventId": "room_town_girl_01_action_a_kai_max",
-          "displayName": "サラ・行動A・対話・KAI最大",
+          "displayName": "サラ・行動A・対話・快楽値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -3016,7 +3213,7 @@
         {
           "id": "scene_room_town_girl_01_action_b_ze_max",
           "eventId": "room_town_girl_01_action_b_ze_max",
-          "displayName": "サラ・行動B・訓練・ZE最大",
+          "displayName": "サラ・行動B・訓練・絶望値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -3029,7 +3226,7 @@
         {
           "id": "scene_room_town_girl_01_action_b_kai_max",
           "eventId": "room_town_girl_01_action_b_kai_max",
-          "displayName": "サラ・行動B・訓練・KAI最大",
+          "displayName": "サラ・行動B・訓練・快楽値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -3042,7 +3239,7 @@
         {
           "id": "scene_room_town_girl_01_action_c_ze_max",
           "eventId": "room_town_girl_01_action_c_ze_max",
-          "displayName": "サラ・行動C・生活支援・ZE最大",
+          "displayName": "サラ・行動C・生活支援・絶望値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -3055,7 +3252,7 @@
         {
           "id": "scene_room_town_girl_01_action_c_kai_max",
           "eventId": "room_town_girl_01_action_c_kai_max",
-          "displayName": "サラ・行動C・生活支援・KAI最大",
+          "displayName": "サラ・行動C・生活支援・快楽値最大",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -3142,13 +3339,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -3336,7 +3535,7 @@
         {
           "id": "scene_room_town_girl_02_action_a_zemax",
           "eventId": "room_town_girl_02_action_a_zemax",
-          "displayName": "ティア・行動A・対話・ZE最大",
+          "displayName": "ティア・行動A・対話・絶望値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3349,7 +3548,7 @@
         {
           "id": "scene_room_town_girl_02_action_a_kaimax",
           "eventId": "room_town_girl_02_action_a_kaimax",
-          "displayName": "ティア・行動A・対話・KAI最大",
+          "displayName": "ティア・行動A・対話・快楽値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3375,7 +3574,7 @@
         {
           "id": "scene_room_town_girl_02_action_b_zemax",
           "eventId": "room_town_girl_02_action_b_zemax",
-          "displayName": "ティア・行動B・訓練・ZE最大",
+          "displayName": "ティア・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3388,7 +3587,7 @@
         {
           "id": "scene_room_town_girl_02_action_b_kaimax",
           "eventId": "room_town_girl_02_action_b_kaimax",
-          "displayName": "ティア・行動B・訓練・KAI最大",
+          "displayName": "ティア・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3414,7 +3613,7 @@
         {
           "id": "scene_room_town_girl_02_action_c_zemax",
           "eventId": "room_town_girl_02_action_c_zemax",
-          "displayName": "ティア・行動C・生活支援・ZE最大",
+          "displayName": "ティア・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3427,7 +3626,7 @@
         {
           "id": "scene_room_town_girl_02_action_c_kaimax",
           "eventId": "room_town_girl_02_action_c_kaimax",
-          "displayName": "ティア・行動C・生活支援・KAI最大",
+          "displayName": "ティア・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3453,7 +3652,7 @@
         {
           "id": "scene_room_town_girl_02_action_a_ze_max",
           "eventId": "room_town_girl_02_action_a_ze_max",
-          "displayName": "ティア・行動A・対話・ZE最大",
+          "displayName": "ティア・行動A・対話・絶望値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3466,7 +3665,7 @@
         {
           "id": "scene_room_town_girl_02_action_a_kai_max",
           "eventId": "room_town_girl_02_action_a_kai_max",
-          "displayName": "ティア・行動A・対話・KAI最大",
+          "displayName": "ティア・行動A・対話・快楽値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3479,7 +3678,7 @@
         {
           "id": "scene_room_town_girl_02_action_b_ze_max",
           "eventId": "room_town_girl_02_action_b_ze_max",
-          "displayName": "ティア・行動B・訓練・ZE最大",
+          "displayName": "ティア・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3492,7 +3691,7 @@
         {
           "id": "scene_room_town_girl_02_action_b_kai_max",
           "eventId": "room_town_girl_02_action_b_kai_max",
-          "displayName": "ティア・行動B・訓練・KAI最大",
+          "displayName": "ティア・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3505,7 +3704,7 @@
         {
           "id": "scene_room_town_girl_02_action_c_ze_max",
           "eventId": "room_town_girl_02_action_c_ze_max",
-          "displayName": "ティア・行動C・生活支援・ZE最大",
+          "displayName": "ティア・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3518,7 +3717,7 @@
         {
           "id": "scene_room_town_girl_02_action_c_kai_max",
           "eventId": "room_town_girl_02_action_c_kai_max",
-          "displayName": "ティア・行動C・生活支援・KAI最大",
+          "displayName": "ティア・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -3587,13 +3786,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -3781,7 +3982,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_a_zemax",
           "eventId": "room_adventurer_apprentice_action_a_zemax",
-          "displayName": "冒険者・行動A・対話・ZE最大",
+          "displayName": "冒険者・行動A・対話・絶望値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3794,7 +3995,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_a_kaimax",
           "eventId": "room_adventurer_apprentice_action_a_kaimax",
-          "displayName": "冒険者・行動A・対話・KAI最大",
+          "displayName": "冒険者・行動A・対話・快楽値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3820,7 +4021,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_b_zemax",
           "eventId": "room_adventurer_apprentice_action_b_zemax",
-          "displayName": "冒険者・行動B・訓練・ZE最大",
+          "displayName": "冒険者・行動B・訓練・絶望値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3833,7 +4034,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_b_kaimax",
           "eventId": "room_adventurer_apprentice_action_b_kaimax",
-          "displayName": "冒険者・行動B・訓練・KAI最大",
+          "displayName": "冒険者・行動B・訓練・快楽値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3859,7 +4060,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_c_zemax",
           "eventId": "room_adventurer_apprentice_action_c_zemax",
-          "displayName": "冒険者・行動C・生活支援・ZE最大",
+          "displayName": "冒険者・行動C・生活支援・絶望値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3872,7 +4073,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_c_kaimax",
           "eventId": "room_adventurer_apprentice_action_c_kaimax",
-          "displayName": "冒険者・行動C・生活支援・KAI最大",
+          "displayName": "冒険者・行動C・生活支援・快楽値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3898,7 +4099,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_a_ze_max",
           "eventId": "room_adventurer_apprentice_action_a_ze_max",
-          "displayName": "冒険者・行動A・対話・ZE最大",
+          "displayName": "冒険者・行動A・対話・絶望値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3911,7 +4112,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_a_kai_max",
           "eventId": "room_adventurer_apprentice_action_a_kai_max",
-          "displayName": "冒険者・行動A・対話・KAI最大",
+          "displayName": "冒険者・行動A・対話・快楽値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3924,7 +4125,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_b_ze_max",
           "eventId": "room_adventurer_apprentice_action_b_ze_max",
-          "displayName": "冒険者・行動B・訓練・ZE最大",
+          "displayName": "冒険者・行動B・訓練・絶望値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3937,7 +4138,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_b_kai_max",
           "eventId": "room_adventurer_apprentice_action_b_kai_max",
-          "displayName": "冒険者・行動B・訓練・KAI最大",
+          "displayName": "冒険者・行動B・訓練・快楽値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3950,7 +4151,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_c_ze_max",
           "eventId": "room_adventurer_apprentice_action_c_ze_max",
-          "displayName": "冒険者・行動C・生活支援・ZE最大",
+          "displayName": "冒険者・行動C・生活支援・絶望値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3963,7 +4164,7 @@
         {
           "id": "scene_room_adventurer_apprentice_action_c_kai_max",
           "eventId": "room_adventurer_apprentice_action_c_kai_max",
-          "displayName": "冒険者・行動C・生活支援・KAI最大",
+          "displayName": "冒険者・行動C・生活支援・快楽値最大",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -4050,13 +4251,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -4244,7 +4447,7 @@
         {
           "id": "scene_room_swordswoman_action_a_zemax",
           "eventId": "room_swordswoman_action_a_zemax",
-          "displayName": "剣士・行動A・対話・ZE最大",
+          "displayName": "剣士・行動A・対話・絶望値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4257,7 +4460,7 @@
         {
           "id": "scene_room_swordswoman_action_a_kaimax",
           "eventId": "room_swordswoman_action_a_kaimax",
-          "displayName": "剣士・行動A・対話・KAI最大",
+          "displayName": "剣士・行動A・対話・快楽値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4283,7 +4486,7 @@
         {
           "id": "scene_room_swordswoman_action_b_zemax",
           "eventId": "room_swordswoman_action_b_zemax",
-          "displayName": "剣士・行動B・訓練・ZE最大",
+          "displayName": "剣士・行動B・訓練・絶望値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4296,7 +4499,7 @@
         {
           "id": "scene_room_swordswoman_action_b_kaimax",
           "eventId": "room_swordswoman_action_b_kaimax",
-          "displayName": "剣士・行動B・訓練・KAI最大",
+          "displayName": "剣士・行動B・訓練・快楽値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4322,7 +4525,7 @@
         {
           "id": "scene_room_swordswoman_action_c_zemax",
           "eventId": "room_swordswoman_action_c_zemax",
-          "displayName": "剣士・行動C・生活支援・ZE最大",
+          "displayName": "剣士・行動C・生活支援・絶望値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4335,7 +4538,7 @@
         {
           "id": "scene_room_swordswoman_action_c_kaimax",
           "eventId": "room_swordswoman_action_c_kaimax",
-          "displayName": "剣士・行動C・生活支援・KAI最大",
+          "displayName": "剣士・行動C・生活支援・快楽値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4361,7 +4564,7 @@
         {
           "id": "scene_room_swordswoman_action_a_ze_max",
           "eventId": "room_swordswoman_action_a_ze_max",
-          "displayName": "剣士・行動A・対話・ZE最大",
+          "displayName": "剣士・行動A・対話・絶望値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4374,7 +4577,7 @@
         {
           "id": "scene_room_swordswoman_action_a_kai_max",
           "eventId": "room_swordswoman_action_a_kai_max",
-          "displayName": "剣士・行動A・対話・KAI最大",
+          "displayName": "剣士・行動A・対話・快楽値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4387,7 +4590,7 @@
         {
           "id": "scene_room_swordswoman_action_b_ze_max",
           "eventId": "room_swordswoman_action_b_ze_max",
-          "displayName": "剣士・行動B・訓練・ZE最大",
+          "displayName": "剣士・行動B・訓練・絶望値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4400,7 +4603,7 @@
         {
           "id": "scene_room_swordswoman_action_b_kai_max",
           "eventId": "room_swordswoman_action_b_kai_max",
-          "displayName": "剣士・行動B・訓練・KAI最大",
+          "displayName": "剣士・行動B・訓練・快楽値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4413,7 +4616,7 @@
         {
           "id": "scene_room_swordswoman_action_c_ze_max",
           "eventId": "room_swordswoman_action_c_ze_max",
-          "displayName": "剣士・行動C・生活支援・ZE最大",
+          "displayName": "剣士・行動C・生活支援・絶望値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4426,7 +4629,7 @@
         {
           "id": "scene_room_swordswoman_action_c_kai_max",
           "eventId": "room_swordswoman_action_c_kai_max",
-          "displayName": "剣士・行動C・生活支援・KAI最大",
+          "displayName": "剣士・行動C・生活支援・快楽値最大",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -4513,13 +4716,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -4707,7 +4912,7 @@
         {
           "id": "scene_room_sister_action_a_zemax",
           "eventId": "room_sister_action_a_zemax",
-          "displayName": "シスター・行動A・対話・ZE最大",
+          "displayName": "シスター・行動A・対話・絶望値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4720,7 +4925,7 @@
         {
           "id": "scene_room_sister_action_a_kaimax",
           "eventId": "room_sister_action_a_kaimax",
-          "displayName": "シスター・行動A・対話・KAI最大",
+          "displayName": "シスター・行動A・対話・快楽値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4746,7 +4951,7 @@
         {
           "id": "scene_room_sister_action_b_zemax",
           "eventId": "room_sister_action_b_zemax",
-          "displayName": "シスター・行動B・訓練・ZE最大",
+          "displayName": "シスター・行動B・訓練・絶望値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4759,7 +4964,7 @@
         {
           "id": "scene_room_sister_action_b_kaimax",
           "eventId": "room_sister_action_b_kaimax",
-          "displayName": "シスター・行動B・訓練・KAI最大",
+          "displayName": "シスター・行動B・訓練・快楽値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4785,7 +4990,7 @@
         {
           "id": "scene_room_sister_action_c_zemax",
           "eventId": "room_sister_action_c_zemax",
-          "displayName": "シスター・行動C・生活支援・ZE最大",
+          "displayName": "シスター・行動C・生活支援・絶望値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4798,7 +5003,7 @@
         {
           "id": "scene_room_sister_action_c_kaimax",
           "eventId": "room_sister_action_c_kaimax",
-          "displayName": "シスター・行動C・生活支援・KAI最大",
+          "displayName": "シスター・行動C・生活支援・快楽値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4824,7 +5029,7 @@
         {
           "id": "scene_room_sister_action_a_ze_max",
           "eventId": "room_sister_action_a_ze_max",
-          "displayName": "シスター・行動A・対話・ZE最大",
+          "displayName": "シスター・行動A・対話・絶望値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4837,7 +5042,7 @@
         {
           "id": "scene_room_sister_action_a_kai_max",
           "eventId": "room_sister_action_a_kai_max",
-          "displayName": "シスター・行動A・対話・KAI最大",
+          "displayName": "シスター・行動A・対話・快楽値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4850,7 +5055,7 @@
         {
           "id": "scene_room_sister_action_b_ze_max",
           "eventId": "room_sister_action_b_ze_max",
-          "displayName": "シスター・行動B・訓練・ZE最大",
+          "displayName": "シスター・行動B・訓練・絶望値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4863,7 +5068,7 @@
         {
           "id": "scene_room_sister_action_b_kai_max",
           "eventId": "room_sister_action_b_kai_max",
-          "displayName": "シスター・行動B・訓練・KAI最大",
+          "displayName": "シスター・行動B・訓練・快楽値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4876,7 +5081,7 @@
         {
           "id": "scene_room_sister_action_c_ze_max",
           "eventId": "room_sister_action_c_ze_max",
-          "displayName": "シスター・行動C・生活支援・ZE最大",
+          "displayName": "シスター・行動C・生活支援・絶望値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4889,7 +5094,7 @@
         {
           "id": "scene_room_sister_action_c_kai_max",
           "eventId": "room_sister_action_c_kai_max",
-          "displayName": "シスター・行動C・生活支援・KAI最大",
+          "displayName": "シスター・行動C・生活支援・快楽値最大",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -4980,13 +5185,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -5176,7 +5383,7 @@
         {
           "id": "scene_room_mage_action_a_zemax",
           "eventId": "room_mage_action_a_zemax",
-          "displayName": "魔術師・行動A・対話・ZE最大",
+          "displayName": "魔術師・行動A・対話・絶望値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5189,7 +5396,7 @@
         {
           "id": "scene_room_mage_action_a_kaimax",
           "eventId": "room_mage_action_a_kaimax",
-          "displayName": "魔術師・行動A・対話・KAI最大",
+          "displayName": "魔術師・行動A・対話・快楽値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5215,7 +5422,7 @@
         {
           "id": "scene_room_mage_action_b_zemax",
           "eventId": "room_mage_action_b_zemax",
-          "displayName": "魔術師・行動B・訓練・ZE最大",
+          "displayName": "魔術師・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5228,7 +5435,7 @@
         {
           "id": "scene_room_mage_action_b_kaimax",
           "eventId": "room_mage_action_b_kaimax",
-          "displayName": "魔術師・行動B・訓練・KAI最大",
+          "displayName": "魔術師・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5254,7 +5461,7 @@
         {
           "id": "scene_room_mage_action_c_zemax",
           "eventId": "room_mage_action_c_zemax",
-          "displayName": "魔術師・行動C・生活支援・ZE最大",
+          "displayName": "魔術師・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5267,7 +5474,7 @@
         {
           "id": "scene_room_mage_action_c_kaimax",
           "eventId": "room_mage_action_c_kaimax",
-          "displayName": "魔術師・行動C・生活支援・KAI最大",
+          "displayName": "魔術師・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5293,7 +5500,7 @@
         {
           "id": "scene_room_mage_action_a_ze_max",
           "eventId": "room_mage_action_a_ze_max",
-          "displayName": "魔術師・行動A・対話・ZE最大",
+          "displayName": "魔術師・行動A・対話・絶望値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5306,7 +5513,7 @@
         {
           "id": "scene_room_mage_action_a_kai_max",
           "eventId": "room_mage_action_a_kai_max",
-          "displayName": "魔術師・行動A・対話・KAI最大",
+          "displayName": "魔術師・行動A・対話・快楽値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5319,7 +5526,7 @@
         {
           "id": "scene_room_mage_action_b_ze_max",
           "eventId": "room_mage_action_b_ze_max",
-          "displayName": "魔術師・行動B・訓練・ZE最大",
+          "displayName": "魔術師・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5332,7 +5539,7 @@
         {
           "id": "scene_room_mage_action_b_kai_max",
           "eventId": "room_mage_action_b_kai_max",
-          "displayName": "魔術師・行動B・訓練・KAI最大",
+          "displayName": "魔術師・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5345,7 +5552,7 @@
         {
           "id": "scene_room_mage_action_c_ze_max",
           "eventId": "room_mage_action_c_ze_max",
-          "displayName": "魔術師・行動C・生活支援・ZE最大",
+          "displayName": "魔術師・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5358,7 +5565,7 @@
         {
           "id": "scene_room_mage_action_c_kai_max",
           "eventId": "room_mage_action_c_kai_max",
-          "displayName": "魔術師・行動C・生活支援・KAI最大",
+          "displayName": "魔術師・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -5445,13 +5652,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -5639,7 +5848,7 @@
         {
           "id": "scene_room_knight_action_a_zemax",
           "eventId": "room_knight_action_a_zemax",
-          "displayName": "騎士・行動A・対話・ZE最大",
+          "displayName": "騎士・行動A・対話・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5652,7 +5861,7 @@
         {
           "id": "scene_room_knight_action_a_kaimax",
           "eventId": "room_knight_action_a_kaimax",
-          "displayName": "騎士・行動A・対話・KAI最大",
+          "displayName": "騎士・行動A・対話・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5678,7 +5887,7 @@
         {
           "id": "scene_room_knight_action_b_zemax",
           "eventId": "room_knight_action_b_zemax",
-          "displayName": "騎士・行動B・訓練・ZE最大",
+          "displayName": "騎士・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5691,7 +5900,7 @@
         {
           "id": "scene_room_knight_action_b_kaimax",
           "eventId": "room_knight_action_b_kaimax",
-          "displayName": "騎士・行動B・訓練・KAI最大",
+          "displayName": "騎士・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5717,7 +5926,7 @@
         {
           "id": "scene_room_knight_action_c_zemax",
           "eventId": "room_knight_action_c_zemax",
-          "displayName": "騎士・行動C・生活支援・ZE最大",
+          "displayName": "騎士・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5730,7 +5939,7 @@
         {
           "id": "scene_room_knight_action_c_kaimax",
           "eventId": "room_knight_action_c_kaimax",
-          "displayName": "騎士・行動C・生活支援・KAI最大",
+          "displayName": "騎士・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5756,7 +5965,7 @@
         {
           "id": "scene_room_knight_action_a_ze_max",
           "eventId": "room_knight_action_a_ze_max",
-          "displayName": "騎士・行動A・対話・ZE最大",
+          "displayName": "騎士・行動A・対話・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5769,7 +5978,7 @@
         {
           "id": "scene_room_knight_action_a_kai_max",
           "eventId": "room_knight_action_a_kai_max",
-          "displayName": "騎士・行動A・対話・KAI最大",
+          "displayName": "騎士・行動A・対話・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5782,7 +5991,7 @@
         {
           "id": "scene_room_knight_action_b_ze_max",
           "eventId": "room_knight_action_b_ze_max",
-          "displayName": "騎士・行動B・訓練・ZE最大",
+          "displayName": "騎士・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5795,7 +6004,7 @@
         {
           "id": "scene_room_knight_action_b_kai_max",
           "eventId": "room_knight_action_b_kai_max",
-          "displayName": "騎士・行動B・訓練・KAI最大",
+          "displayName": "騎士・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5808,7 +6017,7 @@
         {
           "id": "scene_room_knight_action_c_ze_max",
           "eventId": "room_knight_action_c_ze_max",
-          "displayName": "騎士・行動C・生活支援・ZE最大",
+          "displayName": "騎士・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5821,7 +6030,7 @@
         {
           "id": "scene_room_knight_action_c_kai_max",
           "eventId": "room_knight_action_c_kai_max",
-          "displayName": "騎士・行動C・生活支援・KAI最大",
+          "displayName": "騎士・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5908,13 +6117,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -6102,7 +6313,7 @@
         {
           "id": "scene_room_maid_action_a_zemax",
           "eventId": "room_maid_action_a_zemax",
-          "displayName": "メイファ・行動A・対話・ZE最大",
+          "displayName": "メイファ・行動A・対話・絶望値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6115,7 +6326,7 @@
         {
           "id": "scene_room_maid_action_a_kaimax",
           "eventId": "room_maid_action_a_kaimax",
-          "displayName": "メイファ・行動A・対話・KAI最大",
+          "displayName": "メイファ・行動A・対話・快楽値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6141,7 +6352,7 @@
         {
           "id": "scene_room_maid_action_b_zemax",
           "eventId": "room_maid_action_b_zemax",
-          "displayName": "メイファ・行動B・訓練・ZE最大",
+          "displayName": "メイファ・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6154,7 +6365,7 @@
         {
           "id": "scene_room_maid_action_b_kaimax",
           "eventId": "room_maid_action_b_kaimax",
-          "displayName": "メイファ・行動B・訓練・KAI最大",
+          "displayName": "メイファ・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6180,7 +6391,7 @@
         {
           "id": "scene_room_maid_action_c_zemax",
           "eventId": "room_maid_action_c_zemax",
-          "displayName": "メイファ・行動C・生活支援・ZE最大",
+          "displayName": "メイファ・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6193,7 +6404,7 @@
         {
           "id": "scene_room_maid_action_c_kaimax",
           "eventId": "room_maid_action_c_kaimax",
-          "displayName": "メイファ・行動C・生活支援・KAI最大",
+          "displayName": "メイファ・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6219,7 +6430,7 @@
         {
           "id": "scene_room_maid_action_a_ze_max",
           "eventId": "room_maid_action_a_ze_max",
-          "displayName": "メイファ・行動A・対話・ZE最大",
+          "displayName": "メイファ・行動A・対話・絶望値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6232,7 +6443,7 @@
         {
           "id": "scene_room_maid_action_a_kai_max",
           "eventId": "room_maid_action_a_kai_max",
-          "displayName": "メイファ・行動A・対話・KAI最大",
+          "displayName": "メイファ・行動A・対話・快楽値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6245,7 +6456,7 @@
         {
           "id": "scene_room_maid_action_b_ze_max",
           "eventId": "room_maid_action_b_ze_max",
-          "displayName": "メイファ・行動B・訓練・ZE最大",
+          "displayName": "メイファ・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6258,7 +6469,7 @@
         {
           "id": "scene_room_maid_action_b_kai_max",
           "eventId": "room_maid_action_b_kai_max",
-          "displayName": "メイファ・行動B・訓練・KAI最大",
+          "displayName": "メイファ・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6271,7 +6482,7 @@
         {
           "id": "scene_room_maid_action_c_ze_max",
           "eventId": "room_maid_action_c_ze_max",
-          "displayName": "メイファ・行動C・生活支援・ZE最大",
+          "displayName": "メイファ・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6284,7 +6495,7 @@
         {
           "id": "scene_room_maid_action_c_kai_max",
           "eventId": "room_maid_action_c_kai_max",
-          "displayName": "メイファ・行動C・生活支援・KAI最大",
+          "displayName": "メイファ・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -6371,13 +6582,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -6565,7 +6778,7 @@
         {
           "id": "scene_room_thief_action_a_zemax",
           "eventId": "room_thief_action_a_zemax",
-          "displayName": "シルヴィ・行動A・対話・ZE最大",
+          "displayName": "シルヴィ・行動A・対話・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6578,7 +6791,7 @@
         {
           "id": "scene_room_thief_action_a_kaimax",
           "eventId": "room_thief_action_a_kaimax",
-          "displayName": "シルヴィ・行動A・対話・KAI最大",
+          "displayName": "シルヴィ・行動A・対話・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6604,7 +6817,7 @@
         {
           "id": "scene_room_thief_action_b_zemax",
           "eventId": "room_thief_action_b_zemax",
-          "displayName": "シルヴィ・行動B・訓練・ZE最大",
+          "displayName": "シルヴィ・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6617,7 +6830,7 @@
         {
           "id": "scene_room_thief_action_b_kaimax",
           "eventId": "room_thief_action_b_kaimax",
-          "displayName": "シルヴィ・行動B・訓練・KAI最大",
+          "displayName": "シルヴィ・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6643,7 +6856,7 @@
         {
           "id": "scene_room_thief_action_c_zemax",
           "eventId": "room_thief_action_c_zemax",
-          "displayName": "シルヴィ・行動C・生活支援・ZE最大",
+          "displayName": "シルヴィ・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6656,7 +6869,7 @@
         {
           "id": "scene_room_thief_action_c_kaimax",
           "eventId": "room_thief_action_c_kaimax",
-          "displayName": "シルヴィ・行動C・生活支援・KAI最大",
+          "displayName": "シルヴィ・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6682,7 +6895,7 @@
         {
           "id": "scene_room_thief_action_a_ze_max",
           "eventId": "room_thief_action_a_ze_max",
-          "displayName": "シルヴィ・行動A・対話・ZE最大",
+          "displayName": "シルヴィ・行動A・対話・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6695,7 +6908,7 @@
         {
           "id": "scene_room_thief_action_a_kai_max",
           "eventId": "room_thief_action_a_kai_max",
-          "displayName": "シルヴィ・行動A・対話・KAI最大",
+          "displayName": "シルヴィ・行動A・対話・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6708,7 +6921,7 @@
         {
           "id": "scene_room_thief_action_b_ze_max",
           "eventId": "room_thief_action_b_ze_max",
-          "displayName": "シルヴィ・行動B・訓練・ZE最大",
+          "displayName": "シルヴィ・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6721,7 +6934,7 @@
         {
           "id": "scene_room_thief_action_b_kai_max",
           "eventId": "room_thief_action_b_kai_max",
-          "displayName": "シルヴィ・行動B・訓練・KAI最大",
+          "displayName": "シルヴィ・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6734,7 +6947,7 @@
         {
           "id": "scene_room_thief_action_c_ze_max",
           "eventId": "room_thief_action_c_ze_max",
-          "displayName": "シルヴィ・行動C・生活支援・ZE最大",
+          "displayName": "シルヴィ・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6747,7 +6960,7 @@
         {
           "id": "scene_room_thief_action_c_kai_max",
           "eventId": "room_thief_action_c_kai_max",
-          "displayName": "シルヴィ・行動C・生活支援・KAI最大",
+          "displayName": "シルヴィ・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -6834,13 +7047,15 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "ze_max"
+          "maxState": "ze_max",
+          "displayName": "絶望値"
         },
         "kai": {
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "kai_max"
+          "maxState": "kai_max",
+          "displayName": "快楽値"
         },
         "hara": {
           "initial": 0,
@@ -7028,7 +7243,7 @@
         {
           "id": "scene_room_princess_action_a_zemax",
           "eventId": "room_princess_action_a_zemax",
-          "displayName": "姫・行動A・対話・ZE最大",
+          "displayName": "姫・行動A・対話・絶望値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7041,7 +7256,7 @@
         {
           "id": "scene_room_princess_action_a_kaimax",
           "eventId": "room_princess_action_a_kaimax",
-          "displayName": "姫・行動A・対話・KAI最大",
+          "displayName": "姫・行動A・対話・快楽値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7067,7 +7282,7 @@
         {
           "id": "scene_room_princess_action_b_zemax",
           "eventId": "room_princess_action_b_zemax",
-          "displayName": "姫・行動B・訓練・ZE最大",
+          "displayName": "姫・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7080,7 +7295,7 @@
         {
           "id": "scene_room_princess_action_b_kaimax",
           "eventId": "room_princess_action_b_kaimax",
-          "displayName": "姫・行動B・訓練・KAI最大",
+          "displayName": "姫・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7106,7 +7321,7 @@
         {
           "id": "scene_room_princess_action_c_zemax",
           "eventId": "room_princess_action_c_zemax",
-          "displayName": "姫・行動C・生活支援・ZE最大",
+          "displayName": "姫・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7119,7 +7334,7 @@
         {
           "id": "scene_room_princess_action_c_kaimax",
           "eventId": "room_princess_action_c_kaimax",
-          "displayName": "姫・行動C・生活支援・KAI最大",
+          "displayName": "姫・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7145,7 +7360,7 @@
         {
           "id": "scene_room_princess_action_a_ze_max",
           "eventId": "room_princess_action_a_ze_max",
-          "displayName": "姫・行動A・対話・ZE最大",
+          "displayName": "姫・行動A・対話・絶望値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7158,7 +7373,7 @@
         {
           "id": "scene_room_princess_action_a_kai_max",
           "eventId": "room_princess_action_a_kai_max",
-          "displayName": "姫・行動A・対話・KAI最大",
+          "displayName": "姫・行動A・対話・快楽値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7171,7 +7386,7 @@
         {
           "id": "scene_room_princess_action_b_ze_max",
           "eventId": "room_princess_action_b_ze_max",
-          "displayName": "姫・行動B・訓練・ZE最大",
+          "displayName": "姫・行動B・訓練・絶望値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7184,7 +7399,7 @@
         {
           "id": "scene_room_princess_action_b_kai_max",
           "eventId": "room_princess_action_b_kai_max",
-          "displayName": "姫・行動B・訓練・KAI最大",
+          "displayName": "姫・行動B・訓練・快楽値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7197,7 +7412,7 @@
         {
           "id": "scene_room_princess_action_c_ze_max",
           "eventId": "room_princess_action_c_ze_max",
-          "displayName": "姫・行動C・生活支援・ZE最大",
+          "displayName": "姫・行動C・生活支援・絶望値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7210,7 +7425,7 @@
         {
           "id": "scene_room_princess_action_c_kai_max",
           "eventId": "room_princess_action_c_kai_max",
-          "displayName": "姫・行動C・生活支援・KAI最大",
+          "displayName": "姫・行動C・生活支援・快楽値最大",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -7266,7 +7481,7 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「あ、あの……私、ミナって言います。畑仕事なら任せてください。……ゴブリンさんって、思ったより目が優しいんですね」――そう言ってから、自分の失言に震えた。",
+          "text": "巣穴の奥の部屋に連れ込まれたミナは、土壁を背に震えていた。王の言葉が、逃げ場のない静けさの中で低く響く。「あ、あの……放してください……。姉さんが、きっと迎えに……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7285,14 +7500,14 @@
     },
     {
       "id": "room_village_girl_01_action_a_zemax",
-      "displayName": "ミナ・行動A・対話・ZE最大",
+      "displayName": "ミナ・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「も、もう平気です……たぶん。怖い時こそ深呼吸って、姉さんが……。ねえ、村のみんな、無事だといいな……」",
+          "text": "絶望が静かに積もっていく。ミナは王の言葉を聞いているのか、いないのか、虚ろな目で壁を見ていた。「……もう、誰も来ないですよね。分かってるのに、耳だけが洞窟の入り口を向いてるんです……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7311,14 +7526,14 @@
     },
     {
       "id": "room_village_girl_01_action_a_kaimax",
-      "displayName": "ミナ・行動A・対話・KAI最大",
+      "displayName": "ミナ・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「……なんでしょう。声をかけられるだけで、心臓がうるさくて……。畑仕事の時より、ずっと……変な感じがするんです」",
+          "text": "巣穴の部屋。王の言葉を聞くミナの頬が、日に日に火照るようになっていた。抵抗の言葉は、もう形だけだ。「……だめ、です。怖いはずなのに、声をかけられると、体が勝手に、ほっとしちゃう……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7344,7 +7559,7 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「き、訓練ですか……？　私、鍬しか持ったことなくて……。……で、でも、言われた通りにはやります。怒らないでください……」",
+          "text": "巣穴の決まりを体に覚え込ませる時間だ。ミナは俯き、王の声だけが部屋を支配していた。「あ、あの……放してください……。姉さんが、きっと迎えに……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7363,14 +7578,14 @@
     },
     {
       "id": "room_village_girl_01_action_b_zemax",
-      "displayName": "ミナ・行動B・訓練・ZE最大",
+      "displayName": "ミナ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「見てください、構えが前より様になってきたって、自分でも分かります！　……へへ、褒めてもらえると、嬉しいです」",
+          "text": "繰り返される巣穴の躾。ミナの瞳は、もう何も映していないように見えた。「……もう、誰も来ないですよね。分かってるのに、耳だけが洞窟の入り口を向いてるんです……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7389,14 +7604,14 @@
     },
     {
       "id": "room_village_girl_01_action_b_kaimax",
-      "displayName": "ミナ・行動B・訓練・KAI最大",
+      "displayName": "ミナ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「……訓練のあと、手当てしてくれるの、なんでですか。……優しくされると、抵抗する理由が、減っていくんです……」",
+          "text": "訓練と称した躾の中で、ミナは自分の変化に気づき、目を伏せた。頬の熱は、誤魔化せなかった。「……だめ、です。怖いはずなのに、声をかけられると、体が勝手に、ほっとしちゃう……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7422,7 +7637,7 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「お洗濯と掃除、終わりました。お水も汲んできましたよ。……巣穴って、意外と居心地がいいんですね」――言い終えて、帰る場所を思い出せない自分に気づいた。",
+          "text": "夜、王の寝所に召されたミナが、連れ込まれた巣穴の奥で小さく震えていた。扉の閉まる音が、静かに響いた。「あ、あの……放してください……。姉さんが、きっと迎えに……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7441,14 +7656,14 @@
     },
     {
       "id": "room_village_girl_01_action_c_zemax",
-      "displayName": "ミナ・行動C・生活支援・ZE最大",
+      "displayName": "ミナ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「夜、眠れないんです。……隣の部屋の音がすると、私の番はいつだろうって……。あ、いえ、違うんです、怖いだけ……たぶん」",
+          "text": "王の寝所に連れ込まれたミナの体から、力が抜けていた。絶望は、音もなく人を変えていく。「……もう、誰も来ないですよね。分かってるのに、耳だけが洞窟の入り口を向いてるんです……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7467,14 +7682,14 @@
     },
     {
       "id": "room_village_girl_01_action_c_kaimax",
-      "displayName": "ミナ・行動C・生活支援・KAI最大",
+      "displayName": "ミナ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「……王様の手、大きいですね。頭を撫でられるの、嫌いじゃないです。……むしろ、その、もっと……。……私、壊れちゃったのかな」",
+          "text": "夜伽に召されたミナの足取りは、以前より迷いがなかった。巣穴の奥へ連れられながら、彼女の体は期待に震えていた。「……だめ、です。怖いはずなのに、声をかけられると、体が勝手に、ほっとしちゃう……」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -7549,7 +7764,7 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "「話があるなら聞くわ。でも、ミナには近づかないで。……私が、代わりに何でも聞くから」",
+          "text": "捕らえられ、巣穴に連れ込まれたリタの前に、王がゆっくりと座る。言葉の一つひとつが、縄のように彼女を縛っていく。「ミナには手を出さないで。……私で済む話なら、私が相手をする」",
           "eventCgId": "village_adult_02_frightened"
         }
       ],
@@ -7568,14 +7783,14 @@
     },
     {
       "id": "room_village_girl_02_action_a_zemax",
-      "displayName": "リタ・行動A・対話・ZE最大",
+      "displayName": "リタ・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「……巣穴の暮らしにも、決まりは必要よ。水場の順番、決めさせて。……従うんじゃない、回すためよ」",
+          "text": "巣穴に連れ込まれてから、幾度夜を越えただろう。リタの瞳から、少しずつ光が失われていく。王の言葉にも、反応が鈍い。「……守る、って言い続けてきたけど。……この巣穴じゃ、私の言葉なんて、何の盾にもならないのね……」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -7594,14 +7809,14 @@
     },
     {
       "id": "room_village_girl_02_action_a_kaimax",
-      "displayName": "リタ・行動A・対話・KAI最大",
+      "displayName": "リタ・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「……妹の前では平気な顔ができるのに、あなたの前だと声が震える。……責任、取ってよね」",
+          "text": "巣穴の部屋。王の言葉を聞くリタの頬が、日に日に火照るようになっていた。抵抗の言葉は、もう形だけだ。「……毅然としてなきゃいけないのに。……あなたの手が離れると、逆に不安になるなんて……姉として、失格ね……」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -7627,7 +7842,7 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "「訓練？　村の女を舐めないで。鍬仕事で鍛えた腕よ。……でも、負けたら大人しく従う。それが条件」",
+          "text": "巣穴での躾が始まる。連れ込まれたリタは、王の前に立たされ、震える膝で号令を聞いていた。「ミナには手を出さないで。……私で済む話なら、私が相手をする」",
           "eventCgId": "village_adult_02_frightened"
         }
       ],
@@ -7646,14 +7861,14 @@
     },
     {
       "id": "room_village_girl_02_action_b_zemax",
-      "displayName": "リタ・行動B・訓練・ZE最大",
+      "displayName": "リタ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「隊列の乱れは命取りよ。私が後ろから締めるわ。……ほら、皆の動きが揃ってきた」",
+          "text": "訓練場に連れ出されたリタの動きは正確だが、そこに意志はない。王は満足げにその様子を見ていた。「……守る、って言い続けてきたけど。……この巣穴じゃ、私の言葉なんて、何の盾にもならないのね……」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -7672,14 +7887,14 @@
     },
     {
       "id": "room_village_girl_02_action_b_kaimax",
-      "displayName": "リタ・行動B・訓練・KAI最大",
+      "displayName": "リタ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「……訓練の後の手当て、他の子にもしてるの？　……してないなら、いい。……私だけなら、悪くない気分」",
+          "text": "躾の最中、リタの呼吸が乱れる。訓練のはずの時間が、彼女の体に別の意味を持ち始めていた。王は見逃さない。「……毅然としてなきゃいけないのに。……あなたの手が離れると、逆に不安になるなんて……姉として、失格ね……」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -7705,7 +7920,7 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "「部屋の掃除は済ませたわ。……ミナと同じ棟にしてくれたのは、感謝してる。あの子は、私がいないと眠れないの」",
+          "text": "巣穴の夜は長い。王に呼ばれたリタは、震える足で自ら扉を開けた。逃げるという選択肢は、もう残っていない。「ミナには手を出さないで。……私で済む話なら、私が相手をする」",
           "eventCgId": "village_adult_02_frightened"
         }
       ],
@@ -7724,14 +7939,14 @@
     },
     {
       "id": "room_village_girl_02_action_c_zemax",
-      "displayName": "リタ・行動C・生活支援・ZE最大",
+      "displayName": "リタ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「夜になると、壁の向こうが気になって眠れないの。……順番とか、そういうのじゃなくて。……私も、呼ばれたいのかもしれない」",
+          "text": "夜伽に召されても、リタは抵抗しなくなった。されるがままに巣穴の奥へ連れられ、静かに目を伏せる。「……守る、って言い続けてきたけど。……この巣穴じゃ、私の言葉なんて、何の盾にもならないのね……」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -7750,14 +7965,14 @@
     },
     {
       "id": "room_village_girl_02_action_c_kaimax",
-      "displayName": "リタ・行動C・生活支援・KAI最大",
+      "displayName": "リタ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「……体が熱を持つの。孕値のせい？　それとも……。医者じゃあるまいし、答えは分かってるくせに」",
+          "text": "巣穴の夜。王を待つ時間が、リタの中でいつの間にか一番長い時間になっていた。扉の音に、体が先に反応する。「……毅然としてなきゃいけないのに。……あなたの手が離れると、逆に不安になるなんて……姉として、失格ね……」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -7832,7 +8047,7 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "「何見てるんだよ。……あたしはカノン。冒険者だ。捕まったくらいで、名前まで取られた気はないからな」",
+          "text": "巣穴の奥の部屋に連れ込まれたカノンは、土壁を背に震えていた。王の言葉が、逃げ場のない静けさの中で低く響く。「離せっ、まだ負けてない！　こんな巣穴、絶対に抜け出してやるからな！」",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         }
       ],
@@ -7851,14 +8066,14 @@
     },
     {
       "id": "room_adventurer_apprentice_action_a_zemax",
-      "displayName": "冒険者・行動A・対話・ZE最大",
+      "displayName": "冒険者・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「街道の地図、頭に入ってるよ。近道も、危ない場所も。……探索の相棒には、あたしを選んで損はないって！」",
+          "text": "巣穴に連れ込まれてから、幾度夜を越えただろう。カノンの瞳から、少しずつ光が失われていく。王の言葉にも、反応が鈍い。「……抜け出す、って言い続けてるけどさ。……足が、もう言うこと聞かないんだ。……心より先に、体が諦めてる……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -7877,14 +8092,14 @@
     },
     {
       "id": "room_adventurer_apprentice_action_a_kaimax",
-      "displayName": "冒険者・行動A・対話・KAI最大",
+      "displayName": "冒険者・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「……王様に睨まれると、背筋がぞくってする。怖いんじゃない。……戦いの前の、あの感じに似てるんだ」",
+          "text": "巣穴の部屋。王の言葉を聞くカノンの頬が、日に日に火照るようになっていた。抵抗の言葉は、もう形だけだ。「……ちくしょう、なんであんたの顔見ると、構えてた拳が緩むんだよ……。……これ、卑怯だろ……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -7910,7 +8125,7 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "「訓練？　望むところだ。あたしを倒せたら、少しは見直してやる。……まあ、無理だろうけどな」",
+          "text": "巣穴の決まりを体に覚え込ませる時間だ。カノンは俯き、王の声だけが部屋を支配していた。「離せっ、まだ負けてない！　こんな巣穴、絶対に抜け出してやるからな！」",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         }
       ],
@@ -7929,14 +8144,14 @@
     },
     {
       "id": "room_adventurer_apprentice_action_b_zemax",
-      "displayName": "冒険者・行動B・訓練・ZE最大",
+      "displayName": "冒険者・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「皆の動きが揃ってきたな。あたしの合図で完璧だ。……ふふん、隊長気分も悪くない」",
+          "text": "躾の号令に、カノンの体だけが反射で動く。心はどこか遠く、巣穴の天井を見上げたままだった。「……抜け出す、って言い続けてるけどさ。……足が、もう言うこと聞かないんだ。……心より先に、体が諦めてる……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -7955,14 +8170,14 @@
     },
     {
       "id": "room_adventurer_apprentice_action_b_kaimax",
-      "displayName": "冒険者・行動B・訓練・KAI最大",
+      "displayName": "冒険者・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「……訓練のあと、汗だくのあたしをじっと見るな。……見られるの、嫌いじゃないけど……意識は、するんだよ」",
+          "text": "巣穴の訓練場。王の手が触れるたび、カノンの体が小さく跳ねる。抵抗する理由が、日に日に薄れていく。「……ちくしょう、なんであんたの顔見ると、構えてた拳が緩むんだよ……。……これ、卑怯だろ……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -7988,7 +8203,7 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "「部屋の掃除なら終わってる。冒険者は野営慣れしてるんだ。……巣穴の夜は、思ったより静かだな」",
+          "text": "夜、王の寝所に召されたカノンが、連れ込まれた巣穴の奥で小さく震えていた。扉の閉まる音が、静かに響いた。「離せっ、まだ負けてない！　こんな巣穴、絶対に抜け出してやるからな！」",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         }
       ],
@@ -8007,14 +8222,14 @@
     },
     {
       "id": "room_adventurer_apprentice_action_c_zemax",
-      "displayName": "冒険者・行動C・生活支援・ZE最大",
+      "displayName": "冒険者・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「……夜、壁の向こうの声が気になって剣の手入れが進まない。……あたしの番は、まだなのかって。……柄にもないだろ」",
+          "text": "夜伽に召されても、カノンは抵抗しなくなった。されるがままに巣穴の奥へ連れられ、静かに目を伏せる。「……抜け出す、って言い続けてるけどさ。……足が、もう言うこと聞かないんだ。……心より先に、体が諦めてる……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -8033,14 +8248,14 @@
     },
     {
       "id": "room_adventurer_apprentice_action_c_kaimax",
-      "displayName": "冒険者・行動C・生活支援・KAI最大",
+      "displayName": "冒険者・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「……体が熱いんだ。孕値のせいか、王様のせいか。……どっちでも同じか。あたしはもう、逃げる算段より、呼ばれる算段をしてる」",
+          "text": "夜伽に召されたカノンの足取りは、以前より迷いがなかった。巣穴の奥へ連れられながら、彼女の体は期待に震えていた。「……ちくしょう、なんであんたの顔見ると、構えてた拳が緩むんだよ……。……これ、卑怯だろ……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -8115,7 +8330,7 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "「ねえねえ、巣穴の結界って誰が張ったの？　あ、質問は後でいい？　……捕まった身だってことは、一応分かってるよ」",
+          "text": "巣穴の部屋。松明の明かりの下で、ルルナは王と向き合わされていた。外の世界の話は、もう届かない。「わ、わたしは結界の研究者なんだから！　こんな土の部屋、実験室の代わりになんかならないんだから！」",
           "eventCgId": "campaign_mage_apprentice_frightened"
         }
       ],
@@ -8134,14 +8349,14 @@
     },
     {
       "id": "room_mage_apprentice_action_a_zemax",
-      "displayName": "ルルナ・行動A・対話・ZE最大",
+      "displayName": "ルルナ・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「観察日誌、今日の分。巣穴の食事は美味しい、寝床は暖かい、王様は思ったより紳士。……抵抗する理由が、減っていくのが問題です」",
+          "text": "巣穴に連れ込まれてから、幾度夜を越えただろう。ルルナの瞳から、少しずつ光が失われていく。王の言葉にも、反応が鈍い。「……ねえ、結界ってね、外を閉ざす魔法なの。……今のわたし、内側から閉ざされてる気分。……鍵は、どこにもないのに」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -8160,14 +8375,14 @@
     },
     {
       "id": "room_mage_apprentice_action_a_kaimax",
-      "displayName": "ルルナ・行動A・対話・KAI最大",
+      "displayName": "ルルナ・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「……王様に呼ばれると、お腹の奥がきゅってなるの。孕値のせいだけかなあ。……実験が必要だと思うの、もっと近くで」",
+          "text": "連れ込まれた当初とは違う。ルルナは王の声に体を震わせながらも、その目には熱が宿り始めていた。「……へ、変なの。胸の奥が、研究が上手くいった時みたいに、じんわり熱い……。これ、魔法じゃないのに……」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -8193,7 +8408,7 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "「訓練って、杖の振り方から？　あたし魔法はそこそこだけど、体力は……うわ、もう走るの！？」",
+          "text": "訓練と称して巣穴の広間に呼び出されたルルナ。逃げ場のない視線の中で、王の躾が静かに進む。「わ、わたしは結界の研究者なんだから！　こんな土の部屋、実験室の代わりになんかならないんだから！」",
           "eventCgId": "campaign_mage_apprentice_frightened"
         }
       ],
@@ -8212,14 +8427,14 @@
     },
     {
       "id": "room_mage_apprentice_action_b_zemax",
-      "displayName": "ルルナ・行動B・訓練・ZE最大",
+      "displayName": "ルルナ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「隊列魔法の連携、だいぶ揃ってきたよ。あたしの合図で完璧。……ふふん、隊長気分も悪くないな」",
+          "text": "訓練場に連れ出されたルルナの動きは正確だが、そこに意志はない。王は満足げにその様子を見ていた。「……ねえ、結界ってね、外を閉ざす魔法なの。……今のわたし、内側から閉ざされてる気分。……鍵は、どこにもないのに」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -8238,14 +8453,14 @@
     },
     {
       "id": "room_mage_apprentice_action_b_kaimax",
-      "displayName": "ルルナ・行動B・訓練・KAI最大",
+      "displayName": "ルルナ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「訓練のあと、汗を拭いてくれるの反則だよ……。優しくされると、実験どころじゃなくなるの……」",
+          "text": "巣穴の訓練場。王の手が触れるたび、ルルナの体が小さく跳ねる。抵抗する理由が、日に日に薄れていく。「……へ、変なの。胸の奥が、研究が上手くいった時みたいに、じんわり熱い……。これ、魔法じゃないのに……」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -8271,7 +8486,7 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "「部屋の片付け？　本と薬瓶を並べたら終わりだよ。……巣穴の蔵書、意外と悪くないんだよね」",
+          "text": "巣穴の夜は長い。王に呼ばれたルルナは、震える足で自ら扉を開けた。逃げるという選択肢は、もう残っていない。「わ、わたしは結界の研究者なんだから！　こんな土の部屋、実験室の代わりになんかならないんだから！」",
           "eventCgId": "campaign_mage_apprentice_frightened"
         }
       ],
@@ -8290,14 +8505,14 @@
     },
     {
       "id": "room_mage_apprentice_action_c_zemax",
-      "displayName": "ルルナ・行動C・生活支援・ZE最大",
+      "displayName": "ルルナ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「夜、隣の部屋から声が聞こえると、日誌を書く手が止まるの。……あたしの番は、いつかなって。……怖いのに、待ってる」",
+          "text": "夜伽に召されても、ルルナは抵抗しなくなった。されるがままに巣穴の奥へ連れられ、静かに目を伏せる。「……ねえ、結界ってね、外を閉ざす魔法なの。……今のわたし、内側から閉ざされてる気分。……鍵は、どこにもないのに」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -8316,14 +8531,14 @@
     },
     {
       "id": "room_mage_apprentice_action_c_kaimax",
-      "displayName": "ルルナ・行動C・生活支援・KAI最大",
+      "displayName": "ルルナ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「……王様の手って、魔力の流れが独特なの。触れられると、私の回路が全部そっちに向く……。ねえ、もっと調べて」",
+          "text": "呼ばれたルルナは俯きながらも、王の寝所への道を間違えなかった。体はもう、この巣穴の夜を覚えてしまっている。「……へ、変なの。胸の奥が、研究が上手くいった時みたいに、じんわり熱い……。これ、魔法じゃないのに……」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -8398,7 +8613,7 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "「……何か用？　本を読んでいたのだけど。……巣穴の蔵書、薬草の項だけは充実させておいて。私のためにも、皆のためにも」",
+          "text": "巣穴の奥の部屋に連れ込まれたサラは、土壁を背に震えていた。王の言葉が、逃げ場のない静けさの中で低く響く。「……本で読んだゴブリンとは、ずいぶん違いますね。……まず観察させてください。逃げる算段は、それからです」",
           "eventCgId": "town_adult_frightened"
         }
       ],
@@ -8417,14 +8632,14 @@
     },
     {
       "id": "room_town_girl_01_action_a_zemax",
-      "displayName": "サラ・行動A・対話・ZE最大",
+      "displayName": "サラ・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「街道の地図、頭に入っているわ。近道も、危ない場所も。……探索の相棒には、私を選んで損はないわよ」",
+          "text": "希望を数えることをやめたサラが、巣穴の部屋で静かに座っていた。王の問いかけに、答えが返るまで間がある。「……観察記録が、続かなくなってきました。……思考が、霧の向こうに置いてきぼりなんです……」",
           "eventCgId": "town_adult"
         }
       ],
@@ -8443,14 +8658,14 @@
     },
     {
       "id": "room_town_girl_01_action_a_kaimax",
-      "displayName": "サラ・行動A・対話・KAI最大",
+      "displayName": "サラ・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「……視線が熱いわね。観察される側の気分、初めて知った。……悪くないのが、問題なのだけど」",
+          "text": "連れ込まれた当初とは違う。サラは王の声に体を震わせながらも、その目には熱が宿り始めていた。「……理屈では分かっているんです。……なのに、あなたの気配が近づくと、呼吸の仕方まで変わってしまう。……観察対象は、私自身ですね……」",
           "eventCgId": "town_adult"
         }
       ],
@@ -8476,7 +8691,7 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "「訓練……体力には自信がないけれど、観察眼なら役に立てるわ。敵の動きの癖、記録しましょうか」",
+          "text": "巣穴での躾が始まる。連れ込まれたサラは、王の前に立たされ、震える膝で号令を聞いていた。「……本で読んだゴブリンとは、ずいぶん違いますね。……まず観察させてください。逃げる算段は、それからです」",
           "eventCgId": "town_adult_frightened"
         }
       ],
@@ -8495,14 +8710,14 @@
     },
     {
       "id": "room_town_girl_01_action_b_zemax",
-      "displayName": "サラ・行動B・訓練・ZE最大",
+      "displayName": "サラ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「隊列の動き、だいぶ揃ってきたわね。私の記録通りに動けば、負傷は三割減るはずよ」",
+          "text": "躾の号令に、サラの体だけが反射で動く。心はどこか遠く、巣穴の天井を見上げたままだった。「……観察記録が、続かなくなってきました。……思考が、霧の向こうに置いてきぼりなんです……」",
           "eventCgId": "town_adult"
         }
       ],
@@ -8521,14 +8736,14 @@
     },
     {
       "id": "room_town_girl_01_action_b_kaimax",
-      "displayName": "サラ・行動B・訓練・KAI最大",
+      "displayName": "サラ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「……手当ては私の仕事なのに、あなたにされると弱いの。……順番が、逆なのよ……」",
+          "text": "訓練と称した躾の中で、サラは自分の変化に気づき、目を伏せた。頬の熱は、誤魔化せなかった。「……理屈では分かっているんです。……なのに、あなたの気配が近づくと、呼吸の仕方まで変わってしまう。……観察対象は、私自身ですね……」",
           "eventCgId": "town_adult"
         }
       ],
@@ -8554,7 +8769,7 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "「部屋の整理は済んだわ。本棚の順番は変えないで。……巣穴の夜は静かで、読書にはちょうどいいの」",
+          "text": "夜、王の寝所に召されたサラが、連れ込まれた巣穴の奥で小さく震えていた。扉の閉まる音が、静かに響いた。「……本で読んだゴブリンとは、ずいぶん違いますね。……まず観察させてください。逃げる算段は、それからです」",
           "eventCgId": "town_adult_frightened"
         }
       ],
@@ -8573,14 +8788,14 @@
     },
     {
       "id": "room_town_girl_01_action_c_zemax",
-      "displayName": "サラ・行動C・生活支援・ZE最大",
+      "displayName": "サラ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「……眠れない夜が増えたわ。壁の向こうの気配に、耳が慣れてしまった。……帰りたいはずなのに、ね」",
+          "text": "王の寝所に連れ込まれたサラの体から、力が抜けていた。絶望は、音もなく人を変えていく。「……観察記録が、続かなくなってきました。……思考が、霧の向こうに置いてきぼりなんです……」",
           "eventCgId": "town_adult"
         }
       ],
@@ -8599,14 +8814,14 @@
     },
     {
       "id": "room_town_girl_01_action_c_kaimax",
-      "displayName": "サラ・行動C・生活支援・KAI最大",
+      "displayName": "サラ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「……孕値のせいかしら。体が熱を持って、集中できない。……解熱の薬草より、効くものが分かっているのが悔しいわ」",
+          "text": "巣穴の夜。王を待つ時間が、サラの中でいつの間にか一番長い時間になっていた。扉の音に、体が先に反応する。「……理屈では分かっているんです。……なのに、あなたの気配が近づくと、呼吸の仕方まで変わってしまう。……観察対象は、私自身ですね……」",
           "eventCgId": "town_adult"
         }
       ],
@@ -8681,7 +8896,7 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "「ねえ、その格好で王様を名乗るのはどうなの？　……あ、怒った？　……ごめんごめん、直してあげるから。布、貸して」",
+          "text": "巣穴の部屋。松明の明かりの下で、ティアは王と向き合わされていた。外の世界の話は、もう届かない。「ちょっと、こんな土だらけの部屋に連れ込んで何する気？　あたしのドレス、仕立て直しが大変なんだから！」",
           "eventCgId": "campaign_town_02_frightened"
         }
       ],
@@ -8700,14 +8915,14 @@
     },
     {
       "id": "room_town_girl_02_action_a_zemax",
-      "displayName": "ティア・行動A・対話・ZE最大",
+      "displayName": "ティア・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「街の噂なら任せて。騎士団の巡回も、貴族の醜聞も。……情報屋も兼ねる仕立て屋、便利でしょ」",
+          "text": "希望を数えることをやめたティアが、巣穴の部屋で静かに座っていた。王の問いかけに、答えが返るまで間がある。「……おしゃれなんて、もうどうでもいいやって思う瞬間が増えた。……鏡を見る理由が、なくなっちゃった……」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -8726,14 +8941,14 @@
     },
     {
       "id": "room_town_girl_02_action_a_kaimax",
-      "displayName": "ティア・行動A・対話・KAI最大",
+      "displayName": "ティア・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「……王様の視線、採寸の時と似てる。全身見られてる感じ。……慣れてきた自分が、ちょっと怖い」",
+          "text": "巣穴の部屋。王の言葉を聞くティアの頬が、日に日に火照るようになっていた。抵抗の言葉は、もう形だけだ。「……なによ、急に優しくしないで。……そういうの、弱いんだから、あたし。……ほら、顔が熱くなってるの、バレてるでしょ……」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -8759,7 +8974,7 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "「訓練？　あたし針仕事の人間なんだけど……。まあ、体力づくりは大事だよね。ドレスが似合う体でいるためにも」",
+          "text": "巣穴の決まりを体に覚え込ませる時間だ。ティアは俯き、王の声だけが部屋を支配していた。「ちょっと、こんな土だらけの部屋に連れ込んで何する気？　あたしのドレス、仕立て直しが大変なんだから！」",
           "eventCgId": "campaign_town_02_frightened"
         }
       ],
@@ -8778,14 +8993,14 @@
     },
     {
       "id": "room_town_girl_02_action_b_zemax",
-      "displayName": "ティア・行動B・訓練・ZE最大",
+      "displayName": "ティア・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「隊列の動き、揃ってきたね。衣装が揃うと、もっと締まるよ。……任せて、採寸は済んでる」",
+          "text": "躾の号令に、ティアの体だけが反射で動く。心はどこか遠く、巣穴の天井を見上げたままだった。「……おしゃれなんて、もうどうでもいいやって思う瞬間が増えた。……鏡を見る理由が、なくなっちゃった……」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -8804,14 +9019,14 @@
     },
     {
       "id": "room_town_girl_02_action_b_kaimax",
-      "displayName": "ティア・行動B・訓練・KAI最大",
+      "displayName": "ティア・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「……訓練帰りの汗、拭いてあげる。……ねえ、こういうの、他の子にもしてる？　……してたら、許さないから」",
+          "text": "訓練と称した躾の中で、ティアは自分の変化に気づき、目を伏せた。頬の熱は、誤魔化せなかった。「……なによ、急に優しくしないで。……そういうの、弱いんだから、あたし。……ほら、顔が熱くなってるの、バレてるでしょ……」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -8837,7 +9052,7 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "「部屋の片付けより、布の整理が先。……巣穴の夜って静かだね。街の店の騒がしさが、遠い夢みたい」",
+          "text": "巣穴の夜は長い。王に呼ばれたティアは、震える足で自ら扉を開けた。逃げるという選択肢は、もう残っていない。「ちょっと、こんな土だらけの部屋に連れ込んで何する気？　あたしのドレス、仕立て直しが大変なんだから！」",
           "eventCgId": "campaign_town_02_frightened"
         }
       ],
@@ -8856,14 +9071,14 @@
     },
     {
       "id": "room_town_girl_02_action_c_zemax",
-      "displayName": "ティア・行動C・生活支援・ZE最大",
+      "displayName": "ティア・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「……夜、隣の部屋の声が聞こえると、針を持つ手が止まるの。……あたしの番はまだかって、思う自分がいるの。最悪だよね」",
+          "text": "巣穴の夜。呼ばれたティアは無言で扉を開け、無言で王の前に立った。感情の起伏が、日に日に平らになっていく。「……おしゃれなんて、もうどうでもいいやって思う瞬間が増えた。……鏡を見る理由が、なくなっちゃった……」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -8882,14 +9097,14 @@
     },
     {
       "id": "room_town_girl_02_action_c_kaimax",
-      "displayName": "ティア・行動C・生活支援・KAI最大",
+      "displayName": "ティア・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「……王様の前だと、体の熱が上がるの。孕値のせいだけじゃないって、分かってるくせに……」",
+          "text": "巣穴の夜。王を待つ時間が、ティアの中でいつの間にか一番長い時間になっていた。扉の音に、体が先に反応する。「……なによ、急に優しくしないで。……そういうの、弱いんだから、あたし。……ほら、顔が熱くなってるの、バレてるでしょ……」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -8964,7 +9179,7 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "「……レイラだ。剣は取り上げられたが、名は残っている。……用件を言え」",
+          "text": "巣穴の奥の部屋に連れ込まれたレイラは、土壁を背に震えていた。王の言葉が、逃げ場のない静けさの中で低く響く。「……剣を取り上げられても、私はまだ戦える。……近づけば、分かる」",
           "eventCgId": "adventurer_adult_frightened"
         }
       ],
@@ -8983,14 +9198,14 @@
     },
     {
       "id": "room_swordswoman_action_a_zemax",
-      "displayName": "剣士・行動A・対話・ZE最大",
+      "displayName": "剣士・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「砦の裏道、抜け道、全部頭に入っている。……教える気になったら、教えてやる。巣穴のためにな」",
+          "text": "希望を数えることをやめたレイラが、巣穴の部屋で静かに座っていた。王の問いかけに、答えが返るまで間がある。「……剣は嘘をつかない。……でも今の私は、剣を握る理由を、思い出せなくなってきた……」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -9009,14 +9224,14 @@
     },
     {
       "id": "room_swordswoman_action_a_kaimax",
-      "displayName": "剣士・行動A・対話・KAI最大",
+      "displayName": "剣士・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「……王の視線は、斬撃に似ている。避けきれない。……体が、先に反応してしまうのだ」",
+          "text": "巣穴の部屋。王の言葉を聞くレイラの頬が、日に日に火照るようになっていた。抵抗の言葉は、もう形だけだ。「……不覚だ。……あなたの気配だけで、長年鍛えたはずの呼吸が乱れる。……これは、剣では断てない……」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -9042,7 +9257,7 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "「訓練か。……いいだろう。だが私の指導は厳しいぞ。泣き言は聞かん」",
+          "text": "巣穴の決まりを体に覚え込ませる時間だ。レイラは俯き、王の声だけが部屋を支配していた。「……剣を取り上げられても、私はまだ戦える。……近づけば、分かる」",
           "eventCgId": "adventurer_adult_frightened"
         }
       ],
@@ -9061,14 +9276,14 @@
     },
     {
       "id": "room_swordswoman_action_b_zemax",
-      "displayName": "剣士・行動B・訓練・ZE最大",
+      "displayName": "剣士・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「隊列の乱れが減った。……悪くない。巣穴の兵も、鍛えれば化けるな」",
+          "text": "躾の号令に、レイラの体だけが反射で動く。心はどこか遠く、巣穴の天井を見上げたままだった。「……剣は嘘をつかない。……でも今の私は、剣を握る理由を、思い出せなくなってきた……」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -9087,14 +9302,14 @@
     },
     {
       "id": "room_swordswoman_action_b_kaimax",
-      "displayName": "剣士・行動B・訓練・KAI最大",
+      "displayName": "剣士・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「……稽古のあと、汗を拭うな。……いや、拭え。……お前に触れられると、型が乱れる。……困ったものだ」",
+          "text": "訓練と称した躾の中で、レイラは自分の変化に気づき、目を伏せた。頬の熱は、誤魔化せなかった。「……不覚だ。……あなたの気配だけで、長年鍛えたはずの呼吸が乱れる。……これは、剣では断てない……」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -9120,7 +9335,7 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "「部屋の掃除は済んでいる。剣の手入れができない夜は、落ち着かないな。……代わりに、爪を研いでいる」",
+          "text": "夜伽に召され、巣穴の奥の部屋へ連れてこられたレイラ。帰る道は、もう彼女の記憶から消えかけている。「……剣を取り上げられても、私はまだ戦える。……近づけば、分かる」",
           "eventCgId": "adventurer_adult_frightened"
         }
       ],
@@ -9139,14 +9354,14 @@
     },
     {
       "id": "room_swordswoman_action_c_zemax",
-      "displayName": "剣士・行動C・生活支援・ZE最大",
+      "displayName": "剣士・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「……眠れぬ夜、壁の向こうの気配に耳を澄ます自分がいる。……呼ばれる日を待つなど、昔の私が見たら笑うだろう」",
+          "text": "巣穴の夜。呼ばれたレイラは無言で扉を開け、無言で王の前に立った。感情の起伏が、日に日に平らになっていく。「……剣は嘘をつかない。……でも今の私は、剣を握る理由を、思い出せなくなってきた……」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -9165,14 +9380,14 @@
     },
     {
       "id": "room_swordswoman_action_c_kaimax",
-      "displayName": "剣士・行動C・生活支援・KAI最大",
+      "displayName": "剣士・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「……体が熱を持つ。孕値か、王の仕業か。……どちらでも同じだ。私はもう、巣穴の熱の中にいる」",
+          "text": "夜伽に召されたレイラの足取りは、以前より迷いがなかった。巣穴の奥へ連れられながら、彼女の体は期待に震えていた。「……不覚だ。……あなたの気配だけで、長年鍛えたはずの呼吸が乱れる。……これは、剣では断てない……」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -9247,7 +9462,7 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "「エルミナよ。王国随一の魔術師、と自己紹介しておくわ。……巣穴の蔵書、見せてちょうだい。退屈は毒なの」",
+          "text": "巣穴の部屋。松明の明かりの下で、エルミナは王と向き合わされていた。外の世界の話は、もう届かない。「ふふ、面白い子たちね。……王国随一の魔術師を巣穴に連れ込むなんて、代価は高いわよ？」",
           "eventCgId": "campaign_mage_frightened"
         }
       ],
@@ -9266,14 +9481,14 @@
     },
     {
       "id": "room_mage_action_a_zemax",
-      "displayName": "魔術師・行動A・対話・ZE最大",
+      "displayName": "魔術師・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「古代文字の読み方、少し教えてあげる。……代価は知識よ。巣穴の歴史、聞かせてちょうだい」",
+          "text": "絶望が静かに積もっていく。エルミナは王の言葉を聞いているのか、いないのか、虚ろな目で壁を見ていた。「……知識欲だけは枯れないと思っていたけれど。……最近、書物の文字が、ただの模様に見えるの……」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -9292,14 +9507,14 @@
     },
     {
       "id": "room_mage_action_a_kaimax",
-      "displayName": "魔術師・行動A・対話・KAI最大",
+      "displayName": "魔術師・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「……王の魔力は、触れると心地が良いのね。……観察の手が、止まらなくなる。……困った体になったわ」",
+          "text": "言葉で屈服させる時間。エルミナの視線は王から逸らせず、指先が小さく震えていた。心と体の答えが、ずれ始めている。「……困った体になったわ。……あなたの魔力に触れると、観察の手が止まらなくなる。……これは研究よ。……たぶん、ね……」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -9325,7 +9540,7 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "「訓練？　私は頭脳労働専門よ。……でも、魔法の連携なら指導できるわ。若い子たち、素質は悪くないもの」",
+          "text": "訓練と称して巣穴の広間に呼び出されたエルミナ。逃げ場のない視線の中で、王の躾が静かに進む。「ふふ、面白い子たちね。……王国随一の魔術師を巣穴に連れ込むなんて、代価は高いわよ？」",
           "eventCgId": "campaign_mage_frightened"
         }
       ],
@@ -9344,14 +9559,14 @@
     },
     {
       "id": "room_mage_action_b_zemax",
-      "displayName": "魔術師・行動B・訓練・ZE最大",
+      "displayName": "魔術師・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「連携魔法の型、揃ってきたわね。私の設計通り。……巣穴の兵も、捨てたものじゃない」",
+          "text": "訓練場に連れ出されたエルミナの動きは正確だが、そこに意志はない。王は満足げにその様子を見ていた。「……知識欲だけは枯れないと思っていたけれど。……最近、書物の文字が、ただの模様に見えるの……」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -9370,14 +9585,14 @@
     },
     {
       "id": "room_mage_action_b_kaimax",
-      "displayName": "魔術師・行動B・訓練・KAI最大",
+      "displayName": "魔術師・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「……指導のあと、王に労われるのが癖になりそう。……知識より快いものがあるなんて、魔導書にはなかったわ」",
+          "text": "訓練と称した躾の中で、エルミナは自分の変化に気づき、目を伏せた。頬の熱は、誤魔化せなかった。「……困った体になったわ。……あなたの魔力に触れると、観察の手が止まらなくなる。……これは研究よ。……たぶん、ね……」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -9403,7 +9618,7 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "「部屋の整理は召使いの仕事……と言いたいけれど、ここでは自分でやるわ。巣穴の夜は、思索にはちょうどいい静けさね」",
+          "text": "巣穴の夜は長い。王に呼ばれたエルミナは、震える足で自ら扉を開けた。逃げるという選択肢は、もう残っていない。「ふふ、面白い子たちね。……王国随一の魔術師を巣穴に連れ込むなんて、代価は高いわよ？」",
           "eventCgId": "campaign_mage_frightened"
         }
       ],
@@ -9422,14 +9637,14 @@
     },
     {
       "id": "room_mage_action_c_zemax",
-      "displayName": "魔術師・行動C・生活支援・ZE最大",
+      "displayName": "魔術師・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「……夜、壁の向こうの気配に思考が乱れる。……私の番を待つ心なんて、理性では説明がつかないわ」",
+          "text": "王の寝所に連れ込まれたエルミナの体から、力が抜けていた。絶望は、音もなく人を変えていく。「……知識欲だけは枯れないと思っていたけれど。……最近、書物の文字が、ただの模様に見えるの……」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -9448,14 +9663,14 @@
     },
     {
       "id": "room_mage_action_c_kaimax",
-      "displayName": "魔術師・行動C・生活支援・KAI最大",
+      "displayName": "魔術師・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「……体が熱を持ち、魔力の制御が乱れる。……原因は孕値か、王か。……どちらでも、同じ結末ね」",
+          "text": "夜伽に召されたエルミナの足取りは、以前より迷いがなかった。巣穴の奥へ連れられながら、彼女の体は期待に震えていた。「……困った体になったわ。……あなたの魔力に触れると、観察の手が止まらなくなる。……これは研究よ。……たぶん、ね……」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -9530,7 +9745,7 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "「……セレスと申します。痛いところはありませんか？　……捕らわれても、祈ることはやめません。それが私ですから」",
+          "text": "捕らえられ、巣穴に連れ込まれたセレスの前に、王がゆっくりと座る。言葉の一つひとつが、縄のように彼女を縛っていく。「……神のご加護を。……このような場所でも、祈りは届くと信じています。……どうか、皆を傷つけないで……」",
           "eventCgId": "sister_adult_frightened"
         }
       ],
@@ -9549,14 +9764,14 @@
     },
     {
       "id": "room_sister_action_a_zemax",
-      "displayName": "シスター・行動A・対話・ZE最大",
+      "displayName": "シスター・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「礼拝堂の裏口と、結界の綻びなら覚えています。……教えるのは、巣穴の皆のため。……そう自分に言い聞かせています」",
+          "text": "絶望が静かに積もっていく。セレスは王の言葉を聞いているのか、いないのか、虚ろな目で壁を見ていた。「……祈りの言葉が、途中で途切れてしまうんです。……神様、こんなにも遠かったでしょうか……」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -9575,14 +9790,14 @@
     },
     {
       "id": "room_sister_action_a_kaimax",
-      "displayName": "シスター・行動A・対話・KAI最大",
+      "displayName": "シスター・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「……王様の視線は、祈りの集中を乱します。……体が熱を持つのも、神の試練……でしょうか。……そう思いたいです」",
+          "text": "言葉で屈服させる時間。セレスの視線は王から逸らせず、指先が小さく震えていた。心と体の答えが、ずれ始めている。「……いけないことです。……なのに、あなたに触れられると、罪悪感より先に安堵が来てしまう。……神様、私を許してください……」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -9608,7 +9823,7 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "「訓練、ですか。剣は持てませんが、救護なら任せてください。……倒れた方を見捨てることは、私にはできません」",
+          "text": "巣穴での躾が始まる。連れ込まれたセレスは、王の前に立たされ、震える膝で号令を聞いていた。「……神のご加護を。……このような場所でも、祈りは届くと信じています。……どうか、皆を傷つけないで……」",
           "eventCgId": "sister_adult_frightened"
         }
       ],
@@ -9627,14 +9842,14 @@
     },
     {
       "id": "room_sister_action_b_zemax",
-      "displayName": "シスター・行動B・訓練・ZE最大",
+      "displayName": "シスター・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「皆の動きが揃ってきましたね。訓練の後の祈りも、恒例になりました。……巣穴の平和は、こうして作るのですね」",
+          "text": "訓練場に連れ出されたセレスの動きは正確だが、そこに意志はない。王は満足げにその様子を見ていた。「……祈りの言葉が、途中で途切れてしまうんです。……神様、こんなにも遠かったでしょうか……」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -9653,14 +9868,14 @@
     },
     {
       "id": "room_sister_action_b_kaimax",
-      "displayName": "シスター・行動B・訓練・KAI最大",
+      "displayName": "シスター・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「……手当ての時、あなたの手が触れると、心臓が跳ねるのです。……穏やかでいられない私を、神はお許しくださるかしら」",
+          "text": "躾の最中、セレスの呼吸が乱れる。訓練のはずの時間が、彼女の体に別の意味を持ち始めていた。王は見逃さない。「……いけないことです。……なのに、あなたに触れられると、罪悪感より先に安堵が来てしまう。……神様、私を許してください……」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -9686,7 +9901,7 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "「お部屋の掃除は済ませました。祭壇の代わりに、小さな祈りの棚を作りました。……巣穴でも、祈りは届きます」",
+          "text": "夜、王の寝所に召されたセレスが、連れ込まれた巣穴の奥で小さく震えていた。扉の閉まる音が、静かに響いた。「……神のご加護を。……このような場所でも、祈りは届くと信じています。……どうか、皆を傷つけないで……」",
           "eventCgId": "sister_adult_frightened"
         }
       ],
@@ -9705,14 +9920,14 @@
     },
     {
       "id": "room_sister_action_c_zemax",
-      "displayName": "シスター・行動C・生活支援・ZE最大",
+      "displayName": "シスター・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「……夜、壁の向こうから子守唄のような声が聞こえると、私の番はいつかしらと、考えてしまいます。……いけないこと、ですね」",
+          "text": "王の寝所に連れ込まれたセレスの体から、力が抜けていた。絶望は、音もなく人を変えていく。「……祈りの言葉が、途中で途切れてしまうんです。……神様、こんなにも遠かったでしょうか……」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -9731,14 +9946,14 @@
     },
     {
       "id": "room_sister_action_c_kaimax",
-      "displayName": "シスター・行動C・生活支援・KAI最大",
+      "displayName": "シスター・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「……体が熱を持って、祈りが上の空です。……孕値のせいにするのは、もう無理かもしれません。……私の心が、巣穴に傾いているのです」",
+          "text": "夜伽に召されたセレスの足取りは、以前より迷いがなかった。巣穴の奥へ連れられながら、彼女の体は期待に震えていた。「……いけないことです。……なのに、あなたに触れられると、罪悪感より先に安堵が来てしまう。……神様、私を許してください……」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -9813,7 +10028,7 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "「シルヴィだよ。姫様直属の近衛、隠密担当。……捕まっちゃったけど、名前まで取られたわけじゃないからね」",
+          "text": "捕らえられ、巣穴に連れ込まれたシルヴィの前に、王がゆっくりと座る。言葉の一つひとつが、縄のように彼女を縛っていく。「おっと、見つかっちゃった？　……姫様のためなら、こんな巣穴、すぐに抜けてみせるけどね」",
           "eventCgId": "campaign_thief_frightened"
         }
       ],
@@ -9832,14 +10047,14 @@
     },
     {
       "id": "room_thief_action_a_zemax",
-      "displayName": "シルヴィ・行動A・対話・ZE最大",
+      "displayName": "シルヴィ・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「城の裏口の巡回路、全部教えてあげる。……姫様のためじゃなく、巣穴のため。……複雑な立場だよね、あたし」",
+          "text": "絶望が静かに積もっていく。シルヴィは王の言葉を聞いているのか、いないのか、虚ろな目で壁を見ていた。「……隠密の勘ってやつがさ、日に日に鈍ってくんだ。……逃げ道の見当が、もうつかない。……笑えなくなってきたな……」",
           "eventCgId": "campaign_thief"
         }
       ],
@@ -9858,14 +10073,14 @@
     },
     {
       "id": "room_thief_action_a_kaimax",
-      "displayName": "シルヴィ・行動A・対話・KAI最大",
+      "displayName": "シルヴィ・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「……王様の視線は、斥候の勘に引っかかるの。見られてるって分かる。……体が先に反応しちゃうんだ」",
+          "text": "巣穴の部屋。王の言葉を聞くシルヴィの頬が、日に日に火照るようになっていた。抵抗の言葉は、もう形だけだ。「……やばいなあ。……あんたの気配を探してる自分がいるよ。……斥候の癖じゃないの、これ。……ねえ、バレたらどうしよ……」",
           "eventCgId": "campaign_thief"
         }
       ],
@@ -9891,7 +10106,7 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "「訓練？　斥候の動きを教えるなら、まず音を立てずに歩くことからだね。……ゴブリンたち、意外と素質あるよ」",
+          "text": "訓練と称して巣穴の広間に呼び出されたシルヴィ。逃げ場のない視線の中で、王の躾が静かに進む。「おっと、見つかっちゃった？　……姫様のためなら、こんな巣穴、すぐに抜けてみせるけどね」",
           "eventCgId": "campaign_thief_frightened"
         }
       ],
@@ -9910,14 +10125,14 @@
     },
     {
       "id": "room_thief_action_b_zemax",
-      "displayName": "シルヴィ・行動B・訓練・ZE最大",
+      "displayName": "シルヴィ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「皆の動きが揃ってきたね。あたしの合図で完璧。……ふふん、斥候隊長の気分だ」",
+          "text": "躾の号令に、シルヴィの体だけが反射で動く。心はどこか遠く、巣穴の天井を見上げたままだった。「……隠密の勘ってやつがさ、日に日に鈍ってくんだ。……逃げ道の見当が、もうつかない。……笑えなくなってきたな……」",
           "eventCgId": "campaign_thief"
         }
       ],
@@ -9936,14 +10151,14 @@
     },
     {
       "id": "room_thief_action_b_kaimax",
-      "displayName": "シルヴィ・行動B・訓練・KAI最大",
+      "displayName": "シルヴィ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「……訓練のあと、汗を拭ってくれるの反則だよ。……優しくされると、隠密の心が溶けるの……」",
+          "text": "巣穴の訓練場。王の手が触れるたび、シルヴィの体が小さく跳ねる。抵抗する理由が、日に日に薄れていく。「……やばいなあ。……あんたの気配を探してる自分がいるよ。……斥候の癖じゃないの、これ。……ねえ、バレたらどうしよ……」",
           "eventCgId": "campaign_thief"
         }
       ],
@@ -9969,7 +10184,7 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "「部屋の片付けは済んでるよ。斥候の部屋は、いつでも出られるようにね。……出ないけどさ」",
+          "text": "夜、王の寝所に召されたシルヴィが、連れ込まれた巣穴の奥で小さく震えていた。扉の閉まる音が、静かに響いた。「おっと、見つかっちゃった？　……姫様のためなら、こんな巣穴、すぐに抜けてみせるけどね」",
           "eventCgId": "campaign_thief_frightened"
         }
       ],
@@ -9988,14 +10203,14 @@
     },
     {
       "id": "room_thief_action_c_zemax",
-      "displayName": "シルヴィ・行動C・生活支援・ZE最大",
+      "displayName": "シルヴィ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「……夜、壁の向こうの気配に耳が慣れちゃった。……あたしの番はまだかって、待つ自分がいるんだ。……斥候失格だね」",
+          "text": "王の寝所に連れ込まれたシルヴィの体から、力が抜けていた。絶望は、音もなく人を変えていく。「……隠密の勘ってやつがさ、日に日に鈍ってくんだ。……逃げ道の見当が、もうつかない。……笑えなくなってきたな……」",
           "eventCgId": "campaign_thief"
         }
       ],
@@ -10014,14 +10229,14 @@
     },
     {
       "id": "room_thief_action_c_kaimax",
-      "displayName": "シルヴィ・行動C・生活支援・KAI最大",
+      "displayName": "シルヴィ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「……体が熱を持つのは、孕値のせいだけじゃないよね。……王様の熱が、移ったんだと思う」",
+          "text": "呼ばれたシルヴィは俯きながらも、王の寝所への道を間違えなかった。体はもう、この巣穴の夜を覚えてしまっている。「……やばいなあ。……あんたの気配を探してる自分がいるよ。……斥候の癖じゃないの、これ。……ねえ、バレたらどうしよ……」",
           "eventCgId": "campaign_thief"
         }
       ],
@@ -10096,7 +10311,7 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "「メイファ・リン。王城のメイドです。……お任せください、と言いたいところですが、今は捕らわれの身ですね」",
+          "text": "巣穴の部屋。松明の明かりの下で、メイファは王と向き合わされていた。外の世界の話は、もう届かない。「お、お待ちください。私は王城のメイドです。身代金の交渉なら、きちんと手続きを……」",
           "eventCgId": "campaign_maid_frightened"
         }
       ],
@@ -10115,14 +10330,14 @@
     },
     {
       "id": "room_maid_action_a_zemax",
-      "displayName": "メイファ・行動A・対話・ZE最大",
+      "displayName": "メイファ・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「城の裏口の鍵と、納品路の時間割なら知っています。……教えるのは、皆のため。……巣穴のため、でもあります」",
+          "text": "絶望が静かに積もっていく。メイファは王の言葉を聞いているのか、いないのか、虚ろな目で壁を見ていた。「……時間通りに、起きて、食事をして、眠る。……それだけの日々に、意味を見つけられなくなってきました……」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -10141,14 +10356,14 @@
     },
     {
       "id": "room_maid_action_a_kaimax",
-      "displayName": "メイファ・行動A・対話・KAI最大",
+      "displayName": "メイファ・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「……王様に見られると、背筋が伸びすぎて疲れるのです。……伸ばしたい、と思っている自分もいて。……複雑です」",
+          "text": "巣穴の部屋。王の言葉を聞くメイファの頬が、日に日に火照るようになっていた。抵抗の言葉は、もう形だけだ。「……完璧に務めなければいけないのに。……あなたの視線を感じると、手順が全部乱れてしまいます。……これは、困ったことです……」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -10174,7 +10389,7 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "「訓練の付き添いなら、救護と記録を担当します。時間は守ってくださいね。……巣穴の皆さん、意外と真面目で驚きました」",
+          "text": "訓練と称して巣穴の広間に呼び出されたメイファ。逃げ場のない視線の中で、王の躾が静かに進む。「お、お待ちください。私は王城のメイドです。身代金の交渉なら、きちんと手続きを……」",
           "eventCgId": "campaign_maid_frightened"
         }
       ],
@@ -10193,14 +10408,14 @@
     },
     {
       "id": "room_maid_action_b_zemax",
-      "displayName": "メイファ・行動B・訓練・ZE最大",
+      "displayName": "メイファ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「皆の動きが揃ってきましたね。号令は私が記録し、改善点も出しました。……巣穴の訓練は、効率が命です」",
+          "text": "躾の号令に、メイファの体だけが反射で動く。心はどこか遠く、巣穴の天井を見上げたままだった。「……時間通りに、起きて、食事をして、眠る。……それだけの日々に、意味を見つけられなくなってきました……」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -10219,14 +10434,14 @@
     },
     {
       "id": "room_maid_action_b_kaimax",
-      "displayName": "メイファ・行動B・訓練・KAI最大",
+      "displayName": "メイファ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「……手当ては私の役目なのに、王様にされると弱いのです。……順番が逆になると、心が乱れます……」",
+          "text": "躾の最中、メイファの呼吸が乱れる。訓練のはずの時間が、彼女の体に別の意味を持ち始めていた。王は見逃さない。「……完璧に務めなければいけないのに。……あなたの視線を感じると、手順が全部乱れてしまいます。……これは、困ったことです……」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -10252,7 +10467,7 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "「お部屋の掃除は済ませました。鍵束の置き場所は変えないでくださいね。……巣穴の夜は、城より静かです」",
+          "text": "夜伽に召され、巣穴の奥の部屋へ連れてこられたメイファ。帰る道は、もう彼女の記憶から消えかけている。「お、お待ちください。私は王城のメイドです。身代金の交渉なら、きちんと手続きを……」",
           "eventCgId": "campaign_maid_frightened"
         }
       ],
@@ -10271,14 +10486,14 @@
     },
     {
       "id": "room_maid_action_c_zemax",
-      "displayName": "メイファ・行動C・生活支援・ZE最大",
+      "displayName": "メイファ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「……夜、壁の向こうの物音を数えてしまうのです。……私の番は、いつ頃でしょうね。……予定が立たないのが、一番落ち着きません」",
+          "text": "夜伽に召されても、メイファは抵抗しなくなった。されるがままに巣穴の奥へ連れられ、静かに目を伏せる。「……時間通りに、起きて、食事をして、眠る。……それだけの日々に、意味を見つけられなくなってきました……」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -10297,14 +10512,14 @@
     },
     {
       "id": "room_maid_action_c_kaimax",
-      "displayName": "メイファ・行動C・生活支援・KAI最大",
+      "displayName": "メイファ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「……体が熱を持って、管理表の字が乱れます。……原因は分かっています。……王様のせいです、責任を取ってください」",
+          "text": "呼ばれたメイファは俯きながらも、王の寝所への道を間違えなかった。体はもう、この巣穴の夜を覚えてしまっている。「……完璧に務めなければいけないのに。……あなたの視線を感じると、手順が全部乱れてしまいます。……これは、困ったことです……」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -10379,7 +10594,7 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "「アーディス・ガラン。王国騎士団隊長。……捕虜の身だが、騎士の名は捨てていない。用件を聞こう」",
+          "text": "巣穴の奥の部屋に連れ込まれたアーディスは、土壁を背に震えていた。王の言葉が、逃げ場のない静けさの中で低く響く。「王国の剣として、屈するわけにはいかない！　部下と姫をお返しください！」",
           "eventCgId": "campaign_knight_frightened"
         }
       ],
@@ -10398,14 +10613,14 @@
     },
     {
       "id": "room_knight_action_a_zemax",
-      "displayName": "騎士・行動A・対話・ZE最大",
+      "displayName": "騎士・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「関門の裏道と、巡回路の癖なら知っている。……教えるのは、部下の安全のためだ。……巣穴のため、でもある」",
+          "text": "希望を数えることをやめたアーディスが、巣穴の部屋で静かに座っていた。王の問いかけに、答えが返るまで間がある。「……規律も、誇りも、守るべき人も、遠くなっていく。……私は、何のために剣を取ったのでしたか……」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -10424,14 +10639,14 @@
     },
     {
       "id": "room_knight_action_a_kaimax",
-      "displayName": "騎士・行動A・対話・KAI最大",
+      "displayName": "騎士・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「……王の視線は、戦場の殺気に似て非なるものだ。体が勝手に熱を持つ。……騎士にあるまじきことだが、事実だ」",
+          "text": "連れ込まれた当初とは違う。アーディスは王の声に体を震わせながらも、その目には熱が宿り始めていた。「……っ、騎士の誇りが、こんなことで揺らぐなど……。……なのに、あなたの声を聞くと、鎧の下の素肌が熱を持つ。……認めたく、ないのに……」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -10457,7 +10672,7 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "「訓練の指導なら、私が適任だ。だが手加減はしない。巣穴の兵とて、戦場では命が懸かる」",
+          "text": "訓練と称して巣穴の広間に呼び出されたアーディス。逃げ場のない視線の中で、王の躾が静かに進む。「王国の剣として、屈するわけにはいかない！　部下と姫をお返しください！」",
           "eventCgId": "campaign_knight_frightened"
         }
       ],
@@ -10476,14 +10691,14 @@
     },
     {
       "id": "room_knight_action_b_zemax",
-      "displayName": "騎士・行動B・訓練・ZE最大",
+      "displayName": "騎士・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「隊列が揃ってきたな。私の合図で動く様は、騎士団にも劣らん。……ふ、悪くない」",
+          "text": "躾の号令に、アーディスの体だけが反射で動く。心はどこか遠く、巣穴の天井を見上げたままだった。「……規律も、誇りも、守るべき人も、遠くなっていく。……私は、何のために剣を取ったのでしたか……」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -10502,14 +10717,14 @@
     },
     {
       "id": "room_knight_action_b_kaimax",
-      "displayName": "騎士・行動B・訓練・KAI最大",
+      "displayName": "騎士・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「……稽古の後、汗を拭うなと何度言えば……。いや、拭え。……お前の手は、騎士の節度を乱す」",
+          "text": "躾の最中、アーディスの呼吸が乱れる。訓練のはずの時間が、彼女の体に別の意味を持ち始めていた。王は見逃さない。「……っ、騎士の誇りが、こんなことで揺らぐなど……。……なのに、あなたの声を聞くと、鎧の下の素肌が熱を持つ。……認めたく、ないのに……」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -10535,7 +10750,7 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "「部屋の掃除は済んでいる。規律は身の回りからだ。……巣穴の夜は静かで、部下たちの夢を見る」",
+          "text": "夜、王の寝所に召されたアーディスが、連れ込まれた巣穴の奥で小さく震えていた。扉の閉まる音が、静かに響いた。「王国の剣として、屈するわけにはいかない！　部下と姫をお返しください！」",
           "eventCgId": "campaign_knight_frightened"
         }
       ],
@@ -10554,14 +10769,14 @@
     },
     {
       "id": "room_knight_action_c_zemax",
-      "displayName": "騎士・行動C・生活支援・ZE最大",
+      "displayName": "騎士・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「……眠れぬ夜、壁の向こうの気配に耳を澄ます。……呼ばれる日を待つ自分を、部下には見せられないな」",
+          "text": "夜伽に召されても、アーディスは抵抗しなくなった。されるがままに巣穴の奥へ連れられ、静かに目を伏せる。「……規律も、誇りも、守るべき人も、遠くなっていく。……私は、何のために剣を取ったのでしたか……」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -10580,14 +10795,14 @@
     },
     {
       "id": "room_knight_action_c_kaimax",
-      "displayName": "騎士・行動C・生活支援・KAI最大",
+      "displayName": "騎士・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「……体が熱を持つのは、孕値のせいだけではないのだろう。……認めるのが、騎士として一番難しい」",
+          "text": "呼ばれたアーディスは俯きながらも、王の寝所への道を間違えなかった。体はもう、この巣穴の夜を覚えてしまっている。「……っ、騎士の誇りが、こんなことで揺らぐなど……。……なのに、あなたの声を聞くと、鎧の下の素肌が熱を持つ。……認めたく、ないのに……」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -10662,7 +10877,7 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "「リーリア・アルセリア。王国の第一王女です。……捕らわれても、名乗りは変わりません。用件を、どうぞ」",
+          "text": "巣穴の奥の部屋に連れ込まれたリーリアは、土壁を背に震えていた。王の言葉が、逃げ場のない静けさの中で低く響く。「わたくしは王国の第一王女です。……このような扱い、国が黙っていませんよ。……それでも、逃げません」",
           "eventCgId": "campaign_princess_frightened"
         }
       ],
@@ -10681,14 +10896,14 @@
     },
     {
       "id": "room_princess_action_a_zemax",
-      "displayName": "姫・行動A・対話・ZE最大",
+      "displayName": "姫・行動A・対話・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「城の内情なら、知り得る限り話しましょう。……巣穴のため、というより、子たちの未来のためです」",
+          "text": "巣穴に連れ込まれてから、幾度夜を越えただろう。リーリアの瞳から、少しずつ光が失われていく。王の言葉にも、反応が鈍い。「……国の未来を憂う気力さえ、削られていきます。……王冠の重さが、思い出せなくなってきました……」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -10707,14 +10922,14 @@
     },
     {
       "id": "room_princess_action_a_kaimax",
-      "displayName": "姫・行動A・対話・KAI最大",
+      "displayName": "姫・行動A・対話・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「……王の視線は、王女の矜持を溶かします。……体が熱を持つのを、気品で隠しきれなくなってきました」",
+          "text": "言葉で屈服させる時間。リーリアの視線は王から逸らせず、指先が小さく震えていた。心と体の答えが、ずれ始めている。「……王女としての矜持が、音を立てて崩れていくのが分かります。……なのに、あなたの前では、それが怖くないのです。……どうして……」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -10740,7 +10955,7 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "「訓練の視察なら、付き合いましょう。王女は剣を持ちませんが、兵の良し悪しは分かります。……巣穴の兵、意外と悪くありません」",
+          "text": "巣穴での躾が始まる。連れ込まれたリーリアは、王の前に立たされ、震える膝で号令を聞いていた。「わたくしは王国の第一王女です。……このような扱い、国が黙っていませんよ。……それでも、逃げません」",
           "eventCgId": "campaign_princess_frightened"
         }
       ],
@@ -10759,14 +10974,14 @@
     },
     {
       "id": "room_princess_action_b_zemax",
-      "displayName": "姫・行動B・訓練・ZE最大",
+      "displayName": "姫・行動B・訓練・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「隊列が揃ってきましたね。わたくしの合図で動く様は、国軍にも劣りません。……誇らしいことです」",
+          "text": "躾の号令に、リーリアの体だけが反射で動く。心はどこか遠く、巣穴の天井を見上げたままだった。「……国の未来を憂う気力さえ、削られていきます。……王冠の重さが、思い出せなくなってきました……」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -10785,14 +11000,14 @@
     },
     {
       "id": "room_princess_action_b_kaimax",
-      "displayName": "姫・行動B・訓練・KAI最大",
+      "displayName": "姫・行動B・訓練・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「……視察のあと、汗を拭う手を止めないでください。……王に触れられると、王女の鎧が薄くなります……」",
+          "text": "訓練と称した躾の中で、リーリアは自分の変化に気づき、目を伏せた。頬の熱は、誤魔化せなかった。「……王女としての矜持が、音を立てて崩れていくのが分かります。……なのに、あなたの前では、それが怖くないのです。……どうして……」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -10818,7 +11033,7 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "「お部屋の整理は済ませました。王女の部屋は、どこであれ整っているものです。……巣穴の夜は、城より静かですね」",
+          "text": "巣穴の夜は長い。王に呼ばれたリーリアは、震える足で自ら扉を開けた。逃げるという選択肢は、もう残っていない。「わたくしは王国の第一王女です。……このような扱い、国が黙っていませんよ。……それでも、逃げません」",
           "eventCgId": "campaign_princess_frightened"
         }
       ],
@@ -10837,14 +11052,14 @@
     },
     {
       "id": "room_princess_action_c_zemax",
-      "displayName": "姫・行動C・生活支援・ZE最大",
+      "displayName": "姫・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「……夜、壁の向こうの気配に耳を澄ます自分がいます。……王女が番を待つなど、あってはならないことなのに」",
+          "text": "巣穴の夜。呼ばれたリーリアは無言で扉を開け、無言で王の前に立った。感情の起伏が、日に日に平らになっていく。「……国の未来を憂う気力さえ、削られていきます。……王冠の重さが、思い出せなくなってきました……」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -10863,14 +11078,14 @@
     },
     {
       "id": "room_princess_action_c_kaimax",
-      "displayName": "姫・行動C・生活支援・KAI最大",
+      "displayName": "姫・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「……体が熱を持ち、気品だけでは抑えきれません。……孕値のせい、と呼ぶには、あなたの影響が大きすぎます」",
+          "text": "呼ばれたリーリアは俯きながらも、王の寝所への道を間違えなかった。体はもう、この巣穴の夜を覚えてしまっている。「……王女としての矜持が、音を立てて崩れていくのが分かります。……なのに、あなたの前では、それが怖くないのです。……どうして……」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -11029,7 +11244,7 @@
     },
     {
       "id": "room_village_girl_01_action_a_ze_max",
-      "displayName": "ミナ・行動A・対話・ZE最大",
+      "displayName": "ミナ・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -11050,14 +11265,14 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「お料理、できました。畑のジャガイモとハーブのスープです。……あの、王様の分だけ、少し濃く作りました。……味見、してくれますか？」",
-          "eventCgId": "village_adult_frightened"
+          "text": "心が底まで沈んだミナ。王の言葉は、水面に落ちる雫のように、小さな波紋だけを残して消えた。「……あ……ミナ、です。……名前、まだ、言えます。……それだけ、です」",
+          "eventCgId": "cg_ze_max_village_girl_01"
         }
       ]
     },
     {
       "id": "room_village_girl_01_action_a_kai_max",
-      "displayName": "ミナ・行動A・対話・KAI最大",
+      "displayName": "ミナ・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -11078,14 +11293,14 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「……王様のそばだと、落ち着くんです。……前は怖くて震えてたのに、今は……そばにいない方が、不安で……。私、どうなっちゃったんでしょう」",
+          "text": "王の声が聞こえただけで、ミナの体が小さく震えた。快楽に堕ちた女の反応は、素直で分かりやすい。王は笑みを浮かべた。「……王様。……あの、今夜も、ミナのところに来てくれますか。……待ってるの、もう苦しくないんです。……むしろ、待てないんです」",
           "eventCgId": "village_adult_frightened"
         }
       ]
     },
     {
       "id": "room_village_girl_01_action_b_ze_max",
-      "displayName": "ミナ・行動B・訓練・ZE最大",
+      "displayName": "ミナ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -11106,14 +11321,14 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「皆の動きが揃ってきましたね。私、隊列の端で旗を持つ係になりました。……巣穴の役に立てるの、誇らしいです」",
-          "eventCgId": "village_adult_frightened"
+          "text": "巣穴の決まりだけが体に残った。ミナは無表情で号令をこなし、心はもうどこにもいなかった。「……あ……ミナ、です。……名前、まだ、言えます。……それだけ、です」",
+          "eventCgId": "cg_ze_max_village_girl_01"
         }
       ]
     },
     {
       "id": "room_village_girl_01_action_b_kai_max",
-      "displayName": "ミナ・行動B・訓練・KAI最大",
+      "displayName": "ミナ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -11134,14 +11349,14 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「訓練より、終わった後のご褒美の方が……あ、いえ、なんでもないです……！　……顔、熱いですか、私……」",
+          "text": "躾の時間は、ミナにとってご褒美の時間に変わっていた。王の号令に、彼女は熱のこもった目で応える。「……王様。……あの、今夜も、ミナのところに来てくれますか。……待ってるの、もう苦しくないんです。……むしろ、待てないんです」",
           "eventCgId": "village_adult_frightened"
         }
       ]
     },
     {
       "id": "room_village_girl_01_action_c_ze_max",
-      "displayName": "ミナ・行動C・生活支援・ZE最大",
+      "displayName": "ミナ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -11162,14 +11377,14 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「みんなの分の夕ごはん、腕によりをかけて作りますね。食べた人が笑顔になるのが、私の幸せですから。……特に、王様の笑顔が」",
-          "eventCgId": "village_adult_frightened"
+          "text": "呼ばれれば来る。触れられれば、わずかに反応する。壊れたミナの夜が、巣穴で静かに始まった。「……あ……ミナ、です。……名前、まだ、言えます。……それだけ、です」",
+          "eventCgId": "cg_ze_max_village_girl_01"
         }
       ]
     },
     {
       "id": "room_village_girl_01_action_c_kai_max",
-      "displayName": "ミナ・行動C・生活支援・KAI最大",
+      "displayName": "ミナ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "village_girl_01",
       "priority": 10,
@@ -11190,14 +11405,14 @@
           "id": "node_01",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "「……今夜も、来てくれますか。……体が、勝手に待ってるんです。……ねえ王様、私はもう、あなたのものですね……」",
+          "text": "呼ばれなくても、ミナは王の気配を探して巣穴を彷徨う。今夜も彼女は、王の部屋の前で待っていた。「……王様。……あの、今夜も、ミナのところに来てくれますか。……待ってるの、もう苦しくないんです。……むしろ、待てないんです」",
           "eventCgId": "village_adult_frightened"
         }
       ]
     },
     {
       "id": "room_village_girl_02_action_a_ze_max",
-      "displayName": "リタ・行動A・対話・ZE最大",
+      "displayName": "リタ・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -11218,14 +11433,14 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「今月の食料計画よ。畑の作付けと保存食、無駄は削ったわ。……巣穴の台所は、私が預かる」",
-          "eventCgId": "village_adult_02"
+          "text": "心が底まで沈んだリタ。王の言葉は、水面に落ちる雫のように、小さな波紋だけを残して消えた。「……ミナは……。……ああ、ごめんなさい。……今、何を聞かれていたのか、もう……」",
+          "eventCgId": "cg_ze_max_village_girl_02"
         }
       ]
     },
     {
       "id": "room_village_girl_02_action_a_kai_max",
-      "displayName": "リタ・行動A・対話・KAI最大",
+      "displayName": "リタ・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -11246,14 +11461,14 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「……ねえ。私、もう『仕方なく』じゃないの。自分で選んで、ここにいるの。……その目で見られると、認めたくなっちゃう……」",
-          "eventCgId": "village_adult_02"
+          "text": "もう抵抗の演技すらしない。リタは王の前に座り、甘えるような目で見上げた。彼女の世界は、この巣穴で完結している。「……もう、強がりはやめたわ。……今夜は私の部屋に来て。……ミナの姉じゃなく、一人の女として、あなたに甘えさせて……」",
+          "eventCgId": "cg_kai_max_village_girl_02"
         }
       ]
     },
     {
       "id": "room_village_girl_02_action_b_ze_max",
-      "displayName": "リタ・行動B・訓練・ZE最大",
+      "displayName": "リタ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -11274,14 +11489,14 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「新入りの子たちの面倒は私が見てる。泣く子には毛布、暴れる子には仕事。……巣穴の姉さん、って呼ばれてるのよ」",
-          "eventCgId": "village_adult_02"
+          "text": "躾の声に体だけが従う。リタの瞳は虚ろで、巣穴のどこを見ているのか分からない。王は、その従順さを静かに確かめた。「……ミナは……。……ああ、ごめんなさい。……今、何を聞かれていたのか、もう……」",
+          "eventCgId": "cg_ze_max_village_girl_02"
         }
       ]
     },
     {
       "id": "room_village_girl_02_action_b_kai_max",
-      "displayName": "リタ・行動B・訓練・KAI最大",
+      "displayName": "リタ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -11302,14 +11517,14 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「……訓練の褒め方、ずるいわ。頭を撫でるのは反則。……もっと、って言わせたいんでしょう」",
-          "eventCgId": "village_adult_02"
+          "text": "躾の時間は、リタにとってご褒美の時間に変わっていた。王の号令に、彼女は熱のこもった目で応える。「……もう、強がりはやめたわ。……今夜は私の部屋に来て。……ミナの姉じゃなく、一人の女として、あなたに甘えさせて……」",
+          "eventCgId": "cg_kai_max_village_girl_02"
         }
       ]
     },
     {
       "id": "room_village_girl_02_action_c_ze_max",
-      "displayName": "リタ・行動C・生活支援・ZE最大",
+      "displayName": "リタ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -11330,14 +11545,14 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「夕ごはんは皆の分、腕によりをかけて作ったわ。食べた人が笑顔になる巣穴なら、子も育つ。……私の持論よ」",
-          "eventCgId": "village_adult_02"
+          "text": "呼ばれれば来る。触れられれば、わずかに反応する。壊れたリタの夜が、巣穴で静かに始まった。「……ミナは……。……ああ、ごめんなさい。……今、何を聞かれていたのか、もう……」",
+          "eventCgId": "cg_ze_max_village_girl_02"
         }
       ]
     },
     {
       "id": "room_village_girl_02_action_c_kai_max",
-      "displayName": "リタ・行動C・生活支援・KAI最大",
+      "displayName": "リタ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "village_girl_02",
       "priority": 10,
@@ -11358,14 +11573,14 @@
           "id": "node_01",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "「……今夜は私の部屋に来なさい。命令じゃなくて、お願い。……姉さんのプライドも、たまには捨てるの」",
-          "eventCgId": "village_adult_02"
+          "text": "呼ばれなくても、リタは王の気配を探して巣穴を彷徨う。今夜も彼女は、王の部屋の前で待っていた。「……もう、強がりはやめたわ。……今夜は私の部屋に来て。……ミナの姉じゃなく、一人の女として、あなたに甘えさせて……」",
+          "eventCgId": "cg_kai_max_village_girl_02"
         }
       ]
     },
     {
       "id": "room_adventurer_apprentice_action_a_ze_max",
-      "displayName": "冒険者・行動A・対話・ZE最大",
+      "displayName": "冒険者・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "adventurer_apprentice",
       "priority": 10,
@@ -11386,14 +11601,14 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「巣穴の若い連中の訓練計画、作ってみた。基礎体力と連携が甘すぎる。……あたしが叩き直してやる」",
-          "eventCgId": "apprentice_adventurer_adult"
+          "text": "絶望に暮れ、壊れてしまったカノンが、巣穴の部屋の隅に座っていた。王が名を呼んでも、返事は遅く、短い。「……まけない……まけ、な……。……あれ、今の、誰の声だっけ。……あたし、もう……」",
+          "eventCgId": "cg_ze_max_adventurer_apprentice"
         }
       ]
     },
     {
       "id": "room_adventurer_apprentice_action_a_kai_max",
-      "displayName": "冒険者・行動A・対話・KAI最大",
+      "displayName": "冒険者・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "adventurer_apprentice",
       "priority": 10,
@@ -11414,14 +11629,14 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「……ねえ、今夜は負けを認めてやる。……あたしの体、お前の勝ちだ。……だから、責任取って最後まで面倒見ろよな」",
+          "text": "王の声が聞こえただけで、カノンの体が小さく震えた。快楽に堕ちた女の反応は、素直で分かりやすい。王は笑みを浮かべた。「……もう勝ち負けなんて、どうでもいいや。……今夜、あたしのとこ来いよ。……あんたに抱かれると、頭の中が全部それで埋まるんだ……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
     },
     {
       "id": "room_adventurer_apprentice_action_b_ze_max",
-      "displayName": "冒険者・行動B・訓練・ZE最大",
+      "displayName": "冒険者・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "adventurer_apprentice",
       "priority": 10,
@@ -11442,14 +11657,14 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「新入りゴブリンの基礎訓練、卒業試験までやったぞ。巣穴の兵は、あたしが強くする。……文句あるか」",
-          "eventCgId": "apprentice_adventurer_adult"
+          "text": "巣穴の決まりだけが体に残った。カノンは無表情で号令をこなし、心はもうどこにもいなかった。「……まけない……まけ、な……。……あれ、今の、誰の声だっけ。……あたし、もう……」",
+          "eventCgId": "cg_ze_max_adventurer_apprentice"
         }
       ]
     },
     {
       "id": "room_adventurer_apprentice_action_b_kai_max",
-      "displayName": "冒険者・行動B・訓練・KAI最大",
+      "displayName": "冒険者・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "adventurer_apprentice",
       "priority": 10,
@@ -11470,14 +11685,14 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「……強さ比べで負けるのは悔しい。でも、王様に組み敷かれるのは……別腹っていうか。……あーもう、言わせるなよ！」",
+          "text": "巣穴の訓練場。王の手が触れると、カノンは待ちかねたように体を預けた。訓練の意味は、もう二人だけのものだ。「……もう勝ち負けなんて、どうでもいいや。……今夜、あたしのとこ来いよ。……あんたに抱かれると、頭の中が全部それで埋まるんだ……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
     },
     {
       "id": "room_adventurer_apprentice_action_c_ze_max",
-      "displayName": "冒険者・行動C・生活支援・ZE最大",
+      "displayName": "冒険者・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "adventurer_apprentice",
       "priority": 10,
@@ -11498,14 +11713,14 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「夕ごはんは皆の分、作るの手伝ったぞ。食べた人が笑顔になる巣穴なら、戦も勝てる。……姉御肌ってやつだ」",
-          "eventCgId": "apprentice_adventurer_adult"
+          "text": "夜伽に召されたカノンは、抵抗どころか感情すら見せず、巣穴の奥へ連れられていった。人形のような静けさだった。「……まけない……まけ、な……。……あれ、今の、誰の声だっけ。……あたし、もう……」",
+          "eventCgId": "cg_ze_max_adventurer_apprentice"
         }
       ]
     },
     {
       "id": "room_adventurer_apprentice_action_c_kai_max",
-      "displayName": "冒険者・行動C・生活支援・KAI最大",
+      "displayName": "冒険者・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "adventurer_apprentice",
       "priority": 10,
@@ -11526,14 +11741,14 @@
           "id": "node_01",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "「……今夜はあたしの部屋だ。逃げないし、暴れない。……その代わり、朝まで帰すなよ。……約束だ」",
+          "text": "呼ばれなくても、カノンは王の気配を探して巣穴を彷徨う。今夜も彼女は、王の部屋の前で待っていた。「……もう勝ち負けなんて、どうでもいいや。……今夜、あたしのとこ来いよ。……あんたに抱かれると、頭の中が全部それで埋まるんだ……」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ]
     },
     {
       "id": "room_mage_apprentice_action_a_ze_max",
-      "displayName": "ルルナ・行動A・対話・ZE最大",
+      "displayName": "ルルナ・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -11554,14 +11769,14 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「巣穴の魔力の流れ、図にしてみたよ！　ここを直せば結界が二割強くなるはず。……あたし、すっかり巣穴の研究員だね」",
-          "eventCgId": "campaign_mage_apprentice"
+          "text": "絶望に暮れ、壊れてしまったルルナが、巣穴の部屋の隅に座っていた。王が名を呼んでも、返事は遅く、短い。「……じっけん……。……あれ、わたし、何を数えてたんだっけ。……指が、もう、動かないや……」",
+          "eventCgId": "cg_ze_max_mage_apprentice"
         }
       ]
     },
     {
       "id": "room_mage_apprentice_action_a_kai_max",
-      "displayName": "ルルナ・行動A・対話・KAI最大",
+      "displayName": "ルルナ・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -11582,14 +11797,14 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「……今日の被験者は、王様に甘えたくて仕方ない、です。……日誌に書けないくらい。……ねえ、こっち来て」",
+          "text": "快楽に堕ちたルルナは、王の言葉を聞くだけで頬を染める。巣穴の部屋で、二人きりの時間が始まった。「……ねえ王さま、今夜はわたしの部屋で新しい実験しよ？　……なんて顔してるの。……わたしの体が覚えた反応、もっと確かめたいの……」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
     },
     {
       "id": "room_mage_apprentice_action_b_ze_max",
-      "displayName": "ルルナ・行動B・訓練・ZE最大",
+      "displayName": "ルルナ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -11610,14 +11825,14 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「新入りゴブリンへの魔法講座、好評だよ！　巣穴の先生って呼ばれるの。……悪くない響きだよね」",
-          "eventCgId": "campaign_mage_apprentice"
+          "text": "壊れたあとの静けさが、訓練場を満たしていた。ルルナは言われるままに動き、言われなければ止まったままだった。「……じっけん……。……あれ、わたし、何を数えてたんだっけ。……指が、もう、動かないや……」",
+          "eventCgId": "cg_ze_max_mage_apprentice"
         }
       ]
     },
     {
       "id": "room_mage_apprentice_action_b_kai_max",
-      "displayName": "ルルナ・行動B・訓練・KAI最大",
+      "displayName": "ルルナ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -11638,14 +11853,14 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「……訓練より、王様の視線の方が熱いんですけど。……分かってて見てるでしょう。……もっと見てていいよ」",
+          "text": "巣穴の訓練場。王の手が触れると、ルルナは待ちかねたように体を預けた。訓練の意味は、もう二人だけのものだ。「……ねえ王さま、今夜はわたしの部屋で新しい実験しよ？　……なんて顔してるの。……わたしの体が覚えた反応、もっと確かめたいの……」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
     },
     {
       "id": "room_mage_apprentice_action_c_ze_max",
-      "displayName": "ルルナ・行動C・生活支援・ZE最大",
+      "displayName": "ルルナ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -11666,14 +11881,14 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「巣穴の皆の表情、最初より柔らかくなったよ。……あたしもだって？　……そ、そうかもな。ここが、あたしの居場所だもん」",
-          "eventCgId": "campaign_mage_apprentice"
+          "text": "夜伽に召されたルルナは、抵抗どころか感情すら見せず、巣穴の奥へ連れられていった。人形のような静けさだった。「……じっけん……。……あれ、わたし、何を数えてたんだっけ。……指が、もう、動かないや……」",
+          "eventCgId": "cg_ze_max_mage_apprentice"
         }
       ]
     },
     {
       "id": "room_mage_apprentice_action_c_kai_max",
-      "displayName": "ルルナ・行動C・生活支援・KAI最大",
+      "displayName": "ルルナ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "mage_apprentice",
       "priority": 10,
@@ -11694,14 +11909,14 @@
           "id": "node_01",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "「……今夜は日誌お休み。王様と過ごす時間は、記録より記憶に残したいの。……こっち、おいで」",
+          "text": "王の寝所に連れ込まれた日々が、ルルナを変えた。今夜、彼女は自分から王の腕の中に収まりに来た。「……ねえ王さま、今夜はわたしの部屋で新しい実験しよ？　……なんて顔してるの。……わたしの体が覚えた反応、もっと確かめたいの……」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ]
     },
     {
       "id": "room_town_girl_01_action_a_ze_max",
-      "displayName": "サラ・行動A・対話・ZE最大",
+      "displayName": "サラ・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -11722,14 +11937,14 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「巣穴の薬草園の計画書よ。安産薬と傷薬、自給できるようにしたわ。……私の知識は、もう巣穴のものね」",
-          "eventCgId": "town_adult"
+          "text": "心が底まで沈んだサラ。王の言葉は、水面に落ちる雫のように、小さな波紋だけを残して消えた。「…………本の、字が、読めない。……ページを、めくる理由も、もう……」",
+          "eventCgId": "cg_ze_max_town_girl_01"
         }
       ]
     },
     {
       "id": "room_town_girl_01_action_a_kai_max",
-      "displayName": "サラ・行動A・対話・KAI最大",
+      "displayName": "サラ・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -11750,14 +11965,14 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「……ねえ、今夜は本を読まない。……あなたの声が聞きたい気分なの。……隣、座って」",
+          "text": "快楽に堕ちたサラは、王の言葉を聞くだけで頬を染める。巣穴の部屋で、二人きりの時間が始まった。「……今夜の記録は、書けません。……だって、あなたの腕の中では、文字より先に体が答えてしまうから。……ねえ、もう少し、近くにいて……」",
           "eventCgId": "town_adult"
         }
       ]
     },
     {
       "id": "room_town_girl_01_action_b_ze_max",
-      "displayName": "サラ・行動B・訓練・ZE最大",
+      "displayName": "サラ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -11778,14 +11993,14 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「訓練場の救護所、整えたわ。巣穴の戦いは、私が後ろで支える。……それが私の居場所」",
-          "eventCgId": "town_adult"
+          "text": "躾の声に体だけが従う。サラの瞳は虚ろで、巣穴のどこを見ているのか分からない。王は、その従順さを静かに確かめた。「…………本の、字が、読めない。……ページを、めくる理由も、もう……」",
+          "eventCgId": "cg_ze_max_town_girl_01"
         }
       ]
     },
     {
       "id": "room_town_girl_01_action_b_kai_max",
-      "displayName": "サラ・行動B・訓練・KAI最大",
+      "displayName": "サラ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -11806,14 +12021,14 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「……訓練のあとの検診、今日は私が患者ね。……王様の手で、診てほしいの……」",
+          "text": "躾の時間は、サラにとってご褒美の時間に変わっていた。王の号令に、彼女は熱のこもった目で応える。「……今夜の記録は、書けません。……だって、あなたの腕の中では、文字より先に体が答えてしまうから。……ねえ、もう少し、近くにいて……」",
           "eventCgId": "town_adult"
         }
       ]
     },
     {
       "id": "room_town_girl_01_action_c_ze_max",
-      "displayName": "サラ・行動C・生活支援・ZE最大",
+      "displayName": "サラ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -11834,14 +12049,14 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「夕餉の薬膳スープ、妊婦用に配合を変えたわ。……巣穴の母たちは、私が守る。もちろん、私自身もね」",
-          "eventCgId": "town_adult"
+          "text": "呼ばれれば来る。触れられれば、わずかに反応する。壊れたサラの夜が、巣穴で静かに始まった。「…………本の、字が、読めない。……ページを、めくる理由も、もう……」",
+          "eventCgId": "cg_ze_max_town_girl_01"
         }
       ]
     },
     {
       "id": "room_town_girl_01_action_c_kai_max",
-      "displayName": "サラ・行動C・生活支援・KAI最大",
+      "displayName": "サラ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "town_girl_01",
       "priority": 10,
@@ -11862,14 +12077,14 @@
           "id": "node_01",
           "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "「……今夜は、ノートを閉じるわ。……記録できない時間を、あなたと過ごしたいの……」",
+          "text": "呼ばれなくても、サラは王の気配を探して巣穴を彷徨う。今夜も彼女は、王の部屋の前で待っていた。「……今夜の記録は、書けません。……だって、あなたの腕の中では、文字より先に体が答えてしまうから。……ねえ、もう少し、近くにいて……」",
           "eventCgId": "town_adult"
         }
       ]
     },
     {
       "id": "room_town_girl_02_action_a_ze_max",
-      "displayName": "ティア・行動A・対話・ZE最大",
+      "displayName": "ティア・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -11890,14 +12105,14 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「巣穴の制服、デザインしたよ。動きやすくて、強そうで、ちょっと可愛い。……あたしの代表作にしちゃう」",
-          "eventCgId": "campaign_town_02"
+          "text": "心が底まで沈んだティア。王の言葉は、水面に落ちる雫のように、小さな波紋だけを残して消えた。「……あ……。……うん。……あたし、ここに、いるよ。……それ以外は、もう、よくわかんない……」",
+          "eventCgId": "cg_ze_max_town_girl_02"
         }
       ]
     },
     {
       "id": "room_town_girl_02_action_a_kai_max",
-      "displayName": "ティア・行動A・対話・KAI最大",
+      "displayName": "ティア・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -11918,14 +12133,14 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「……今夜、あたしの新しいドレス、見てくれる？　……あなたに見せるためだけに作ったの。……脱がせるのも、あなたの役目だけどね」",
-          "eventCgId": "campaign_town_02"
+          "text": "快楽に堕ちたティアは、王の言葉を聞くだけで頬を染める。巣穴の部屋で、二人きりの時間が始まった。「……ねえ、今夜はあたしを一番に可愛がって？　……他の子より先に、あたしの部屋に来るって約束して。……わがまま、聞いてくれるよね……」",
+          "eventCgId": "cg_kai_max_town_girl_02"
         }
       ]
     },
     {
       "id": "room_town_girl_02_action_b_ze_max",
-      "displayName": "ティア・行動B・訓練・ZE最大",
+      "displayName": "ティア・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -11946,14 +12161,14 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「新入りゴブリンの服、全部直したよ。巣穴の見た目は巣穴の格。……あたしが保証する」",
-          "eventCgId": "campaign_town_02"
+          "text": "壊れたあとの静けさが、訓練場を満たしていた。ティアは言われるままに動き、言われなければ止まったままだった。「……あ……。……うん。……あたし、ここに、いるよ。……それ以外は、もう、よくわかんない……」",
+          "eventCgId": "cg_ze_max_town_girl_02"
         }
       ]
     },
     {
       "id": "room_town_girl_02_action_b_kai_max",
-      "displayName": "ティア・行動B・訓練・KAI最大",
+      "displayName": "ティア・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -11974,14 +12189,14 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「……褒められると弱いんだ、あたし。……もっと言って。今日のあたし、可愛いでしょ……？」",
-          "eventCgId": "campaign_town_02"
+          "text": "号令のたびに、ティアの体が素直に反応する。王の躾は完成していた。彼女はもう、巣穴の外の世界を思い出さない。「……ねえ、今夜はあたしを一番に可愛がって？　……他の子より先に、あたしの部屋に来るって約束して。……わがまま、聞いてくれるよね……」",
+          "eventCgId": "cg_kai_max_town_girl_02"
         }
       ]
     },
     {
       "id": "room_town_girl_02_action_c_ze_max",
-      "displayName": "ティア・行動C・生活支援・ZE最大",
+      "displayName": "ティア・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -12002,14 +12217,14 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「夕ごはんの前に、皆の服の綻びを直したよ。巣穴の女は、いつも綺麗でいるの。……あたしの決まり」",
-          "eventCgId": "campaign_town_02"
+          "text": "王の寝所。ティアはされるがまま、虚ろな目で天井を見ていた。絶望の底は、こんなにも静かだ。「……あ……。……うん。……あたし、ここに、いるよ。……それ以外は、もう、よくわかんない……」",
+          "eventCgId": "cg_ze_max_town_girl_02"
         }
       ]
     },
     {
       "id": "room_town_girl_02_action_c_kai_max",
-      "displayName": "ティア・行動C・生活支援・KAI最大",
+      "displayName": "ティア・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "town_girl_02",
       "priority": 10,
@@ -12030,14 +12245,14 @@
           "id": "node_01",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "「……今夜はあたしの部屋で採寸、ね。……あなたの体の寸法、まだ測ってないでしょう？　……嘘。口実だよ、来てほしいだけ」",
-          "eventCgId": "campaign_town_02"
+          "text": "夜伽の支度を済ませたティアが、自ら王の寝所の扉を開けた。巣穴の夜は、彼女にとって一日の始まりだった。「……ねえ、今夜はあたしを一番に可愛がって？　……他の子より先に、あたしの部屋に来るって約束して。……わがまま、聞いてくれるよね……」",
+          "eventCgId": "cg_kai_max_town_girl_02"
         }
       ]
     },
     {
       "id": "room_swordswoman_action_a_ze_max",
-      "displayName": "剣士・行動A・対話・ZE最大",
+      "displayName": "剣士・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "swordswoman",
       "priority": 10,
@@ -12058,14 +12273,14 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「巣穴の兵の剣の型、統一した。これで戦力は底上げされる。……私の仕事は、増える一方だな」",
-          "eventCgId": "adventurer_adult"
+          "text": "絶望に暮れ、壊れてしまったレイラが、巣穴の部屋の隅に座っていた。王が名を呼んでも、返事は遅く、短い。「…………。……ああ、あなたか。……座っていいなら、そうする。……立っている意味が、もう……」",
+          "eventCgId": "cg_ze_max_swordswoman"
         }
       ]
     },
     {
       "id": "room_swordswoman_action_a_kai_max",
-      "displayName": "剣士・行動A・対話・KAI最大",
+      "displayName": "剣士・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "swordswoman",
       "priority": 10,
@@ -12086,14 +12301,14 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「……今夜は、剣士の顔は捨てる。……一人の女として、お前の前にいる。……その意味、分かるな」",
-          "eventCgId": "adventurer_adult"
+          "text": "もう抵抗の演技すらしない。レイラは王の前に座り、甘えるような目で見上げた。彼女の世界は、この巣穴で完結している。「……今夜は、私の部屋に。……言い訳はしない。……あなたの前でだけ、私は剣士であることをやめられる。……それが、救いなんだ……」",
+          "eventCgId": "cg_kai_max_swordswoman"
         }
       ]
     },
     {
       "id": "room_swordswoman_action_b_ze_max",
-      "displayName": "剣士・行動B・訓練・ZE最大",
+      "displayName": "剣士・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "swordswoman",
       "priority": 10,
@@ -12114,14 +12329,14 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「若いゴブリンの卒業稽古が済んだ。巣穴の剣は、私が保証する。……胸を張れ」",
-          "eventCgId": "adventurer_adult"
+          "text": "巣穴の決まりだけが体に残った。レイラは無表情で号令をこなし、心はもうどこにもいなかった。「…………。……ああ、あなたか。……座っていいなら、そうする。……立っている意味が、もう……」",
+          "eventCgId": "cg_ze_max_swordswoman"
         }
       ]
     },
     {
       "id": "room_swordswoman_action_b_kai_max",
-      "displayName": "剣士・行動B・訓練・KAI最大",
+      "displayName": "剣士・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "swordswoman",
       "priority": 10,
@@ -12142,14 +12357,14 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「……組手で負けたことはない。だがお前には、負けてもいいと思ってしまう。……剣士の誇りが、女に負けたのだ」",
-          "eventCgId": "adventurer_adult"
+          "text": "巣穴の訓練場。王の手が触れると、レイラは待ちかねたように体を預けた。訓練の意味は、もう二人だけのものだ。「……今夜は、私の部屋に。……言い訳はしない。……あなたの前でだけ、私は剣士であることをやめられる。……それが、救いなんだ……」",
+          "eventCgId": "cg_kai_max_swordswoman"
         }
       ]
     },
     {
       "id": "room_swordswoman_action_c_ze_max",
-      "displayName": "剣士・行動C・生活支援・ZE最大",
+      "displayName": "剣士・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "swordswoman",
       "priority": 10,
@@ -12170,14 +12385,14 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「夕餉は皆で囲んだ。食べる者の顔が緩む巣穴は、強い。……私も、その一員だ」",
-          "eventCgId": "adventurer_adult"
+          "text": "夜伽に召されたレイラは、抵抗どころか感情すら見せず、巣穴の奥へ連れられていった。人形のような静けさだった。「…………。……ああ、あなたか。……座っていいなら、そうする。……立っている意味が、もう……」",
+          "eventCgId": "cg_ze_max_swordswoman"
         }
       ]
     },
     {
       "id": "room_swordswoman_action_c_kai_max",
-      "displayName": "剣士・行動C・生活支援・KAI最大",
+      "displayName": "剣士・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "swordswoman",
       "priority": 10,
@@ -12198,14 +12413,14 @@
           "id": "node_01",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "「……今夜は私の部屋へ来い。命令ではなく、願いだ。……剣士の願いを、無下にするなよ」",
-          "eventCgId": "adventurer_adult"
+          "text": "王の寝所に連れ込まれた日々が、レイラを変えた。今夜、彼女は自分から王の腕の中に収まりに来た。「……今夜は、私の部屋に。……言い訳はしない。……あなたの前でだけ、私は剣士であることをやめられる。……それが、救いなんだ……」",
+          "eventCgId": "cg_kai_max_swordswoman"
         }
       ]
     },
     {
       "id": "room_mage_action_a_ze_max",
-      "displayName": "魔術師・行動A・対話・ZE最大",
+      "displayName": "魔術師・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "mage",
       "priority": 10,
@@ -12226,14 +12441,14 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「巣穴の結界、改良案をまとめたわ。私の知識は、もう巣穴の財産。……有効に使いなさい」",
-          "eventCgId": "campaign_mage"
+          "text": "絶望に暮れ、壊れてしまったエルミナが、巣穴の部屋の隅に座っていた。王が名を呼んでも、返事は遅く、短い。「……ああ、あなたね。……座るわ。……考えることは、もう、疲れてしまったから……」",
+          "eventCgId": "cg_ze_max_mage"
         }
       ]
     },
     {
       "id": "room_mage_action_a_kai_max",
-      "displayName": "魔術師・行動A・対話・KAI最大",
+      "displayName": "魔術師・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "mage",
       "priority": 10,
@@ -12254,14 +12469,14 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「……今夜は研究は休み。……一人の女として、王に甘える夜があってもいいでしょう？　……たまには、ね」",
+          "text": "王の声が聞こえただけで、エルミナの体が小さく震えた。快楽に堕ちた女の反応は、素直で分かりやすい。王は笑みを浮かべた。「……今夜は研究は休み。……一人の女として、王に甘える夜があってもいいでしょう？　……私の部屋で、朝まで離さないで……」",
           "eventCgId": "campaign_mage"
         }
       ]
     },
     {
       "id": "room_mage_action_b_ze_max",
-      "displayName": "魔術師・行動B・訓練・ZE最大",
+      "displayName": "魔術師・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "mage",
       "priority": 10,
@@ -12282,14 +12497,14 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「魔法兵の育成課程、完成したわ。巣穴の戦力は、私の知識で底上げされる。……胸を張りなさい」",
-          "eventCgId": "campaign_mage"
+          "text": "巣穴の決まりだけが体に残った。エルミナは無表情で号令をこなし、心はもうどこにもいなかった。「……ああ、あなたね。……座るわ。……考えることは、もう、疲れてしまったから……」",
+          "eventCgId": "cg_ze_max_mage"
         }
       ]
     },
     {
       "id": "room_mage_action_b_kai_max",
-      "displayName": "魔術師・行動B・訓練・KAI最大",
+      "displayName": "魔術師・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "mage",
       "priority": 10,
@@ -12310,14 +12525,14 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「……王の前では、理性の箍が緩むの。……魔術師の矜持より、女の本音が勝つ夜もあるわ……」",
+          "text": "躾の時間は、エルミナにとってご褒美の時間に変わっていた。王の号令に、彼女は熱のこもった目で応える。「……今夜は研究は休み。……一人の女として、王に甘える夜があってもいいでしょう？　……私の部屋で、朝まで離さないで……」",
           "eventCgId": "campaign_mage"
         }
       ]
     },
     {
       "id": "room_mage_action_c_ze_max",
-      "displayName": "魔術師・行動C・生活支援・ZE最大",
+      "displayName": "魔術師・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "mage",
       "priority": 10,
@@ -12338,14 +12553,14 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「夕餉の席で、子たちの魔力談義に花が咲いたわ。巣穴は、知識の交わる場所になった。……私の居場所として、悪くない」",
-          "eventCgId": "campaign_mage"
+          "text": "夜伽に召されたエルミナは、抵抗どころか感情すら見せず、巣穴の奥へ連れられていった。人形のような静けさだった。「……ああ、あなたね。……座るわ。……考えることは、もう、疲れてしまったから……」",
+          "eventCgId": "cg_ze_max_mage"
         }
       ]
     },
     {
       "id": "room_mage_action_c_kai_max",
-      "displayName": "魔術師・行動C・生活支援・KAI最大",
+      "displayName": "魔術師・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "mage",
       "priority": 10,
@@ -12366,14 +12581,14 @@
           "id": "node_01",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "「……今夜は私の部屋へ。……古代の扉より、あなたの体の方が、今の私には興味深いの。……ふふ、冗談だと思う？」",
+          "text": "王の寝所に連れ込まれた日々が、エルミナを変えた。今夜、彼女は自分から王の腕の中に収まりに来た。「……今夜は研究は休み。……一人の女として、王に甘える夜があってもいいでしょう？　……私の部屋で、朝まで離さないで……」",
           "eventCgId": "campaign_mage"
         }
       ]
     },
     {
       "id": "room_sister_action_a_ze_max",
-      "displayName": "シスター・行動A・対話・ZE最大",
+      "displayName": "シスター・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "sister",
       "priority": 10,
@@ -12394,14 +12609,14 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「巣穴の子たちの名付けの儀式、整えました。生まれた子は皆、祝福されて育ちます。……巣穴の決まりに、いたしますね」",
-          "eventCgId": "sister_adult"
+          "text": "心が底まで沈んだセレス。王の言葉は、水面に落ちる雫のように、小さな波紋だけを残して消えた。「……かみ、さま……。……ああ、ごめんなさい。……祈りの続きが、もう、出てこないんです……」",
+          "eventCgId": "cg_ze_max_sister"
         }
       ]
     },
     {
       "id": "room_sister_action_a_kai_max",
-      "displayName": "シスター・行動A・対話・KAI最大",
+      "displayName": "シスター・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "sister",
       "priority": 10,
@@ -12422,14 +12637,14 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「……今夜は、祈りの言葉が出てきません。……あなたのことが、頭から離れないのです。……罪深い、ですね」",
-          "eventCgId": "sister_adult"
+          "text": "王の声が聞こえただけで、セレスの体が小さく震えた。快楽に堕ちた女の反応は、素直で分かりやすい。王は笑みを浮かべた。「……今夜も、私の部屋に来てくださいますか。……祈りでは、もう満たされないんです。……あなたの温もりだけが、私の救いになってしまいました……」",
+          "eventCgId": "cg_kai_max_sister"
         }
       ]
     },
     {
       "id": "room_sister_action_b_ze_max",
-      "displayName": "シスター・行動B・訓練・ZE最大",
+      "displayName": "シスター・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "sister",
       "priority": 10,
@@ -12450,14 +12665,14 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「訓練場の救護班、育ちました。巣穴の戦いは、私たちが後ろで支えます。……安心して、戦ってくださいね」",
-          "eventCgId": "sister_adult"
+          "text": "巣穴の決まりだけが体に残った。セレスは無表情で号令をこなし、心はもうどこにもいなかった。「……かみ、さま……。……ああ、ごめんなさい。……祈りの続きが、もう、出てこないんです……」",
+          "eventCgId": "cg_ze_max_sister"
         }
       ]
     },
     {
       "id": "room_sister_action_b_kai_max",
-      "displayName": "シスター・行動B・訓練・KAI最大",
+      "displayName": "シスター・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "sister",
       "priority": 10,
@@ -12478,14 +12693,14 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「……今日は私が、癒されたいのです。……王様の腕の中で眠ることが、私の祈りへの答えになってきました……」",
-          "eventCgId": "sister_adult"
+          "text": "躾の時間は、セレスにとってご褒美の時間に変わっていた。王の号令に、彼女は熱のこもった目で応える。「……今夜も、私の部屋に来てくださいますか。……祈りでは、もう満たされないんです。……あなたの温もりだけが、私の救いになってしまいました……」",
+          "eventCgId": "cg_kai_max_sister"
         }
       ]
     },
     {
       "id": "room_sister_action_c_ze_max",
-      "displayName": "シスター・行動C・生活支援・ZE最大",
+      "displayName": "シスター・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "sister",
       "priority": 10,
@@ -12506,14 +12721,14 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「夕ごはんの前の祈り、皆が静かに聞いてくれました。食べた人が笑顔になる巣穴は、神に愛されています。……きっと」",
-          "eventCgId": "sister_adult"
+          "text": "呼ばれれば来る。触れられれば、わずかに反応する。壊れたセレスの夜が、巣穴で静かに始まった。「……かみ、さま……。……ああ、ごめんなさい。……祈りの続きが、もう、出てこないんです……」",
+          "eventCgId": "cg_ze_max_sister"
         }
       ]
     },
     {
       "id": "room_sister_action_c_kai_max",
-      "displayName": "シスター・行動C・生活支援・KAI最大",
+      "displayName": "シスター・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "sister",
       "priority": 10,
@@ -12534,14 +12749,14 @@
           "id": "node_01",
           "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "「……今夜は、私の部屋で祈りを捧げさせてください。……あなたの、健やかなる実りのために。……それだけでは、ないのですけれど」",
-          "eventCgId": "sister_adult"
+          "text": "王の寝所に連れ込まれた日々が、セレスを変えた。今夜、彼女は自分から王の腕の中に収まりに来た。「……今夜も、私の部屋に来てくださいますか。……祈りでは、もう満たされないんです。……あなたの温もりだけが、私の救いになってしまいました……」",
+          "eventCgId": "cg_kai_max_sister"
         }
       ]
     },
     {
       "id": "room_thief_action_a_ze_max",
-      "displayName": "シルヴィ・行動A・対話・ZE最大",
+      "displayName": "シルヴィ・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -12562,14 +12777,14 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「巣穴の警備の綻び、全部潰しておいたよ。斥候の目は、守りにも使える。……あたしの新しい役目だね」",
-          "eventCgId": "campaign_thief"
+          "text": "絶望に暮れ、壊れてしまったシルヴィが、巣穴の部屋の隅に座っていた。王が名を呼んでも、返事は遅く、短い。「……あ……。……うん、ここにいる。……姫様の顔も、だんだん、遠くて……」",
+          "eventCgId": "cg_ze_max_thief"
         }
       ]
     },
     {
       "id": "room_thief_action_a_kai_max",
-      "displayName": "シルヴィ・行動A・対話・KAI最大",
+      "displayName": "シルヴィ・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -12590,14 +12805,14 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「……今夜は隠密はお休み。……隠し事なしで、王様に全部見せてあげる。……あたしの本音も、体もね」",
-          "eventCgId": "campaign_thief"
+          "text": "王の声が聞こえただけで、シルヴィの体が小さく震えた。快楽に堕ちた女の反応は、素直で分かりやすい。王は笑みを浮かべた。「……今夜、あたしの部屋に忍び込んでよ。……鍵も罠も、全部外しておくから。……姫様より先に、あんたに見つけてほしいんだ……」",
+          "eventCgId": "cg_kai_max_thief"
         }
       ]
     },
     {
       "id": "room_thief_action_b_ze_max",
-      "displayName": "シルヴィ・行動B・訓練・ZE最大",
+      "displayName": "シルヴィ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -12618,14 +12833,14 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「新入りの斥候教育、卒業だよ。巣穴の目は、私が保証する。……任せて」",
-          "eventCgId": "campaign_thief"
+          "text": "躾の声に体だけが従う。シルヴィの瞳は虚ろで、巣穴のどこを見ているのか分からない。王は、その従順さを静かに確かめた。「……あ……。……うん、ここにいる。……姫様の顔も、だんだん、遠くて……」",
+          "eventCgId": "cg_ze_max_thief"
         }
       ]
     },
     {
       "id": "room_thief_action_b_kai_max",
-      "displayName": "シルヴィ・行動B・訓練・KAI最大",
+      "displayName": "シルヴィ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -12646,14 +12861,14 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「……王様に捕まるのは、二度目も悪くないね。……今夜は逃げないから、じっくり捕まえて」",
-          "eventCgId": "campaign_thief"
+          "text": "躾の時間は、シルヴィにとってご褒美の時間に変わっていた。王の号令に、彼女は熱のこもった目で応える。「……今夜、あたしの部屋に忍び込んでよ。……鍵も罠も、全部外しておくから。……姫様より先に、あんたに見つけてほしいんだ……」",
+          "eventCgId": "cg_kai_max_thief"
         }
       ]
     },
     {
       "id": "room_thief_action_c_ze_max",
-      "displayName": "シルヴィ・行動C・生活支援・ZE最大",
+      "displayName": "シルヴィ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -12674,14 +12889,14 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「夕ごはんは皆の分、運ぶの手伝ったよ。食べた人が笑顔になる巣穴は、強い。……あたしも、その一人」",
-          "eventCgId": "campaign_thief"
+          "text": "呼ばれれば来る。触れられれば、わずかに反応する。壊れたシルヴィの夜が、巣穴で静かに始まった。「……あ……。……うん、ここにいる。……姫様の顔も、だんだん、遠くて……」",
+          "eventCgId": "cg_ze_max_thief"
         }
       ]
     },
     {
       "id": "room_thief_action_c_kai_max",
-      "displayName": "シルヴィ・行動C・生活支援・KAI最大",
+      "displayName": "シルヴィ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "thief",
       "priority": 10,
@@ -12702,14 +12917,14 @@
           "id": "node_01",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief",
-          "text": "「……今夜はあたしの部屋に忍び込んで。……斥候の部屋に忍び込めるのは、王様だけだよ」",
-          "eventCgId": "campaign_thief"
+          "text": "夜伽の支度を済ませたシルヴィが、自ら王の寝所の扉を開けた。巣穴の夜は、彼女にとって一日の始まりだった。「……今夜、あたしの部屋に忍び込んでよ。……鍵も罠も、全部外しておくから。……姫様より先に、あんたに見つけてほしいんだ……」",
+          "eventCgId": "cg_kai_max_thief"
         }
       ]
     },
     {
       "id": "room_maid_action_a_ze_max",
-      "displayName": "メイファ・行動A・対話・ZE最大",
+      "displayName": "メイファ・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -12730,14 +12945,14 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「巣穴の生活表、完成しました。食事、訓練、休憩、全部入りです。……巣穴の家政は、私が預かります」",
-          "eventCgId": "campaign_maid"
+          "text": "心が底まで沈んだメイファ。王の言葉は、水面に落ちる雫のように、小さな波紋だけを残して消えた。「……お仕え、いたします。……どなたに、でしたか。……申し訳ありません、もう、思い出せなくて……」",
+          "eventCgId": "cg_ze_max_maid"
         }
       ]
     },
     {
       "id": "room_maid_action_a_kai_max",
-      "displayName": "メイファ・行動A・対話・KAI最大",
+      "displayName": "メイファ・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -12758,14 +12973,14 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「……今夜は、お仕えする側の顔を忘れたいのです。……一人の女として、王様に甘える。……たまには、許してください」",
-          "eventCgId": "campaign_maid"
+          "text": "快楽に堕ちたメイファは、王の言葉を聞くだけで頬を染める。巣穴の部屋で、二人きりの時間が始まった。「……今夜のご用命は、私の部屋でお聞かせください。……鍵は、もう掛けません。……あなた専属のメイドとして、朝までお仕えしますから……」",
+          "eventCgId": "cg_kai_max_maid"
         }
       ]
     },
     {
       "id": "room_maid_action_b_ze_max",
-      "displayName": "メイファ・行動B・訓練・ZE最大",
+      "displayName": "メイファ・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -12786,14 +13001,14 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「訓練場の用具管理、整えました。巣穴の戦いは、私たちが支えます。……任せてください」",
-          "eventCgId": "campaign_maid"
+          "text": "巣穴の決まりだけが体に残った。メイファは無表情で号令をこなし、心はもうどこにもいなかった。「……お仕え、いたします。……どなたに、でしたか。……申し訳ありません、もう、思い出せなくて……」",
+          "eventCgId": "cg_ze_max_maid"
         }
       ]
     },
     {
       "id": "room_maid_action_b_kai_max",
-      "displayName": "メイファ・行動B・訓練・KAI最大",
+      "displayName": "メイファ・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -12814,14 +13029,14 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「……今日は私が、お世話される側になりたいのです。……完璧なメイドの、たった一つのわがままです」",
-          "eventCgId": "campaign_maid"
+          "text": "躾の時間は、メイファにとってご褒美の時間に変わっていた。王の号令に、彼女は熱のこもった目で応える。「……今夜のご用命は、私の部屋でお聞かせください。……鍵は、もう掛けません。……あなた専属のメイドとして、朝までお仕えしますから……」",
+          "eventCgId": "cg_kai_max_maid"
         }
       ]
     },
     {
       "id": "room_maid_action_c_ze_max",
-      "displayName": "メイファ・行動C・生活支援・ZE最大",
+      "displayName": "メイファ・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -12842,14 +13057,14 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「夕ごはんは皆の分、栄養表通りに作りました。食べた人が笑顔になる巣穴は、強いです。……私の持論です」",
-          "eventCgId": "campaign_maid"
+          "text": "王の寝所。メイファはされるがまま、虚ろな目で天井を見ていた。絶望の底は、こんなにも静かだ。「……お仕え、いたします。……どなたに、でしたか。……申し訳ありません、もう、思い出せなくて……」",
+          "eventCgId": "cg_ze_max_maid"
         }
       ]
     },
     {
       "id": "room_maid_action_c_kai_max",
-      "displayName": "メイファ・行動C・生活支援・KAI最大",
+      "displayName": "メイファ・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "maid",
       "priority": 10,
@@ -12870,14 +13085,14 @@
           "id": "node_01",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "「……今夜は私の部屋へ。……予定表には、もう書いてあります。『王様、お泊まり』と。……ふふ、冗談ではありませんよ」",
-          "eventCgId": "campaign_maid"
+          "text": "王の寝所に連れ込まれた日々が、メイファを変えた。今夜、彼女は自分から王の腕の中に収まりに来た。「……今夜のご用命は、私の部屋でお聞かせください。……鍵は、もう掛けません。……あなた専属のメイドとして、朝までお仕えしますから……」",
+          "eventCgId": "cg_kai_max_maid"
         }
       ]
     },
     {
       "id": "room_knight_action_a_ze_max",
-      "displayName": "騎士・行動A・対話・ZE最大",
+      "displayName": "騎士・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "knight",
       "priority": 10,
@@ -12898,14 +13113,14 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「巣穴の兵の規律、叩き込んだ。これで戦力は段違いだ。……私の仕事は、巣穴を強くすることになった」",
-          "eventCgId": "campaign_knight"
+          "text": "心が底まで沈んだアーディス。王の言葉は、水面に落ちる雫のように、小さな波紋だけを残して消えた。「……騎士、アーディス……。……それが、私の、名前でしたね。……もう、それ以外は……」",
+          "eventCgId": "cg_ze_max_knight"
         }
       ]
     },
     {
       "id": "room_knight_action_a_kai_max",
-      "displayName": "騎士・行動A・対話・KAI最大",
+      "displayName": "騎士・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "knight",
       "priority": 10,
@@ -12926,14 +13141,14 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「……今夜は、騎士の顔は脱ぐ。……一人の女として、お前の前に立つ。……笑うなよ」",
-          "eventCgId": "campaign_knight"
+          "text": "快楽に堕ちたアーディスは、王の言葉を聞くだけで頬を染める。巣穴の部屋で、二人きりの時間が始まった。「……今夜、私の部屋へ。……これは命令ではなく、懇願です。……鎧を脱いだ私を、あなたの好きにしてください。……もう、それだけが、私の救いです……」",
+          "eventCgId": "cg_kai_max_knight"
         }
       ]
     },
     {
       "id": "room_knight_action_b_ze_max",
-      "displayName": "騎士・行動B・訓練・ZE最大",
+      "displayName": "騎士・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "knight",
       "priority": 10,
@@ -12954,14 +13169,14 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「若いゴブリンの卒業稽古が済んだ。巣穴の剣は、私が保証する。……誇りを持て」",
-          "eventCgId": "campaign_knight"
+          "text": "壊れたあとの静けさが、訓練場を満たしていた。アーディスは言われるままに動き、言われなければ止まったままだった。「……騎士、アーディス……。……それが、私の、名前でしたね。……もう、それ以外は……」",
+          "eventCgId": "cg_ze_max_knight"
         }
       ]
     },
     {
       "id": "room_knight_action_b_kai_max",
-      "displayName": "騎士・行動B・訓練・KAI最大",
+      "displayName": "騎士・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "knight",
       "priority": 10,
@@ -12982,14 +13197,14 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「……組手では負け知らずだった私が、お前には勝てない夜がある。……騎士の誇りは、女の本能に敗れたのだ」",
-          "eventCgId": "campaign_knight"
+          "text": "号令のたびに、アーディスの体が素直に反応する。王の躾は完成していた。彼女はもう、巣穴の外の世界を思い出さない。「……今夜、私の部屋へ。……これは命令ではなく、懇願です。……鎧を脱いだ私を、あなたの好きにしてください。……もう、それだけが、私の救いです……」",
+          "eventCgId": "cg_kai_max_knight"
         }
       ]
     },
     {
       "id": "room_knight_action_c_ze_max",
-      "displayName": "騎士・行動C・生活支援・ZE最大",
+      "displayName": "騎士・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "knight",
       "priority": 10,
@@ -13010,14 +13225,14 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「夕餉は皆で囲んだ。食べる者の規律ある巣穴は強い。……私も、その一員だ」",
-          "eventCgId": "campaign_knight"
+          "text": "夜伽に召されたアーディスは、抵抗どころか感情すら見せず、巣穴の奥へ連れられていった。人形のような静けさだった。「……騎士、アーディス……。……それが、私の、名前でしたね。……もう、それ以外は……」",
+          "eventCgId": "cg_ze_max_knight"
         }
       ]
     },
     {
       "id": "room_knight_action_c_kai_max",
-      "displayName": "騎士・行動C・生活支援・KAI最大",
+      "displayName": "騎士・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "knight",
       "priority": 10,
@@ -13038,14 +13253,14 @@
           "id": "node_01",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "「……今夜は私の部屋へ来い。命令ではなく、騎士の願いだ。……無下にはするなよ」",
-          "eventCgId": "campaign_knight"
+          "text": "夜伽の支度を済ませたアーディスが、自ら王の寝所の扉を開けた。巣穴の夜は、彼女にとって一日の始まりだった。「……今夜、私の部屋へ。……これは命令ではなく、懇願です。……鎧を脱いだ私を、あなたの好きにしてください。……もう、それだけが、私の救いです……」",
+          "eventCgId": "cg_kai_max_knight"
         }
       ]
     },
     {
       "id": "room_princess_action_a_ze_max",
-      "displayName": "姫・行動A・対話・ZE最大",
+      "displayName": "姫・行動A・対話・絶望値最大",
       "type": "character_event",
       "characterId": "princess",
       "priority": 10,
@@ -13066,14 +13281,14 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「巣穴の子たちの教育課程、作りました。読み書き、歴史、作法。……新しい国の礎は、私が育てます」",
-          "eventCgId": "campaign_princess"
+          "text": "心が底まで沈んだリーリア。王の言葉は、水面に落ちる雫のように、小さな波紋だけを残して消えた。「……わたくしは……。……ああ、あなたでしたか。……もう、何も、考えたくないのです……」",
+          "eventCgId": "cg_ze_max_princess"
         }
       ]
     },
     {
       "id": "room_princess_action_a_kai_max",
-      "displayName": "姫・行動A・対話・KAI最大",
+      "displayName": "姫・行動A・対話・快楽値最大",
       "type": "character_event",
       "characterId": "princess",
       "priority": 10,
@@ -13094,14 +13309,14 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「……今夜は、王女の顔は置いてきます。……一人の女として、あなたの腕の中にいたい。……それが、今のわたくしの本音です」",
-          "eventCgId": "campaign_princess"
+          "text": "もう抵抗の演技すらしない。リーリアは王の前に座り、甘えるような目で見上げた。彼女の世界は、この巣穴で完結している。「……今夜は、わたくしの部屋にいらしてください。……王女としてではなく、一人の女として、あなたに愛されたいのです。……この国も、誇りも、今夜は忘れさせて……」",
+          "eventCgId": "cg_kai_max_princess"
         }
       ]
     },
     {
       "id": "room_princess_action_b_ze_max",
-      "displayName": "姫・行動B・訓練・ZE最大",
+      "displayName": "姫・行動B・訓練・絶望値最大",
       "type": "character_event",
       "characterId": "princess",
       "priority": 10,
@@ -13122,14 +13337,14 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「若いゴブリンたちの作法教育、任されました。巣穴の子は、巣穴の誇りを持って育ちます。……私が保証します」",
-          "eventCgId": "campaign_princess"
+          "text": "壊れたあとの静けさが、訓練場を満たしていた。リーリアは言われるままに動き、言われなければ止まったままだった。「……わたくしは……。……ああ、あなたでしたか。……もう、何も、考えたくないのです……」",
+          "eventCgId": "cg_ze_max_princess"
         }
       ]
     },
     {
       "id": "room_princess_action_b_kai_max",
-      "displayName": "姫・行動B・訓練・KAI最大",
+      "displayName": "姫・行動B・訓練・快楽値最大",
       "type": "character_event",
       "characterId": "princess",
       "priority": 10,
@@ -13150,14 +13365,14 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「……強さ比べなら、もう勝てません。……王の前では、女であることを思い出してしまう。……それで、いいのです」",
-          "eventCgId": "campaign_princess"
+          "text": "巣穴の訓練場。王の手が触れると、リーリアは待ちかねたように体を預けた。訓練の意味は、もう二人だけのものだ。「……今夜は、わたくしの部屋にいらしてください。……王女としてではなく、一人の女として、あなたに愛されたいのです。……この国も、誇りも、今夜は忘れさせて……」",
+          "eventCgId": "cg_kai_max_princess"
         }
       ]
     },
     {
       "id": "room_princess_action_c_ze_max",
-      "displayName": "姫・行動C・生活支援・ZE最大",
+      "displayName": "姫・行動C・生活支援・絶望値最大",
       "type": "character_event",
       "characterId": "princess",
       "priority": 10,
@@ -13178,14 +13393,14 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「夕餉は皆で囲みました。食べた人が笑顔になる巣穴は、強い国になります。……わたくしも、その一員です」",
-          "eventCgId": "campaign_princess"
+          "text": "王の寝所。リーリアはされるがまま、虚ろな目で天井を見ていた。絶望の底は、こんなにも静かだ。「……わたくしは……。……ああ、あなたでしたか。……もう、何も、考えたくないのです……」",
+          "eventCgId": "cg_ze_max_princess"
         }
       ]
     },
     {
       "id": "room_princess_action_c_kai_max",
-      "displayName": "姫・行動C・生活支援・KAI最大",
+      "displayName": "姫・行動C・生活支援・快楽値最大",
       "type": "character_event",
       "characterId": "princess",
       "priority": 10,
@@ -13206,8 +13421,8 @@
           "id": "node_01",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "「……今夜は、わたくしの部屋へ。……王女の願いです、無下にしないでくださいね。……朝まで、あなたのものです」",
-          "eventCgId": "campaign_princess"
+          "text": "夜伽の支度を済ませたリーリアが、自ら王の寝所の扉を開けた。巣穴の夜は、彼女にとって一日の始まりだった。「……今夜は、わたくしの部屋にいらしてください。……王女としてではなく、一人の女として、あなたに愛されたいのです。……この国も、誇りも、今夜は忘れさせて……」",
+          "eventCgId": "cg_kai_max_princess"
         }
       ]
     },

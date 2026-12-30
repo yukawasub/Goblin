@@ -324,10 +324,10 @@ func handle_base() -> void:
 		press(objective_btn)
 
 func handle_rooms() -> void:
-	# Character detail screen: action buttons carry "ZE ..." tooltips.
+	# Character detail screen: action buttons carry "絶望値 ..." tooltips.
 	var ze_buttons: Array = []
 	for btn in all_buttons():
-		if btn.tooltip_text.begins_with("ZE "):
+		if btn.tooltip_text.begins_with("絶望値 "):
 			ze_buttons.append(btn)
 	if not ze_buttons.is_empty():
 		var objective: Dictionary = game.model.progression_objective()

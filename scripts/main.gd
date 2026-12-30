@@ -1214,7 +1214,7 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	for action in actions:
 		var deltas: Dictionary = action.get("conditionDeltas", {})
 		var button := _button(String(action.get("displayName", "イベント")), func(selected = action): _execute_character_action(character_id, selected), true)
-		button.tooltip_text = "ZE %+d / KAI %+d / 孕値 %+d" % [deltas.get("ze", 0), deltas.get("kai", 0), deltas.get("hara", 0)]
+		button.tooltip_text = "絶望値 %+d / 快楽値 %+d / 孕値 %+d" % [deltas.get("ze", 0), deltas.get("kai", 0), deltas.get("hara", 0)]
 		button.disabled = not model.can_take_action("character_event") or int(model.state.food) < int(store.data.settings.foodCosts.special_interaction)
 		column.add_child(button)
 		column.add_child(_label(button.tooltip_text, 13, COLORS.muted))
@@ -1230,7 +1230,7 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 		column.add_child(_button("開発用の状態操作", func(): debug_controls.visible = not debug_controls.visible))
 		column.add_child(debug_controls)
 		for key in ["ze", "kai", "hara"]:
-			debug_controls.add_child(_button(String(key).to_upper() + "を最大化", func(stat = key): _debug_maximize_character_stat(character_id, stat)))
+			debug_controls.add_child(_button(({"ze": "絶望値", "kai": "快楽値", "hara": "孕値"}[key]) + "を最大化", func(stat = key): _debug_maximize_character_stat(character_id, stat)))
 		debug_controls.add_child(_button("状態値をリセット", func(): _debug_reset_character_stats(character_id)))
 	column.add_spacer(false)
 	_dock_continue("キャラクター選択へ戻る", _show_character_event_selection)
@@ -1327,7 +1327,7 @@ func _show_turn_result(turn_result: Dictionary, summary: String, on_continue: Ca
 		for key in ["ze", "kai", "hara"]:
 			var before_value := int(before.get(key, 0))
 			var after_value := int(after.get(key, 0))
-			summary_box.add_child(_label("%s  %d → %d  (%+d)  [%s]" % [("孕値" if String(key) == "hara" else String(key).to_upper()), before_value, after_value, after_value - before_value, states.get(key, "normal")], 16, COLORS.cyan))
+			summary_box.add_child(_label("%s  %d → %d  (%+d)  [%s]" % [({"ze": "絶望値", "kai": "快楽値", "hara": "孕値"}[String(key)]), before_value, after_value, after_value - before_value, states.get(key, "normal")], 16, COLORS.cyan))
 	for information_id in turn_result.get("informationGainedIds", []):
 		summary_box.add_child(_label("情報取得  %s — 関連する探索イベントが解放されました" % information_id, 16, COLORS.cyan))
 	var hara_max_requests: Array = turn_result.get("haraMaxEventRequests", [])

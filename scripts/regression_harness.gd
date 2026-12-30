@@ -110,7 +110,7 @@ func _run_self_test() -> void:
 	var first_interaction = host.model.special_interaction("village_character")
 	var second_interaction = host.model.special_interaction("village_character")
 	_check(first_interaction.ok and second_interaction.ok, "Special Interaction completes with configured costs")
-	_check(int(host.model.state.characters.village_character.conditionValues.ze) == 60, "Character action applies Config-defined ZE/KAI/HARA deltas")
+	_check(int(host.model.state.characters.village_character.conditionValues.ze) == 60, "Character action applies Config-defined ZE/KAI/HARA deltas (絶望値/快楽値/孕値)")
 	_check(host.model.state.characters.village_character.interactionCount == 2, "Interaction Count increments only on success")
 	var village_action_ids: Array = []
 	for room_action in host.model.get_entity("characters", "village_character").get("characterActions", []):
@@ -123,10 +123,10 @@ func _run_self_test() -> void:
 	var debug_turn = int(debug_model.state.turn)
 	var debug_food = int(debug_model.state.food)
 	var debug_kai = debug_model.debug_maximize_character_stat("village_character", "kai")
-	_check(debug_kai.ok and int(debug_model.state.characters.village_character.conditionValues.kai) == 100 and String(debug_model.available_character_actions("village_character")[0].variant) == "kaiMax", "Debug button maximizes KAI and selects the KAI event branch")
+	_check(debug_kai.ok and int(debug_model.state.characters.village_character.conditionValues.kai) == 100 and String(debug_model.available_character_actions("village_character")[0].variant) == "kaiMax", "Debug button maximizes KAI (快楽値) and selects the KAI event branch")
 	debug_model.debug_reset_character_stats("village_character")
 	var debug_ze = debug_model.debug_maximize_character_stat("village_character", "ze")
-	_check(debug_ze.ok and int(debug_model.state.characters.village_character.conditionValues.ze) == 100 and String(debug_model.available_character_actions("village_character")[0].variant) == "zeMax", "Debug button maximizes ZE and selects the ZE event branch")
+	_check(debug_ze.ok and int(debug_model.state.characters.village_character.conditionValues.ze) == 100 and String(debug_model.available_character_actions("village_character")[0].variant) == "zeMax", "Debug button maximizes ZE (絶望値) and selects the ZE event branch")
 	debug_model.debug_reset_character_stats("village_character")
 	var debug_hara = debug_model.debug_maximize_character_stat("village_character", "hara")
 	_check(debug_hara.ok and int(debug_model.state.characters.village_character.conditionValues.hara) == 100 and not debug_model.state.characters.village_character.haraGenerationPending.is_empty(), "Debug button maximizes HARA and schedules Unit Generation")
@@ -139,7 +139,7 @@ func _run_self_test() -> void:
 	host.model.state.characters.village_character.conditionStates.ze = "ze_max"
 	host.model.state.characters.village_character.conditionValues.kai = 100
 	host.model.state.characters.village_character.conditionStates.kai = "kai_max"
-	_check(String(host.model.available_character_actions("village_character")[0].variant) == "zeMax", "ZE maximum branch takes priority over KAI maximum")
+	_check(String(host.model.available_character_actions("village_character")[0].variant) == "zeMax", "ZE (絶望値) maximum branch takes priority over KAI (快楽値) maximum")
 	host.model.state.characters.village_character.conditionValues.hara = 100
 	host.model.state.characters.village_character.conditionStates.hara = "hara_max"
 	host.model.state.characters.village_character.haraGenerationPending = {"readyTurn": int(host.model.state.turn) + 1}
