@@ -1131,6 +1131,150 @@
       "width": 1024,
       "height": 1536,
       "alt": "リーリア・怯え差分"
+    },
+    {
+      "id": "village_adult_damaged_cutout",
+      "displayName": "成人村娘・HP半分・透過",
+      "type": "character",
+      "path": "assets/generated/characters/village_adult_damaged_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "疲労した成人の村娘バトル画像"
+    },
+    {
+      "id": "village_adult_02_cutout",
+      "displayName": "成人リタ・立ち絵・透過",
+      "type": "character",
+      "path": "assets/generated/characters/village_adult_02_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "成人の村娘2"
+    },
+    {
+      "id": "campaign_mage_apprentice_cutout",
+      "displayName": "ルルナ・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/mage_apprentice_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "魔法使い見習い"
+    },
+    {
+      "id": "town_adult_cutout",
+      "displayName": "成人街娘・立ち絵・透過",
+      "type": "character",
+      "path": "assets/generated/characters/town_adult_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "成人の街娘"
+    },
+    {
+      "id": "campaign_town_02_cutout",
+      "displayName": "ティア・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/town_02_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "街娘2"
+    },
+    {
+      "id": "apprentice_adventurer_adult_cutout",
+      "displayName": "成人カノン・立ち絵・透過",
+      "type": "character",
+      "path": "assets/generated/characters/apprentice_adventurer_adult_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "成人の冒険者見習い"
+    },
+    {
+      "id": "adventurer_adult_cutout",
+      "displayName": "成人冒険者・立ち絵・透過",
+      "type": "character",
+      "path": "assets/generated/characters/adventurer_adult_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "成人の冒険者キャラクター"
+    },
+    {
+      "id": "sister_adult_cutout",
+      "displayName": "成人シスター・立ち絵・透過",
+      "type": "character",
+      "path": "assets/generated/characters/sister_adult_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "成人のシスター"
+    },
+    {
+      "id": "campaign_mage_cutout",
+      "displayName": "魔法使い・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/mage_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "魔法使い"
+    },
+    {
+      "id": "campaign_knight_cutout",
+      "displayName": "騎士・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/knight_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "騎士"
+    },
+    {
+      "id": "campaign_maid_cutout",
+      "displayName": "メイド・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/maid_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "メイド"
+    },
+    {
+      "id": "campaign_thief_cutout",
+      "displayName": "シーフ・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/thief_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "シーフ"
+    },
+    {
+      "id": "campaign_princess_cutout",
+      "displayName": "リーリア・透過",
+      "type": "character",
+      "path": "assets/generated/characters/campaign/princess_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "お姫様"
+    },
+    {
+      "id": "goblin_barrier_breaker_cutout",
+      "displayName": "ゴブリン結界破り・透過",
+      "type": "character",
+      "path": "assets/units/goblin_barrier_breaker_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "紫の紋様と水晶の鉤爪を持つゴブリン"
+    },
+    {
+      "id": "goblin_lockpicker_cutout",
+      "displayName": "ゴブリン開錠師・透過",
+      "type": "character",
+      "path": "assets/units/goblin_lockpicker_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "鍵束と細工道具を持つ小型のゴブリン"
+    },
+    {
+      "id": "goblin_warrior_cutout",
+      "displayName": "ゴブリン戦士・ドット絵・透過",
+      "type": "character",
+      "path": "assets/units/goblin_warrior_cutout.png",
+      "width": 1024,
+      "height": 1536,
+      "alt": "革鎧と斧を装備したゴブリン戦士"
     }
   ],
   "characters": [

@@ -32,6 +32,11 @@ THRESHOLD_OVERRIDES = {
     "sister_adult_frightened": 246,          # silver-white hair and veil
     "campaign_princess_frightened": 244,     # pale dress / light hair
     "campaign_mage_frightened": 242,         # white robe trims
+    "sister_adult": 246,                     # silver-white hair and veil
+    "campaign_princess": 244,                # pale dress / light hair
+    "campaign_mage": 242,                    # white robe trims
+    "campaign_maid": 242,                    # white apron / cap
+    "village_adult_cutin": 240,              # pale skin highlights
 }
 
 
@@ -67,11 +72,53 @@ def cutout(image, threshold):
     return Image.fromarray(out, "RGBA")
 
 
+def make_cutout(data, assets, source_id):
+    """Generate + register `<source_id>_cutout` for one asset.
+
+    Returns True when game_data.json gained a new asset entry."""
+    if not source_id or source_id not in assets:
+        return False
+    if source_id.endswith("_cutout"):
+        return False
+    src_rel = assets[source_id]["path"]
+    src_path = os.path.join(REPO, src_rel)
+    if not os.path.exists(src_path):
+        print("SKIP", source_id, "missing file", src_rel)
+        return False
+    stem = os.path.splitext(os.path.basename(src_rel))[0]
+    out_rel = os.path.join(os.path.dirname(src_rel), stem + "_cutout.png")
+    out_path = os.path.join(REPO, out_rel)
+    threshold = THRESHOLD_OVERRIDES.get(source_id, DEFAULT_THRESHOLD)
+    result = cutout(Image.open(src_path), threshold)
+    result.save(out_path)
+    opaque = float((np.asarray(result)[:, :, 3] > 128).mean())
+    print(
+        "%s -> %s (threshold %d, opaque %.1f%%)"
+        % (source_id, out_rel, threshold, opaque * 100.0)
+    )
+    cutout_id = source_id + "_cutout"
+    if cutout_id in assets:
+        return False
+    entry = {
+        "id": cutout_id,
+        "displayName": assets[source_id].get("displayName", "") + "・透過",
+        "type": assets[source_id].get("type", "character"),
+        "path": out_rel.replace(os.sep, "/"),
+        "width": result.width,
+        "height": result.height,
+        "alt": assets[source_id].get("alt", ""),
+    }
+    data["assets"].append(entry)
+    assets[cutout_id] = entry
+    return True
+
+
 def main():
     with open(DATA_PATH, encoding="utf-8") as fh:
         data = json.load(fh)
     assets = {a["id"]: a for a in data["assets"]}
     changed = False
+    # Captured (frightened) portraits -- the original scope of this script.
     for character in data["characters"]:
         presentation = character.get("presentation", {})
         captured_id = presentation.get(
@@ -80,32 +127,40 @@ def main():
         if not captured_id or captured_id not in assets:
             print("SKIP", character.get("id"), "no captured asset", captured_id)
             continue
-        src_rel = assets[captured_id]["path"]
-        src_path = os.path.join(REPO, src_rel)
-        stem = os.path.splitext(os.path.basename(src_rel))[0]
-        out_rel = os.path.join(os.path.dirname(src_rel), stem + "_cutout.png")
-        out_path = os.path.join(REPO, out_rel)
-        threshold = THRESHOLD_OVERRIDES.get(captured_id, DEFAULT_THRESHOLD)
-        result = cutout(Image.open(src_path), threshold)
-        result.save(out_path)
-        opaque = float((np.asarray(result)[:, :, 3] > 128).mean())
-        print(
-            "%s -> %s (threshold %d, opaque %.1f%%)"
-            % (captured_id, out_rel, threshold, opaque * 100.0)
-        )
-        cutout_id = captured_id + "_cutout"
-        if cutout_id not in assets:
-            entry = {
-                "id": cutout_id,
-                "displayName": assets[captured_id].get("displayName", "") + "・透過",
-                "type": "character",
-                "path": out_rel.replace(os.sep, "/"),
-                "width": result.width,
-                "height": result.height,
-                "alt": assets[captured_id].get("alt", ""),
-            }
-            data["assets"].append(entry)
-            assets[cutout_id] = entry
+        if make_cutout(data, assets, captured_id):
+            changed = True
+    # UI unification pass (2026-12-30): every other portrait slot used on
+    # the event and battle screens (standing / battle / half-HP / cut-in),
+    # so those screens can show transparent art instead of white cards.
+    # Landscape cut-in scenes (width >= height) are composed art, not
+    # portraits on white, and are skipped.
+    slot_keys = ["standingImageId", "battleImageId", "halfHpImageId", "cutinImageId"]
+    seen_ids = set()
+    for character in data["characters"]:
+        presentation = character.get("presentation", {})
+        for key in slot_keys:
+            source_id = presentation.get(key, character.get(key, ""))
+            if not source_id or source_id in seen_ids:
+                continue
+            seen_ids.add(source_id)
+            if source_id not in assets:
+                continue
+            entry = assets[source_id]
+            if int(entry.get("width", 0)) >= int(entry.get("height", 1)):
+                print("SKIP", source_id, "landscape scene art, not a portrait")
+                continue
+            if make_cutout(data, assets, source_id):
+                changed = True
+    # Goblin unit sprites shown on the battle screen (squad formation).
+    unit_ids = set()
+    battle_settings = data.get("settings", {}).get("battle", {})
+    if battle_settings.get("goblinImageId"):
+        unit_ids.add(battle_settings["goblinImageId"])
+    for unit in data.get("goblinUnits", []):
+        if unit.get("imageId"):
+            unit_ids.add(unit["imageId"])
+    for unit_id in sorted(unit_ids):
+        if make_cutout(data, assets, unit_id):
             changed = True
     if changed:
         with open(DATA_PATH, "w", encoding="utf-8") as fh:

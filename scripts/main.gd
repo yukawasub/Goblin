@@ -429,7 +429,9 @@ func _event_gallery_preview_image_id(event_data: Dictionary) -> String:
 			return image_id
 	var character: Dictionary = model.get_entity("characters", String(event_data.get("characterId", "")))
 	if not character.is_empty():
-		return store.character_asset_id(character, "capturedImageId", "")
+		var captured_id := store.character_asset_id(character, "capturedImageId", "")
+		var cutout_id := store.cutout_asset_id(captured_id)
+		return cutout_id if not cutout_id.is_empty() else captured_id
 	return ""
 
 
@@ -505,7 +507,7 @@ func _show_battle(battle_id: String) -> void:
 	var enemy_card := Control.new()
 	_anchor_control(enemy_card, 0.35, 0.015, 1.0, 0.80)
 	stage.add_child(enemy_card)
-	var enemy_image := GAME_UI.art(store.load_texture(store.character_asset_id(enemy, "battleImageId")))
+	var enemy_image := GAME_UI.art(_portrait_texture(store.character_asset_id(enemy, "battleImageId")))
 	_anchor_control(enemy_image, 0, 0, 1, 1)
 	enemy_card.add_child(enemy_image)
 	var title := _label("◆  %s" % battle.get("displayName", "戦闘"), 18, COLORS.text)
@@ -531,7 +533,7 @@ func _show_battle(battle_id: String) -> void:
 	var squad := GOBLIN_SQUAD.new()
 	_anchor_control(squad, 0.025, 0.28, 0.35, 0.49)
 	stage.add_child(squad)
-	squad.sprite = store.load_texture(String(store.data.settings.battle.get("goblinImageId", "goblin_warrior")))
+	squad.sprite = _portrait_texture(String(store.data.settings.battle.get("goblinImageId", "goblin_warrior")))
 	var enemy_status := PanelContainer.new()
 	_anchor_control(enemy_status, 0.025, 0.10, 0.32, 0.28)
 	enemy_status.add_theme_stylebox_override("panel", GAME_UI.panel(Color("191911de")))
@@ -647,7 +649,7 @@ func _battle_attack(action_id: String = "attack") -> void:
 	battle_widgets.battleDialogue.text = battle_message
 	if result.get("triggerCutin", false):
 		var enemy: Dictionary = model.get_entity("characters", String(model.active_battle.definition.enemyCharacterId))
-		cutin_player.play_cutin(StringName("recruitable_half_hp"), store.load_texture(store.character_asset_id(enemy, "cutinImageId", "cutin_01")), String(enemy.get("displayName", "")))
+		cutin_player.play_cutin(StringName("recruitable_half_hp"), _portrait_texture(store.character_asset_id(enemy, "cutinImageId", "cutin_01")), String(enemy.get("displayName", "")))
 		await cutin_player.cutin_finished
 	if result.get("ended", false):
 		await get_tree().create_timer(0.35).timeout
@@ -675,7 +677,7 @@ func _update_battle_widgets() -> void:
 	var image_id := store.character_asset_id(enemy, "battleImageId")
 	var half_hp_image_id := store.character_asset_id(enemy, "damagedBattleImageId", "")
 	if float(battle.enemyCurrentHp) / maxf(1.0, float(battle.enemyMaxHp)) < 0.5 and not half_hp_image_id.is_empty(): image_id = half_hp_image_id
-	battle_widgets.enemyImage.texture = store.load_texture(image_id)
+	battle_widgets.enemyImage.texture = _portrait_texture(image_id)
 	for action_id in battle_widgets.get("actionButtons", {}):
 		var forecast: Dictionary = model.get_battle_forecast(action_id)
 		var button: Button = battle_widgets.actionButtons[action_id]
@@ -764,7 +766,7 @@ func _show_base(status: String = "巣穴へ戻りました") -> void:
 	var featured_id := String(character_ids[-1]) if not character_ids.is_empty() else ""
 	var featured: Dictionary = model.get_entity("characters", featured_id)
 	if not featured.is_empty():
-		var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(featured, "capturedImageId")))
+		var portrait := GAME_UI.art(_portrait_texture(store.character_asset_id(featured, "capturedImageId")))
 		_anchor_control(portrait, 0.08, 0, 0.98, 1)
 		hero.add_child(portrait)
 	var caption := PanelContainer.new()
@@ -972,6 +974,12 @@ func _show_character_event_selection() -> void:
 	if model.can_take_action("character_event"):
 		action_points = maxi(0, 2 - int(model.state.get("turnContext", {}).get("explorationCount", 0)))
 	header.add_child(_counter_plate("行動力", "%d" % action_points))
+	# Keep the counter plates clear of the global volume button, which is
+	# fixed to the top-right corner of the window and used to cover the
+	# action-point plate's corner on this immersive screen.
+	var volume_clearance := Control.new()
+	volume_clearance.custom_minimum_size.x = 104
+	header.add_child(volume_clearance)
 	var character_ids: Array = model.state.characters.keys()
 	if not character_ids.has(selected_cell_character_id):
 		selected_cell_character_id = String(character_ids[0]) if not character_ids.is_empty() else ""
@@ -1146,7 +1154,14 @@ func _update_cell_status_plate() -> void:
 	var hara := int(values.get("hara", 0))
 	(cell_status_nodes.name as Label).text = String(character.get("displayName", character_id)) if not character.is_empty() else "―"
 	(cell_status_nodes.bar as ProgressBar).value = hara
-	var detail := "孕値 %d / 100    ・    %s    ・    出産 %d回" % [hara, _character_state_text(progress), int(progress.get("totalBirths", 0))]
+	var state_text := _character_state_text(progress)
+	var births := int(progress.get("totalBirths", 0))
+	# _character_state_text already reports "出産 N回" for mothers who are
+	# neither pregnant nor recovering; appending the count again here made
+	# the status plate show it twice.
+	var detail := "孕値 %d / 100    ・    %s" % [hara, state_text]
+	if births > 0 and not state_text.begins_with("出産"):
+		detail += "    ・    出産 %d回" % births
 	if String(progress.get("pregnancyState", "none")) == "pregnant":
 		detail += "    ・    ターン終了で出産イベントが発生します"
 	elif String(progress.get("pregnancyState", "none")) == "recovering":
@@ -1169,7 +1184,7 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	row.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	row.add_theme_constant_override("separation", 28)
 	box.add_child(row)
-	var portrait := GAME_UI.art(store.load_texture(store.character_asset_id(character, "capturedImageId")))
+	var portrait := GAME_UI.art(_portrait_texture(store.character_asset_id(character, "capturedImageId")))
 	portrait.custom_minimum_size = Vector2(420, 440)
 	portrait.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	row.add_child(portrait)
@@ -1452,7 +1467,7 @@ func _turn_result_character_card(character_id: String) -> PanelContainer:
 	panel.add_child(row)
 	var image := TextureRect.new()
 	image.custom_minimum_size = Vector2(220, 260)
-	image.texture = store.load_texture(store.character_asset_id(character, "capturedImageId"))
+	image.texture = _portrait_texture(store.character_asset_id(character, "capturedImageId"))
 	image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	image.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	image.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
@@ -1496,11 +1511,45 @@ func _show_rooms() -> void:
 	_show_character_event_selection()
 
 
+func _stage_roster_character_ids(stage_id: String) -> Array:
+	var ids: Array = []
+	for target in store.data.settings.get("campaign", {}).get("roster", []):
+		if String(target.get("stageId", "")) == stage_id:
+			ids.append(String(target.get("characterId", "")))
+	return ids
+
+
+func _stage_captured_count(stage_id: String) -> int:
+	var count := 0
+	for character_id in _stage_roster_character_ids(stage_id):
+		if model.state.characters.has(character_id):
+			count += 1
+	return count
+
+
+func _stage_done(stage_id: String) -> bool:
+	# Real campaign progress is capture-based (campaign v4 roster): a
+	# region is done once every character assigned to it has been
+	# captured, however they were obtained. The exploration "cleared"
+	# flag alone under-reports regions finished through dispatch or
+	# encounter battles, which made the map contradict actual play
+	# (e.g. "あと5地域" with only the castle left). Stages without a
+	# roster fall back to the exploration cleared flag.
+	var ids := _stage_roster_character_ids(stage_id)
+	if ids.is_empty():
+		return bool(model.stage_guidance(stage_id).get("cleared", false))
+	for character_id in ids:
+		if not model.state.characters.has(character_id):
+			return false
+	return true
+
+
 func _map_target_stage_id() -> String:
-	# The current target: first available stage that is not cleared yet.
+	# The current target: first available stage that is not done yet,
+	# measured by actual captures (see _stage_done).
 	for stage in store.data.stages:
 		var stage_id := String(stage.id)
-		if model.stage_is_available(stage_id) and not bool(model.stage_guidance(stage_id).get("cleared", false)):
+		if model.stage_is_available(stage_id) and not _stage_done(stage_id):
 			return stage_id
 	return ""
 
@@ -1533,30 +1582,34 @@ func _map_stage_status_text(stage_id: String, target_id: String) -> String:
 	var guidance: Dictionary = model.stage_guidance(stage_id)
 	if stage_id == _map_final_stage_id():
 		# The final goal is never hidden behind "???".
-		return "解放済" if bool(guidance.get("cleared", false)) else "最終目標：姫がいる"
-	if bool(guidance.get("cleared", false)):
+		return "解放済" if _stage_done(stage_id) else "最終目標：姫がいる"
+	if not model.stage_is_available(stage_id):
+		# Locked stages report their unlock condition even when their
+		# characters happen to be captured already; "解放済" is reserved
+		# for regions that are both unlocked and done.
+		var requirements: Array = guidance.get("requirements", [])
+		if requirements.is_empty():
+			return "未解放"
+		var locked_status := "未解放：%s" % String(requirements[0])
+		if requirements.size() > 1:
+			locked_status += " ほか"
+		return locked_status
+	if _stage_done(stage_id):
 		return "解放済"
 	if stage_id == target_id:
 		return "現在の標的"
-	if model.stage_is_available(stage_id):
-		return "攻略可能"
-	var requirements: Array = guidance.get("requirements", [])
-	if requirements.is_empty():
-		return "未解放"
-	var status := "未解放：%s" % String(requirements[0])
-	if requirements.size() > 1:
-		status += " ほか"
-	return status
+	return "攻略可能"
 
 
 func _map_castle_remaining() -> int:
-	# Regions before the castle that are not cleared yet.
+	# Regions before the castle that are not done yet, measured by
+	# actual captures so the count matches the player's real progress.
 	var remaining := 0
 	for stage in store.data.stages:
 		var stage_id := String(stage.id)
 		if stage_id == _map_final_stage_id():
 			break
-		if not bool(model.stage_guidance(stage_id).get("cleared", false)):
+		if not _stage_done(stage_id):
 			remaining += 1
 	return remaining
 
@@ -1633,7 +1686,7 @@ func _show_map() -> void:
 		status_label.offset_right = 130
 		status_label.offset_bottom = -13
 		map.add_child(status_label)
-		if is_final and not bool(model.stage_guidance(stage_id2).get("cleared", false)):
+		if is_final and not _stage_done(stage_id2):
 			var remaining := _map_castle_remaining()
 			var goal_text := ("最終目標まで あと%d地域" % remaining) if remaining > 0 else "いよいよ最終目標"
 			var goal_label := _label(goal_text, 13, Color("fff3cf"))
@@ -1659,7 +1712,9 @@ func _show_map() -> void:
 	header_left_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	header_left.add_child(header_left_label)
 	var header_right := PanelContainer.new()
-	_anchor_control(header_right, 0.42, 0.018, 0.988, 0.10)
+	# Ends before the top-right corner so the global volume button never
+	# sits on top of the unlock-condition strip.
+	_anchor_control(header_right, 0.42, 0.018, 0.855, 0.10)
 	header_right.add_theme_stylebox_override("panel", _map_plate_style())
 	scene.add_child(header_right)
 	var unlock_text := "全ての地域が解放されています"
@@ -1692,7 +1747,13 @@ func _show_map() -> void:
 		var stage_id := String(stage.id)
 		var label_text := ""
 		if unlocked:
-			label_text = "%s   /   進行 %d / %d" % [stage.displayName, runtime.progress, stage.clearProgress]
+			# Show capture progress (the real completion measure) instead
+			# of exploration progress, which lagged behind actual play.
+			var roster_ids := _stage_roster_character_ids(stage_id)
+			if not roster_ids.is_empty():
+				label_text = "%s   /   捕獲 %d / %d" % [stage.displayName, _stage_captured_count(stage_id), roster_ids.size()]
+			else:
+				label_text = "%s   /   進行 %d / %d" % [stage.displayName, runtime.progress, stage.clearProgress]
 		else:
 			label_text = "%s   /   未開放" % stage.displayName
 		var button := _button(label_text, func(id = stage_id): _show_stage(id), stage_id == target_id)
@@ -1856,6 +1917,7 @@ func _load_game() -> void:
 func _show_game_over() -> void:
 	screen_mode = "game_over"
 	var box := _clear_content()
+	message_label.text = ""
 	if String(model.state.get("endingType", "")) == "defeat":
 		box.add_child(_label("ENDING — 敗北", 48, COLORS.danger))
 		box.add_child(_label("巣穴の灯は消えた。だが、支配の物語はここで終わらせるものではない。", 20, COLORS.text))
@@ -1869,6 +1931,9 @@ func _show_game_over() -> void:
 func _show_ending() -> void:
 	screen_mode = "ending"
 	var box := _clear_content()
+	# The footer must not keep the previous turn-result message
+	# ("TURN 29 終了 / NEXT TURN 30") under the ending.
+	message_label.text = ""
 	var ending_type := String(model.state.get("endingType", "standard"))
 	var ending_titles := {"standard": "ENDING — 制覇", "all_hara_max": "ENDING — ALL 孕値MAX", "domination": "ENDING — 支配", "prosperity": "ENDING — 繁栄", "defeat": "ENDING — 敗北"}
 	var ending_messages := {"standard": "城の攻略と国の征服を達成しました。", "all_hara_max": "全員の孕値MAX到達履歴を揃え、城の攻略と国の征服を達成しました。", "domination": "全員を捕らえ、全員を母とし、巣穴は一つの王国になりました。真の支配エンディングです。", "prosperity": "巣穴の子らが満ち、勢力は王国に並ぶ繁栄を掴みました。", "defeat": "巣穴の灯は消えました。"}
@@ -1932,6 +1997,14 @@ func _label(text_value: String, size: int, color: Color) -> Label:
 
 func _button(text_value: String, action: Callable, primary := false) -> Button:
 	return GAME_UI.button(text_value, action, primary)
+
+
+func _portrait_texture(asset_id: String) -> Texture2D:
+	## Loads the transparent cutout variant of a portrait asset when one is
+	## registered (tools/gen_cutouts.py), so portraits composited over a
+	## scene never appear as white-background rectangles.
+	var cutout_id := store.cutout_asset_id(asset_id)
+	return store.load_texture(cutout_id if not cutout_id.is_empty() else asset_id)
 
 
 func _style(color: Color, radius: int, border_color: Color, border_width := 1) -> StyleBox:

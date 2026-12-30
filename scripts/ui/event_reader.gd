@@ -31,6 +31,7 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 	background.modulate = Color(0.3, 0.34, 0.3)
 	add_child(background)
 	var image_id := String(node.get("eventCgId", ""))
+	var is_scene_cg := not image_id.is_empty()
 	if image_id.is_empty(): image_id = String(node.get("speakerImageId", ""))
 	if image_id.is_empty():
 		var character: Dictionary = store.get_entity("characters", String(event_data.get("characterId", "")))
@@ -41,6 +42,12 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 			if event_id.begins_with("capture_") or event_id.begins_with("room_") or event_id.begins_with("haru_") or event_id.begins_with("pregnancy_") or event_id.begins_with("postbirth_") or event_id.begins_with("hara_max_"):
 				image_id = store.character_asset_id(character, "capturedImageId", "")
 			if image_id.is_empty(): image_id = store.character_asset_id(character, "imageId", "")
+	if not is_scene_cg:
+		# Portraits (speaker art / character fallback) use their transparent
+		# cutout when one is registered, so no white rectangle floats over
+		# the scene. Full event CGs are composed scenes and stay as-is.
+		var cutout_id := String(store.cutout_asset_id(image_id)) if store.has_method("cutout_asset_id") else ""
+		if not cutout_id.is_empty(): image_id = cutout_id
 	var illustration := UI.art(store.load_texture(image_id))
 	illustration.name = "EventCG"
 	UI.anchor(illustration, 0, 0, 1, 1)
@@ -61,11 +68,22 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 		var plate := PanelContainer.new()
 		plate.name = "NamePlate"
 		plate.add_theme_stylebox_override("panel", UI.name_plate())
-		UI.anchor(plate, 0.055, 0.648, 0.42, 0.70)
-		add_child(plate)
-		var plate_label := UI.label(speaker_name, 19, Color("4a2436"))
+		var plate_label := UI.label(speaker_name, 19, Color("f5f0e2"))
 		plate_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		plate.add_child(plate_label)
+		# Size the plate to the name instead of a fixed wide band: measure
+		# the text and give the plate just enough room around it.
+		var font := plate_label.get_theme_font("font")
+		var text_width := font.get_string_size(speaker_name, HORIZONTAL_ALIGNMENT_LEFT, -1, 19).x
+		plate.anchor_left = 0.055
+		plate.anchor_right = 0.055
+		plate.anchor_top = 0.648
+		plate.anchor_bottom = 0.70
+		plate.offset_left = 0
+		plate.offset_right = text_width + 64.0
+		plate.offset_top = 0
+		plate.offset_bottom = 0
+		add_child(plate)
 	var column := VBoxContainer.new()
 	column.add_theme_constant_override("separation", 7)
 	dialogue.add_child(column)
@@ -117,9 +135,11 @@ func setup(store, event_data: Dictionary, node_index: int, history: Array, reade
 	var next := UI.button("イベント完了" if last_page else "次へ", _forward, true)
 	next.custom_minimum_size.x = 136
 	toolbar.add_child(next)
-	# Returning from image-only mode is always visible and does not advance the story.
+	# Returning from image-only mode is always visible and does not advance
+	# the story. It sits under the heading on the left: the top-right
+	# corner belongs to the global volume button and the two overlapped.
 	var restore := UI.button("表示  [H]", _toggle_art)
-	UI.anchor(restore, 0.855, 0.018, 0.975, 0.078)
+	UI.anchor(restore, 0.025, 0.105, 0.145, 0.165)
 	add_child(restore)
 	history_panel = PanelContainer.new()
 	UI.anchor(history_panel, 0.12, 0.10, 0.88, 0.88)
