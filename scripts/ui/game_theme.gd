@@ -8,19 +8,18 @@ const MUTED := Color("b4b8a2")
 const ICONS = preload("res://scripts/ui/engraved_icons.gd")
 const FONT_BOLD: Font = preload("res://assets/fonts/ZenOldMincho-Bold.ttf")
 const PANEL_TEXTURE: Texture2D = preload("res://assets/ui/nest_panel_texture.png")
-# Direction 2 (bright heroines x dark lair) painted UI materials, 2026-12-30.
-const BTN_NORMAL: Texture2D = preload("res://assets/ui/btn_normal.png")
-const BTN_HOVER: Texture2D = preload("res://assets/ui/btn_hover.png")
-const BTN_PRESSED: Texture2D = preload("res://assets/ui/btn_pressed.png")
-const BTN_ACCENT: Texture2D = preload("res://assets/ui/btn_accent.png")
-const BTN_SMALL: Texture2D = preload("res://assets/ui/btn_small.png")
-const PANEL_PARCHMENT: Texture2D = preload("res://assets/ui/panel_parchment.png")
-# Parchment-button ink colours (doujin parchment window style, 2026-12-30).
-const INK_PURPLE := Color("3c2340")
-const INK_PURPLE_HOVER := Color("7a1c66")
-const INK_PURPLE_PRESSED := Color("2a1730")
-const INK_DISABLED := Color("8a7d8c")
-const ACCENT_TEXT := Color("fff6ec")
+# Stone slab buttons (2026-12-30, modelled on the Goblin Burrow reference
+# screens): rough chiseled stone textures, bone-white text, and a dark red
+# plate with small bone clasps for primary actions. Decoration is limited
+# to the stone itself and the clasps -- no ribbons, gems or stamps.
+const BTN_STONE: Texture2D = preload("res://assets/ui/btn_stone.png")
+const BTN_STONE_SMALL: Texture2D = preload("res://assets/ui/btn_stone_small.png")
+const BTN_STONE_ACCENT: Texture2D = preload("res://assets/ui/btn_stone_accent.png")
+const BTN_STONE_ICON: Texture2D = preload("res://assets/ui/btn_stone_icon.png")
+const PANEL_STONE: Texture2D = preload("res://assets/ui/panel_stone.png")
+const BTN_TEXT := Color("ece5d3")
+const BTN_TEXT_DISABLED := Color("8d8578")
+const ACCENT_DARK_RED := Color("7d2226")
 const PANEL_DARK: Texture2D = preload("res://assets/ui/panel_dark.png")
 const CARD_FRAME: Texture2D = preload("res://assets/ui/card_frame.png")
 const TEXTWINDOW: Texture2D = preload("res://assets/ui/textwindow.png")
@@ -45,28 +44,21 @@ static func _tex_style(texture: Texture2D, ml: float, mr: float, mt: float, mb: 
 	style.set_texture_margin(SIDE_BOTTOM, mb)
 	return style
 
+static func _stone_style(texture: Texture2D, state: String, ml: float, mr: float, mt: float, mb: float) -> StyleBoxTexture:
+	var style := _tex_style(texture, ml, mr, mt, mb)
+	match state:
+		"hover": style.modulate_color = Color(1.18, 1.14, 1.1)
+		"pressed": style.modulate_color = Color(0.72, 0.7, 0.7)
+		"disabled": style.modulate_color = Color(0.55, 0.53, 0.52)
+	return style
+
 static func button_frame(primary: bool, state: String = "normal") -> StyleBox:
 	var key := str(primary) + state
 	if frames.has(key): return frames[key]
-	var style: StyleBoxTexture
-	if primary:
-		# Red stamp accent: keep the seal motif in the left margin intact.
-		style = _tex_style(BTN_ACCENT, 118, 16, 58, 58)
-		if state == "hover": style.modulate_color = Color(1.16, 1.1, 1.08)
-		elif state == "pressed": style.modulate_color = Color(.74, .7, .7)
-		elif state == "disabled": style.modulate_color = Color(.5, .48, .48)
-		style.content_margin_left = 124
-		style.content_margin_right = 18
-	else:
-		match state:
-			"hover": style = _tex_style(BTN_HOVER, 78, 78, 52, 52)
-			"pressed": style = _tex_style(BTN_PRESSED, 60, 60, 50, 50)
-			"disabled":
-				style = _tex_style(BTN_NORMAL, 60, 60, 50, 50)
-				style.modulate_color = Color(.82, .8, .82)
-			_: style = _tex_style(BTN_NORMAL, 60, 60, 50, 50)
-		style.content_margin_left = 26
-		style.content_margin_right = 26
+	var texture := BTN_STONE_ACCENT if primary else BTN_STONE
+	var style := _stone_style(texture, state, 20, 20, 8, 8)
+	style.content_margin_left = 22
+	style.content_margin_right = 22
 	style.content_margin_top = 6
 	style.content_margin_bottom = 6
 	frames[key] = style
@@ -75,16 +67,7 @@ static func button_frame(primary: bool, state: String = "normal") -> StyleBox:
 static func small_button_frame(state: String = "normal") -> StyleBox:
 	var key := "small" + state
 	if frames.has(key): return frames[key]
-	var style: StyleBoxTexture
-	match state:
-		"hover": style = _tex_style(BTN_SMALL, 44, 44, 38, 38)
-		"pressed": style = _tex_style(BTN_SMALL, 44, 44, 38, 38)
-		"disabled":
-			style = _tex_style(BTN_SMALL, 44, 44, 38, 38)
-			style.modulate_color = Color(.82, .8, .82)
-		_: style = _tex_style(BTN_SMALL, 44, 44, 38, 38)
-	if state == "hover": style.modulate_color = Color(1.1, 1.02, 1.08)
-	elif state == "pressed": style.modulate_color = Color(.8, .78, .8)
+	var style := _stone_style(BTN_STONE_SMALL, state, 20, 20, 8, 8)
 	style.content_margin_left = 14
 	style.content_margin_right = 14
 	style.content_margin_top = 3
@@ -92,12 +75,34 @@ static func small_button_frame(state: String = "normal") -> StyleBox:
 	frames[key] = style
 	return style
 
-static func parchment_panel() -> StyleBoxTexture:
-	var style := _tex_style(PANEL_PARCHMENT, 120, 120, 120, 120)
-	style.content_margin_left = 60
-	style.content_margin_right = 60
-	style.content_margin_top = 46
-	style.content_margin_bottom = 46
+static func icon_button_frame(state: String = "normal") -> StyleBox:
+	var key := "icon" + state
+	if frames.has(key): return frames[key]
+	# Square tile: stretch the whole texture (it is already square) so the
+	# recessed centre survives at small sizes; nine-patch margins distort it.
+	var style := _stone_style(BTN_STONE_ICON, state, 0, 0, 0, 0)
+	style.content_margin_left = 8
+	style.content_margin_right = 8
+	style.content_margin_top = 8
+	style.content_margin_bottom = 8
+	frames[key] = style
+	return style
+
+static func focus_style() -> StyleBoxFlat:
+	# Minimal focus indication: a single 1px dark red line, no fill.
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color.TRANSPARENT
+	style.border_color = ACCENT_DARK_RED
+	style.set_border_width_all(1)
+	return style
+
+static func title_panel_style() -> StyleBoxTexture:
+	# Title menu panel in the same stone family as the buttons.
+	var style := _tex_style(PANEL_STONE, 64, 64, 64, 64)
+	style.content_margin_left = 44
+	style.content_margin_right = 44
+	style.content_margin_top = 36
+	style.content_margin_bottom = 36
 	return style
 
 static func _tint_from(fill: Color) -> Color:
@@ -204,22 +209,15 @@ static func button(copy: String, action: Callable, primary := false) -> Button:
 		result.add_theme_constant_override("h_separation", 9)
 	result.custom_minimum_size.y = 40
 	result.add_theme_font_size_override("font_size", 16)
-	if primary:
-		result.add_theme_color_override("font_color", ACCENT_TEXT)
-		result.add_theme_color_override("font_hover_color", ACCENT_TEXT)
-		result.add_theme_color_override("font_pressed_color", Color("ffd9d0"))
-	else:
-		result.add_theme_color_override("font_color", INK_PURPLE)
-		result.add_theme_color_override("font_hover_color", INK_PURPLE_HOVER)
-		result.add_theme_color_override("font_pressed_color", INK_PURPLE_PRESSED)
-	result.add_theme_color_override("font_disabled_color", INK_DISABLED)
+	result.add_theme_color_override("font_color", BTN_TEXT)
+	result.add_theme_color_override("font_hover_color", BTN_TEXT)
+	result.add_theme_color_override("font_pressed_color", BTN_TEXT)
+	result.add_theme_color_override("font_disabled_color", BTN_TEXT_DISABLED)
 	result.add_theme_stylebox_override("normal", button_frame(primary))
 	result.add_theme_stylebox_override("hover", button_frame(primary, "hover"))
 	result.add_theme_stylebox_override("pressed", button_frame(primary, "pressed"))
 	result.add_theme_stylebox_override("disabled", button_frame(primary, "disabled"))
-	var focus := flat(Color.TRANSPARENT, Color("ff5f9e"))
-	focus.set_border_width_all(2)
-	result.add_theme_stylebox_override("focus", focus)
+	result.add_theme_stylebox_override("focus", focus_style())
 	if action.is_valid(): result.pressed.connect(action)
 	return result
 
@@ -228,17 +226,34 @@ static func small_button(copy: String, action: Callable) -> Button:
 	result.text = copy
 	result.custom_minimum_size.y = 30
 	result.add_theme_font_size_override("font_size", 14)
-	result.add_theme_color_override("font_color", INK_PURPLE)
-	result.add_theme_color_override("font_hover_color", INK_PURPLE_HOVER)
-	result.add_theme_color_override("font_pressed_color", INK_PURPLE_PRESSED)
-	result.add_theme_color_override("font_disabled_color", INK_DISABLED)
+	result.add_theme_color_override("font_color", BTN_TEXT)
+	result.add_theme_color_override("font_hover_color", BTN_TEXT)
+	result.add_theme_color_override("font_pressed_color", BTN_TEXT)
+	result.add_theme_color_override("font_disabled_color", BTN_TEXT_DISABLED)
 	result.add_theme_stylebox_override("normal", small_button_frame())
 	result.add_theme_stylebox_override("hover", small_button_frame("hover"))
 	result.add_theme_stylebox_override("pressed", small_button_frame("pressed"))
 	result.add_theme_stylebox_override("disabled", small_button_frame("disabled"))
-	var focus := flat(Color.TRANSPARENT, Color("ff5f9e"))
-	focus.set_border_width_all(2)
-	result.add_theme_stylebox_override("focus", focus)
+	result.add_theme_stylebox_override("focus", focus_style())
+	if action.is_valid(): result.pressed.connect(action)
+	return result
+
+static func icon_button(icon_key: String, action: Callable, tooltip := "") -> Button:
+	# Square stone tile with a single engraved pictogram, as in the reference.
+	var result := Button.new()
+	result.text = ""
+	result.tooltip_text = tooltip
+	var icon := ICONS.texture(icon_key)
+	if icon != null:
+		result.icon = icon
+		result.expand_icon = true
+		result.add_theme_constant_override("icon_max_width", 26)
+	result.custom_minimum_size = Vector2(52, 52)
+	result.add_theme_stylebox_override("normal", icon_button_frame())
+	result.add_theme_stylebox_override("hover", icon_button_frame("hover"))
+	result.add_theme_stylebox_override("pressed", icon_button_frame("pressed"))
+	result.add_theme_stylebox_override("disabled", icon_button_frame("disabled"))
+	result.add_theme_stylebox_override("focus", focus_style())
 	if action.is_valid(): result.pressed.connect(action)
 	return result
 
