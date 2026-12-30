@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 3,
-    "contentVersion": "4.0.0",
+    "contentVersion": "5.0.0",
     "updatedAt": "2026-09-08T01:20:56.872911+00:00"
   },
   "settings": {
@@ -14,10 +14,10 @@
       "battlePath": "assets/audio/iron_march.wav",
       "volume": 0.45
     },
-    "gameTitle": "Goblin Dominion Prototype",
+    "gameTitle": "Goblin Dominion",
     "presentation": {
       "title": "Goblin Dominion",
-      "subtitle": "最弱の一匹から、城を陥とす勢力へ。",
+      "subtitle": "捕らえて、孕ませて、産ませて増やす。最弱の一匹から、城を陥とす勢力へ。",
       "menuLabels": {
         "characterEvent": "キャラクターイベント",
         "explore": "探索に出る",
@@ -163,6 +163,22 @@
           "battleId": "battle_princess"
         }
       ]
+    },
+    "adultCoreLoop": {
+      "statKey": "hara",
+      "statDisplayName": "孕値",
+      "threshold": 100,
+      "flow": [
+        "capture",
+        "room_assign",
+        "haru_milestone_25_50_75",
+        "pregnancy_at_100",
+        "birth_after_gestation_turns",
+        "force_growth_by_birth_count",
+        "recovery_turns",
+        "repeat"
+      ],
+      "guide": "成人女性を捕獲して巣穴の部屋へ配置し、個別イベントで孕値を上げる。孕値100で妊娠し、ターン経過で出産イベントが発生。出産でゴブリンがキャラごとの産出数だけ増える。出産後は回復期間（2〜4ターン）孕値が上がらず、回復後に再び蓄積できる。"
     }
   },
   "assets": [
@@ -772,7 +788,13 @@
         "room_village_girl_01_action_c_default",
         "room_village_girl_01_action_c_zemax",
         "room_village_girl_01_action_c_kaimax",
-        "hara_max_village_girl_01"
+        "hara_max_village_girl_01",
+        "capture_village_girl_01",
+        "haru_village_girl_01_25",
+        "haru_village_girl_01_50",
+        "haru_village_girl_01_75",
+        "pregnancy_village_girl_01",
+        "postbirth_village_girl_01"
       ],
       "conditionStats": {
         "ze": {
@@ -791,7 +813,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -886,7 +909,11 @@
         "unitId": "goblin_normal",
         "count": 2,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 2,
+        "gestationTurns": 1,
+        "recoveryTurns": 3,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -1023,7 +1050,7 @@
         {
           "id": "scene_hara_max_village_girl_01",
           "eventId": "hara_max_village_girl_01",
-          "displayName": "ミナ・HARA MAXイベント",
+          "displayName": "ミナ・出産イベント",
           "eventImageId": "village_adult_frightened",
           "lines": [
             {
@@ -1118,7 +1145,15 @@
         "condition": {},
         "eventId": "",
         "battleId": ""
-      }
+      },
+      "storyEventIds": [
+        "capture_village_girl_01",
+        "haru_village_girl_01_25",
+        "haru_village_girl_01_50",
+        "haru_village_girl_01_75",
+        "pregnancy_village_girl_01",
+        "postbirth_village_girl_01"
+      ]
     },
     {
       "id": "village_girl_02",
@@ -1148,7 +1183,13 @@
         "room_village_girl_02_action_c_default",
         "room_village_girl_02_action_c_zemax",
         "room_village_girl_02_action_c_kaimax",
-        "hara_max_village_girl_02"
+        "hara_max_village_girl_02",
+        "capture_village_girl_02",
+        "haru_village_girl_02_25",
+        "haru_village_girl_02_50",
+        "haru_village_girl_02_75",
+        "pregnancy_village_girl_02",
+        "postbirth_village_girl_02"
       ],
       "conditionStats": {
         "ze": {
@@ -1167,7 +1208,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -1262,7 +1304,11 @@
         "unitId": "goblin_normal",
         "count": 2,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 2,
+        "gestationTurns": 1,
+        "recoveryTurns": 4,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -1399,7 +1445,7 @@
         {
           "id": "scene_hara_max_village_girl_02",
           "eventId": "hara_max_village_girl_02",
-          "displayName": "リタ・HARA MAXイベント",
+          "displayName": "リタ・出産イベント",
           "eventImageId": "village_adult_02",
           "lines": [
             {
@@ -1494,7 +1540,15 @@
         "condition": {},
         "eventId": "",
         "battleId": ""
-      }
+      },
+      "storyEventIds": [
+        "capture_village_girl_02",
+        "haru_village_girl_02_25",
+        "haru_village_girl_02_50",
+        "haru_village_girl_02_75",
+        "pregnancy_village_girl_02",
+        "postbirth_village_girl_02"
+      ]
     },
     {
       "id": "mage_apprentice",
@@ -1528,7 +1582,13 @@
         "room_mage_apprentice_action_c_default",
         "room_mage_apprentice_action_c_zemax",
         "room_mage_apprentice_action_c_kaimax",
-        "hara_max_mage_apprentice"
+        "hara_max_mage_apprentice",
+        "capture_mage_apprentice",
+        "haru_mage_apprentice_25",
+        "haru_mage_apprentice_50",
+        "haru_mage_apprentice_75",
+        "pregnancy_mage_apprentice",
+        "postbirth_mage_apprentice"
       ],
       "conditionStats": {
         "ze": {
@@ -1547,7 +1607,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -1644,7 +1705,11 @@
         "grantedAbilityIds": [
           "ability_barrier_break"
         ],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 3,
+        "gestationTurns": 1,
+        "recoveryTurns": 2,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -1781,7 +1846,7 @@
         {
           "id": "scene_hara_max_mage_apprentice",
           "eventId": "hara_max_mage_apprentice",
-          "displayName": "ルルナ・HARA MAXイベント",
+          "displayName": "ルルナ・出産イベント",
           "eventImageId": "campaign_mage_apprentice",
           "lines": [
             {
@@ -1894,7 +1959,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_mage_apprentice",
+        "haru_mage_apprentice_25",
+        "haru_mage_apprentice_50",
+        "haru_mage_apprentice_75",
+        "pregnancy_mage_apprentice",
+        "postbirth_mage_apprentice"
+      ]
     },
     {
       "id": "town_girl_01",
@@ -1924,7 +1997,13 @@
         "room_town_girl_01_action_c_default",
         "room_town_girl_01_action_c_zemax",
         "room_town_girl_01_action_c_kaimax",
-        "hara_max_town_girl_01"
+        "hara_max_town_girl_01",
+        "capture_town_girl_01",
+        "haru_town_girl_01_25",
+        "haru_town_girl_01_50",
+        "haru_town_girl_01_75",
+        "pregnancy_town_girl_01",
+        "postbirth_town_girl_01"
       ],
       "conditionStats": {
         "ze": {
@@ -1943,7 +2022,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -2038,7 +2118,11 @@
         "unitId": "goblin_normal",
         "count": 3,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 3,
+        "gestationTurns": 1,
+        "recoveryTurns": 3,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -2175,7 +2259,7 @@
         {
           "id": "scene_hara_max_town_girl_01",
           "eventId": "hara_max_town_girl_01",
-          "displayName": "サラ・HARA MAXイベント",
+          "displayName": "サラ・出産イベント",
           "eventImageId": "town_adult",
           "lines": [
             {
@@ -2288,7 +2372,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_town_girl_01",
+        "haru_town_girl_01_25",
+        "haru_town_girl_01_50",
+        "haru_town_girl_01_75",
+        "pregnancy_town_girl_01",
+        "postbirth_town_girl_01"
+      ]
     },
     {
       "id": "town_girl_02",
@@ -2318,7 +2410,13 @@
         "room_town_girl_02_action_c_default",
         "room_town_girl_02_action_c_zemax",
         "room_town_girl_02_action_c_kaimax",
-        "hara_max_town_girl_02"
+        "hara_max_town_girl_02",
+        "capture_town_girl_02",
+        "haru_town_girl_02_25",
+        "haru_town_girl_02_50",
+        "haru_town_girl_02_75",
+        "pregnancy_town_girl_02",
+        "postbirth_town_girl_02"
       ],
       "conditionStats": {
         "ze": {
@@ -2337,7 +2435,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -2432,7 +2531,11 @@
         "unitId": "goblin_normal",
         "count": 3,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 3,
+        "gestationTurns": 1,
+        "recoveryTurns": 4,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -2569,7 +2672,7 @@
         {
           "id": "scene_hara_max_town_girl_02",
           "eventId": "hara_max_town_girl_02",
-          "displayName": "ティア・HARA MAXイベント",
+          "displayName": "ティア・出産イベント",
           "eventImageId": "campaign_town_02",
           "lines": [
             {
@@ -2664,7 +2767,15 @@
         "condition": {},
         "eventId": "",
         "battleId": ""
-      }
+      },
+      "storyEventIds": [
+        "capture_town_girl_02",
+        "haru_town_girl_02_25",
+        "haru_town_girl_02_50",
+        "haru_town_girl_02_75",
+        "pregnancy_town_girl_02",
+        "postbirth_town_girl_02"
+      ]
     },
     {
       "id": "adventurer_apprentice",
@@ -2694,7 +2805,13 @@
         "room_adventurer_apprentice_action_c_default",
         "room_adventurer_apprentice_action_c_zemax",
         "room_adventurer_apprentice_action_c_kaimax",
-        "hara_max_adventurer_apprentice"
+        "hara_max_adventurer_apprentice",
+        "capture_adventurer_apprentice",
+        "haru_adventurer_apprentice_25",
+        "haru_adventurer_apprentice_50",
+        "haru_adventurer_apprentice_75",
+        "pregnancy_adventurer_apprentice",
+        "postbirth_adventurer_apprentice"
       ],
       "conditionStats": {
         "ze": {
@@ -2713,7 +2830,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -2808,7 +2926,11 @@
         "unitId": "goblin_normal",
         "count": 3,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 3,
+        "gestationTurns": 1,
+        "recoveryTurns": 2,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -2945,7 +3067,7 @@
         {
           "id": "scene_hara_max_adventurer_apprentice",
           "eventId": "hara_max_adventurer_apprentice",
-          "displayName": "冒険者・HARA MAXイベント",
+          "displayName": "カノン・出産イベント",
           "eventImageId": "apprentice_adventurer_adult",
           "lines": [
             {
@@ -3058,7 +3180,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_adventurer_apprentice",
+        "haru_adventurer_apprentice_25",
+        "haru_adventurer_apprentice_50",
+        "haru_adventurer_apprentice_75",
+        "pregnancy_adventurer_apprentice",
+        "postbirth_adventurer_apprentice"
+      ]
     },
     {
       "id": "swordswoman",
@@ -3088,7 +3218,13 @@
         "room_swordswoman_action_c_default",
         "room_swordswoman_action_c_zemax",
         "room_swordswoman_action_c_kaimax",
-        "hara_max_swordswoman"
+        "hara_max_swordswoman",
+        "capture_swordswoman",
+        "haru_swordswoman_25",
+        "haru_swordswoman_50",
+        "haru_swordswoman_75",
+        "pregnancy_swordswoman",
+        "postbirth_swordswoman"
       ],
       "conditionStats": {
         "ze": {
@@ -3107,7 +3243,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -3202,7 +3339,11 @@
         "unitId": "goblin_normal",
         "count": 3,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 3,
+        "gestationTurns": 1,
+        "recoveryTurns": 3,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -3339,7 +3480,7 @@
         {
           "id": "scene_hara_max_swordswoman",
           "eventId": "hara_max_swordswoman",
-          "displayName": "剣士・HARA MAXイベント",
+          "displayName": "レイラ・出産イベント",
           "eventImageId": "adventurer_adult",
           "lines": [
             {
@@ -3452,7 +3593,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_swordswoman",
+        "haru_swordswoman_25",
+        "haru_swordswoman_50",
+        "haru_swordswoman_75",
+        "pregnancy_swordswoman",
+        "postbirth_swordswoman"
+      ]
     },
     {
       "id": "sister",
@@ -3482,7 +3631,13 @@
         "room_sister_action_c_default",
         "room_sister_action_c_zemax",
         "room_sister_action_c_kaimax",
-        "hara_max_sister"
+        "hara_max_sister",
+        "capture_sister",
+        "haru_sister_25",
+        "haru_sister_50",
+        "haru_sister_75",
+        "pregnancy_sister",
+        "postbirth_sister"
       ],
       "conditionStats": {
         "ze": {
@@ -3501,7 +3656,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -3596,7 +3752,11 @@
         "unitId": "goblin_normal",
         "count": 4,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 4,
+        "gestationTurns": 1,
+        "recoveryTurns": 4,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -3733,7 +3893,7 @@
         {
           "id": "scene_hara_max_sister",
           "eventId": "hara_max_sister",
-          "displayName": "シスター・HARA MAXイベント",
+          "displayName": "セレス・出産イベント",
           "eventImageId": "sister_adult",
           "lines": [
             {
@@ -3846,7 +4006,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_sister",
+        "haru_sister_25",
+        "haru_sister_50",
+        "haru_sister_75",
+        "pregnancy_sister",
+        "postbirth_sister"
+      ]
     },
     {
       "id": "mage",
@@ -3880,7 +4048,13 @@
         "room_mage_action_c_default",
         "room_mage_action_c_zemax",
         "room_mage_action_c_kaimax",
-        "hara_max_mage"
+        "hara_max_mage",
+        "capture_mage",
+        "haru_mage_25",
+        "haru_mage_50",
+        "haru_mage_75",
+        "pregnancy_mage",
+        "postbirth_mage"
       ],
       "conditionStats": {
         "ze": {
@@ -3899,7 +4073,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -3996,7 +4171,11 @@
         "grantedAbilityIds": [
           "ability_hacking"
         ],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 4,
+        "gestationTurns": 1,
+        "recoveryTurns": 2,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -4133,7 +4312,7 @@
         {
           "id": "scene_hara_max_mage",
           "eventId": "hara_max_mage",
-          "displayName": "魔術師・HARA MAXイベント",
+          "displayName": "エルミナ・出産イベント",
           "eventImageId": "campaign_mage",
           "lines": [
             {
@@ -4246,7 +4425,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_mage",
+        "haru_mage_25",
+        "haru_mage_50",
+        "haru_mage_75",
+        "pregnancy_mage",
+        "postbirth_mage"
+      ]
     },
     {
       "id": "knight",
@@ -4276,7 +4463,13 @@
         "room_knight_action_c_default",
         "room_knight_action_c_zemax",
         "room_knight_action_c_kaimax",
-        "hara_max_knight"
+        "hara_max_knight",
+        "capture_knight",
+        "haru_knight_25",
+        "haru_knight_50",
+        "haru_knight_75",
+        "pregnancy_knight",
+        "postbirth_knight"
       ],
       "conditionStats": {
         "ze": {
@@ -4295,7 +4488,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -4390,7 +4584,11 @@
         "unitId": "goblin_normal",
         "count": 4,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 4,
+        "gestationTurns": 1,
+        "recoveryTurns": 3,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -4527,7 +4725,7 @@
         {
           "id": "scene_hara_max_knight",
           "eventId": "hara_max_knight",
-          "displayName": "騎士・HARA MAXイベント",
+          "displayName": "アーディス・出産イベント",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -4640,7 +4838,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_knight",
+        "haru_knight_25",
+        "haru_knight_50",
+        "haru_knight_75",
+        "pregnancy_knight",
+        "postbirth_knight"
+      ]
     },
     {
       "id": "maid",
@@ -4670,7 +4876,13 @@
         "room_maid_action_c_default",
         "room_maid_action_c_zemax",
         "room_maid_action_c_kaimax",
-        "hara_max_maid"
+        "hara_max_maid",
+        "capture_maid",
+        "haru_maid_25",
+        "haru_maid_50",
+        "haru_maid_75",
+        "pregnancy_maid",
+        "postbirth_maid"
       ],
       "conditionStats": {
         "ze": {
@@ -4689,7 +4901,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -4784,7 +4997,11 @@
         "unitId": "goblin_normal",
         "count": 4,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 4,
+        "gestationTurns": 1,
+        "recoveryTurns": 4,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -4921,7 +5138,7 @@
         {
           "id": "scene_hara_max_maid",
           "eventId": "hara_max_maid",
-          "displayName": "メイファ・HARA MAXイベント",
+          "displayName": "メイファ・出産イベント",
           "eventImageId": "campaign_maid",
           "lines": [
             {
@@ -5034,7 +5251,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_maid",
+        "haru_maid_25",
+        "haru_maid_50",
+        "haru_maid_75",
+        "pregnancy_maid",
+        "postbirth_maid"
+      ]
     },
     {
       "id": "thief",
@@ -5064,7 +5289,13 @@
         "room_thief_action_c_default",
         "room_thief_action_c_zemax",
         "room_thief_action_c_kaimax",
-        "hara_max_thief"
+        "hara_max_thief",
+        "capture_thief",
+        "haru_thief_25",
+        "haru_thief_50",
+        "haru_thief_75",
+        "pregnancy_thief",
+        "postbirth_thief"
       ],
       "conditionStats": {
         "ze": {
@@ -5083,7 +5314,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -5178,7 +5410,11 @@
         "unitId": "goblin_normal",
         "count": 5,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 5,
+        "gestationTurns": 1,
+        "recoveryTurns": 2,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -5315,7 +5551,7 @@
         {
           "id": "scene_hara_max_thief",
           "eventId": "hara_max_thief",
-          "displayName": "シルヴィ・HARA MAXイベント",
+          "displayName": "シルヴィ・出産イベント",
           "eventImageId": "campaign_knight",
           "lines": [
             {
@@ -5428,7 +5664,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_thief",
+        "haru_thief_25",
+        "haru_thief_50",
+        "haru_thief_75",
+        "pregnancy_thief",
+        "postbirth_thief"
+      ]
     },
     {
       "id": "princess",
@@ -5458,7 +5702,13 @@
         "room_princess_action_c_default",
         "room_princess_action_c_zemax",
         "room_princess_action_c_kaimax",
-        "hara_max_princess"
+        "hara_max_princess",
+        "capture_princess",
+        "haru_princess_25",
+        "haru_princess_50",
+        "haru_princess_75",
+        "pregnancy_princess",
+        "postbirth_princess"
       ],
       "conditionStats": {
         "ze": {
@@ -5477,7 +5727,8 @@
           "initial": 0,
           "max": 100,
           "baseState": "normal",
-          "maxState": "hara_max"
+          "maxState": "hara_max",
+          "displayName": "孕値"
         }
       },
       "characterActions": [
@@ -5572,7 +5823,11 @@
         "unitId": "goblin_normal",
         "count": 5,
         "grantedAbilityIds": [],
-        "resetValue": 0
+        "resetValue": 0,
+        "birthCount": 5,
+        "gestationTurns": 1,
+        "recoveryTurns": 3,
+        "statDisplayName": "孕値"
       },
       "progression": {
         "interactionThreshold": 2,
@@ -5709,7 +5964,7 @@
         {
           "id": "scene_hara_max_princess",
           "eventId": "hara_max_princess",
-          "displayName": "姫・HARA MAXイベント",
+          "displayName": "リーリア・出産イベント",
           "eventImageId": "campaign_princess",
           "lines": [
             {
@@ -5822,7 +6077,15 @@
             }
           ]
         }
-      }
+      },
+      "storyEventIds": [
+        "capture_princess",
+        "haru_princess_25",
+        "haru_princess_50",
+        "haru_princess_75",
+        "pregnancy_princess",
+        "postbirth_princess"
+      ]
     }
   ],
   "events": [
@@ -6062,14 +6325,14 @@
     },
     {
       "id": "hara_max_village_girl_01",
-      "displayName": "ミナ・HARA MAXイベント",
+      "displayName": "ミナ・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "ミナの瞳に、小さくも確かな決意の光が宿った。「私、もう逃げません。みんなと一緒に、この場所を守ります」その言葉に、巣穴の空気が少しだけ温かくなった。",
+          "text": "陣痛から一夜。ミナは震える手で生まれたばかりの子ゴブリンたちをそっと抱き寄せた。「……私の子。巣穴のみんな、見て。家族が、増えたよ」",
           "eventCgId": "village_adult_frightened"
         }
       ],
@@ -6084,7 +6347,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_village_girl_01.txt"
     },
     {
       "id": "room_village_girl_02_action_a_default",
@@ -6322,14 +6587,14 @@
     },
     {
       "id": "hara_max_village_girl_02",
-      "displayName": "リタ・HARA MAXイベント",
+      "displayName": "リタ・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リタ",
           "speakerImageId": "village_adult_02",
-          "text": "リタは静かに目を閉じ、やがて頷いた。「分かりました。私の知恵と手は、この巣穴のために使います。――妹共々、よろしくお願いします」",
+          "text": "静かな陣痛の末、リタは生まれた子ゴブリンたちを一人ずつ数え、毛布をかけ直した。「全員、無事ね。……巣穴の家族が増えました」",
           "eventCgId": "village_adult_02"
         }
       ],
@@ -6344,7 +6609,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_village_girl_02.txt"
     },
     {
       "id": "room_adventurer_apprentice_action_a_default",
@@ -6582,14 +6849,14 @@
     },
     {
       "id": "hara_max_adventurer_apprentice",
-      "displayName": "冒険者・HARA MAXイベント",
+      "displayName": "カノン・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult",
-          "text": "カノンは拳を天に突き上げた。「あたしの冒険はここからが本番だ！　街道の先、全部制覇してやる。ついて来い！」",
+          "text": "激しい陣痛を歯を食いしばって耐え抜き、カノンは子ゴブリンたちの産声に拳を握った。「産んだぞ……！　あたしの子、声からして元気だ」",
           "eventCgId": "apprentice_adventurer_adult"
         }
       ],
@@ -6604,7 +6871,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_adventurer_apprentice.txt"
     },
     {
       "id": "room_mage_apprentice_action_a_default",
@@ -6842,14 +7111,14 @@
     },
     {
       "id": "hara_max_mage_apprentice",
-      "displayName": "ルルナ・HARA MAXイベント",
+      "displayName": "ルルナ・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice",
-          "text": "ルルナの杖の宝玉が、これまで見たことのない強さで輝いた。「結界破りはあたしに任せて！　……今のあたしなら、絶対に解ける！」",
+          "text": "宝玉の光に照らされ、ルルナは生まれた子ゴブリンたちを見て目を丸くした。「わあ……あたしの子、魔力の色があたしと似てる！」",
           "eventCgId": "campaign_mage_apprentice"
         }
       ],
@@ -6864,7 +7133,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_mage_apprentice.txt"
     },
     {
       "id": "room_town_girl_01_action_a_default",
@@ -7102,14 +7373,14 @@
     },
     {
       "id": "hara_max_town_girl_01",
-      "displayName": "サラ・HARA MAXイベント",
+      "displayName": "サラ・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "サラ",
           "speakerImageId": "town_adult",
-          "text": "サラは分厚い薬草図鑑を静かに閉じた。「私の知識は、ここで生きる皆のために使います。それが薬草店の娘としての、私の答えです」",
+          "text": "薬草の香りに包まれた部屋で、サラは静かに子ゴブリンたちを産み落とした。「全員、呼吸は安定。……私の子たち、よく頑張ったわね」",
           "eventCgId": "town_adult"
         }
       ],
@@ -7124,7 +7395,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_town_girl_01.txt"
     },
     {
       "id": "room_town_girl_02_action_a_default",
@@ -7362,14 +7635,14 @@
     },
     {
       "id": "hara_max_town_girl_02",
-      "displayName": "ティア・HARA MAXイベント",
+      "displayName": "ティア・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "ティア",
           "speakerImageId": "campaign_town_02",
-          "text": "ティアは針と糸をくるりと回して笑った。「決めた！　この巣穴の皆の服は、あたしが世界一かっこよく仕立てる。約束だよ！」",
+          "text": "ティアは汗だくのまま、生まれた子ゴブリンたちに小さな布をかけてやった。「第一声、元気すぎ。……あたしに似たのかもね」",
           "eventCgId": "campaign_town_02"
         }
       ],
@@ -7384,7 +7657,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_town_girl_02.txt"
     },
     {
       "id": "room_swordswoman_action_a_default",
@@ -7622,14 +7897,14 @@
     },
     {
       "id": "hara_max_swordswoman",
-      "displayName": "剣士・HARA MAXイベント",
+      "displayName": "レイラ・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "レイラ",
           "speakerImageId": "adventurer_adult",
-          "text": "レイラは静かに剣を抜き、地に突き立てた。「……私の剣は、この巣穴を守るためにある。それが、今の私の居場所だ」",
+          "text": "レイラは一言も弱音を吐かず、子ゴブリンたちを産み終えた。「……全員、無事か。ならばいい。それが一番だ」",
           "eventCgId": "adventurer_adult"
         }
       ],
@@ -7644,7 +7919,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_swordswoman.txt"
     },
     {
       "id": "room_mage_action_a_default",
@@ -7882,14 +8159,14 @@
     },
     {
       "id": "hara_max_mage",
-      "displayName": "魔術師・HARA MAXイベント",
+      "displayName": "エルミナ・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "エルミナ",
           "speakerImageId": "campaign_mage",
-          "text": "エルミナの大杖の宝玉が、古代の文字を浮かび上がらせた。「開錠の秘術、見せてあげる。――城の扉は、私が開くわ」",
+          "text": "大杖の宝玉が淡く光る中、エルミナは子ゴブリンたちを産み終えた。「ふふ、全員魔力の巡りが良い。……有望な子たちだわ」",
           "eventCgId": "campaign_mage"
         }
       ],
@@ -7904,7 +8181,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_mage.txt"
     },
     {
       "id": "room_sister_action_a_default",
@@ -8142,14 +8421,14 @@
     },
     {
       "id": "hara_max_sister",
-      "displayName": "シスター・HARA MAXイベント",
+      "displayName": "セレス・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "セレス",
           "speakerImageId": "sister_adult",
-          "text": "セレスは両手を組み、静かに微笑んだ。「私の祈りは、この巣穴の皆様のために。――結界のことも、私にお任せください」",
+          "text": "祈りの言葉を繰り返しながら、セレスは子ゴブリンたちを産んだ。「ようこそ、この世界へ。……神様、見守っていてください」",
           "eventCgId": "sister_adult"
         }
       ],
@@ -8164,7 +8443,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_sister.txt"
     },
     {
       "id": "room_thief_action_a_default",
@@ -8402,15 +8683,15 @@
     },
     {
       "id": "hara_max_thief",
-      "displayName": "シルヴィ・HARA MAXイベント",
+      "displayName": "シルヴィ・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
-          "speakerImageId": "campaign_knight",
-          "text": "シルヴィは短剣を指先で回し、悪戯っぽく笑った。「姫様への道は、私が開く。――近衛の名にかけて、ね」",
-          "eventCgId": "campaign_knight"
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief",
+          "text": "シルヴィは音もなく陣痛をやり過ごし、子ゴブリンたちの小さな足音に笑った。「この子たち、足音が小さい。隠密の素質ありだね」",
+          "eventCgId": "campaign_thief"
         }
       ],
       "characterId": "thief",
@@ -8424,7 +8705,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_thief.txt"
     },
     {
       "id": "room_maid_action_a_default",
@@ -8662,14 +8945,14 @@
     },
     {
       "id": "hara_max_maid",
-      "displayName": "メイファ・HARA MAXイベント",
+      "displayName": "メイファ・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "メイファ",
           "speakerImageId": "campaign_maid",
-          "text": "メイファは鍵束を静かに鳴らした。「城の鍵は、私が管理しております。……開けるべき扉は、私が必ず開けます。お任せください」",
+          "text": "メイファは段取り通りに用意された部屋で、静かに子ゴブリンたちを産んだ。「全員、無事です。……予定より少し早かったのは、ご愛嬌ですね」",
           "eventCgId": "campaign_maid"
         }
       ],
@@ -8684,7 +8967,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_maid.txt"
     },
     {
       "id": "room_knight_action_a_default",
@@ -8922,14 +9207,14 @@
     },
     {
       "id": "hara_max_knight",
-      "displayName": "騎士・HARA MAXイベント",
+      "displayName": "アーディス・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "アーディス",
           "speakerImageId": "campaign_knight",
-          "text": "アーディスは剣を掲げ、静かに誓った。「私の剣は、守るべきもののためにある。今はこの巣穴の皆が、その対象だ。――共に戦おう」",
+          "text": "アーディスは騎士の矜持そのままに陣痛に耐え、子ゴブリンたちを産んだ。「全員無事だな。……よし、私の子たち。よく生まれてきた」",
           "eventCgId": "campaign_knight"
         }
       ],
@@ -8944,7 +9229,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_knight.txt"
     },
     {
       "id": "room_princess_action_a_default",
@@ -9182,14 +9469,14 @@
     },
     {
       "id": "hara_max_princess",
-      "displayName": "姫・HARA MAXイベント",
+      "displayName": "リーリア・出産イベント",
       "type": "character_event",
       "nodes": [
         {
           "id": "node_01",
-          "speaker": "システム",
+          "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "リーリアは王冠にそっと触れ、真っ直ぐに前を見た。「わたくしは、この国の未来を諦めません。――新しい国を、共に作りましょう」",
+          "text": "王女は気丈に陣痛に耐え、子ゴブリンたちを産み落とした。「ようこそ。……あなたたちは、わたくしの子。そして新しい国の民です」",
           "eventCgId": "campaign_princess"
         }
       ],
@@ -9204,7 +9491,9 @@
           "kai": 0,
           "hara": 0
         }
-      }
+      },
+      "adultCoreKind": "birth",
+      "bodySlot": "data_user/events/hara_max_princess.txt"
     },
     {
       "id": "event_intro",
@@ -9311,13 +9600,13 @@
         {
           "id": "growth_1",
           "speaker": "案内",
-          "text": "巣穴でキャラクターイベントを進めるとHARAが増える。100に達したらターンを終了しよう。",
+          "text": "巣穴でキャラクターイベントを進めると孕値が増える。100で妊娠し、ターンを終了すると出産イベントが進む。",
           "eventCgId": "event_cg_01"
         },
         {
           "id": "growth_2",
           "speaker": "案内",
-          "text": "ターン終了後のHARAイベントを最後まで確認するとゴブリンが増える。100にしただけでは、まだ部隊は増えない。",
+          "text": "ターン終了後の出産イベントを最後まで確認すると、生まれた分だけゴブリンが増える。孕値100にしただけでは、まだ部隊は増えない。",
           "eventCgId": "event_cg_01"
         },
         {
@@ -9460,7 +9749,7 @@
     },
     {
       "id": "event_ending_all_hara_max",
-      "displayName": "全員HARA MAXエンディング",
+      "displayName": "全員孕値MAXエンディング",
       "type": "scenario",
       "nodes": [
         {
@@ -12156,6 +12445,1722 @@
         }
       ],
       "effects": {}
+    },
+    {
+      "id": "capture_village_girl_01",
+      "displayName": "ミナ・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "village_girl_01",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_village_girl_01.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「あ、あの……連れて行かないで……！　……ううん、連れて行かれるなら、せめて畑の種だけは持っていきたいです」",
+          "eventCgId": "village_adult_frightened"
+        }
+      ]
+    },
+    {
+      "id": "haru_village_girl_01_25",
+      "displayName": "ミナ・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "village_girl_01",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_village_girl_01_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「孕値が上がってるって……わ、私の体が、ゴブリンの子を孕むために変わっていくってことですか……？」",
+          "eventCgId": "village_adult_frightened"
+        }
+      ]
+    },
+    {
+      "id": "haru_village_girl_01_50",
+      "displayName": "ミナ・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "village_girl_01",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_village_girl_01_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「もう半分……。逃げたい気持ちより、巣穴のみんなの顔が先に浮かぶのが、自分でも怖いです」",
+          "eventCgId": "village_adult_frightened"
+        }
+      ]
+    },
+    {
+      "id": "haru_village_girl_01_75",
+      "displayName": "ミナ・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "village_girl_01",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_village_girl_01_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「あと少しで満ちるって、体が熱くて分かります……。ミナは、もう覚悟を決めました」",
+          "eventCgId": "village_adult_frightened"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_village_girl_01",
+      "displayName": "ミナ・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "village_girl_01",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_village_girl_01.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「孕値が、満ちました……。私、妊娠したんですよね。震えるけど……この子の母親になるって、決めたんです」",
+          "eventCgId": "village_adult_frightened"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_village_girl_01",
+      "displayName": "ミナ・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "village_girl_01",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_village_girl_01.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "「産んだあとは体が重くて、まだ畑仕事は無理そうです。でも、増えた仲間を見ると……私、頑張ってよかったって思えます」",
+          "eventCgId": "village_adult_frightened"
+        }
+      ]
+    },
+    {
+      "id": "capture_village_girl_02",
+      "displayName": "リタ・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "village_girl_02",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_village_girl_02.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02",
+          "text": "「ミナには手を出さないで。……私が代わりに行きます。それが姉の務めです」",
+          "eventCgId": "village_adult_02"
+        }
+      ]
+    },
+    {
+      "id": "haru_village_girl_02_25",
+      "displayName": "リタ・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "village_girl_02",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_village_girl_02_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02",
+          "text": "「孕値25。数字で見ると冷静でいられます。……でも、体は正直ですね」",
+          "eventCgId": "village_adult_02"
+        }
+      ]
+    },
+    {
+      "id": "haru_village_girl_02_50",
+      "displayName": "リタ・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "village_girl_02",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_village_girl_02_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02",
+          "text": "「半分まで来ましたか。妹に心配をかけないよう、私は取り乱しません。……たぶん」",
+          "eventCgId": "village_adult_02"
+        }
+      ]
+    },
+    {
+      "id": "haru_village_girl_02_75",
+      "displayName": "リタ・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "village_girl_02",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_village_girl_02_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02",
+          "text": "「満ちる日が近い。村の皆を守るためと決めたはずなのに、今は違う気持ちも混ざっています」",
+          "eventCgId": "village_adult_02"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_village_girl_02",
+      "displayName": "リタ・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "village_girl_02",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_village_girl_02.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02",
+          "text": "「孕値100。妊娠しました。リタ・エルドは逃げません。この子たちと、巣穴の未来を引き受けます」",
+          "eventCgId": "village_adult_02"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_village_girl_02",
+      "displayName": "リタ・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "village_girl_02",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_village_girl_02.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "village_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02",
+          "text": "「出産を終えて、まだ体は回復の途中です。でも巣穴の戦力が増えた。それが何よりの報告でしょう」",
+          "eventCgId": "village_adult_02"
+        }
+      ]
+    },
+    {
+      "id": "capture_mage_apprentice",
+      "displayName": "ルルナ・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "mage_apprentice",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_mage_apprentice.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「わわ、捕まっちゃった！？　でも待って、この巣穴の魔力濃度、すごいすごい！　観察させて！」",
+          "eventCgId": "campaign_mage_apprentice"
+        }
+      ]
+    },
+    {
+      "id": "haru_mage_apprentice_25",
+      "displayName": "ルルナ・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "mage_apprentice",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_mage_apprentice_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「孕値25到達！　体の魔力回路が書き換わってく感じ、実験ノートに記録しなきゃ！」",
+          "eventCgId": "campaign_mage_apprentice"
+        }
+      ]
+    },
+    {
+      "id": "haru_mage_apprentice_50",
+      "displayName": "ルルナ・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "mage_apprentice",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_mage_apprentice_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「50だよ50！　お腹のあたりがぽかぽかするの、妊娠に向けた変化だね。面白くなってきた！」",
+          "eventCgId": "campaign_mage_apprentice"
+        }
+      ]
+    },
+    {
+      "id": "haru_mage_apprentice_75",
+      "displayName": "ルルナ・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "mage_apprentice",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_mage_apprentice_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「あと25！　宝玉が勝手に光るくらい高まってる。ねえねえ、満ちたらどうなるか、早く見たい！」",
+          "eventCgId": "campaign_mage_apprentice"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_mage_apprentice",
+      "displayName": "ルルナ・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "mage_apprentice",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_mage_apprentice.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「孕値100、妊娠確定だって！　あたしの体で新しい命が育つなんて……実験じゃなくて、本当のことなんだね」",
+          "eventCgId": "campaign_mage_apprentice"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_mage_apprentice",
+      "displayName": "ルルナ・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "mage_apprentice",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_mage_apprentice.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice",
+          "text": "「出産おわり！　体はまだふらふらだけど、生まれた子ゴブリンたち、魔力の素質ありそう。回復したら測定するの！」",
+          "eventCgId": "campaign_mage_apprentice"
+        }
+      ]
+    },
+    {
+      "id": "capture_town_girl_01",
+      "displayName": "サラ・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "town_girl_01",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_town_girl_01.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult",
+          "text": "「捕らえられるとは……。でも、まず観察しましょう。私も、巣穴の皆も、無事でいる方法があるはずです」",
+          "eventCgId": "town_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_town_girl_01_25",
+      "displayName": "サラ・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "town_girl_01",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_town_girl_01_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult",
+          "text": "「孕値25。薬草の知識で言えば、体が子を宿す準備を始めた段階ね。記録しておくわ」",
+          "eventCgId": "town_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_town_girl_01_50",
+      "displayName": "サラ・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "town_girl_01",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_town_girl_01_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult",
+          "text": "「半分。体調の変化も想定内……のはずなのに、動悸がするのは想定外だわ」",
+          "eventCgId": "town_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_town_girl_01_75",
+      "displayName": "サラ・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "town_girl_01",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_town_girl_01_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult",
+          "text": "「75を超えました。満ちれば妊娠は避けられない。本で読んだ知識と、現実は違うものね」",
+          "eventCgId": "town_adult"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_town_girl_01",
+      "displayName": "サラ・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "town_girl_01",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_town_girl_01.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult",
+          "text": "「孕値100、妊娠しました。薬草店の娘として言えるのは――母子ともに無事でいる方法を、私が一番よく知っているということ」",
+          "eventCgId": "town_adult"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_town_girl_01",
+      "displayName": "サラ・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "town_girl_01",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_town_girl_01.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_01"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult",
+          "text": "「出産後の回復には、この薬草茶が効くわ。戦力が増えた分、巣穴の医療体制も整え直さないとね」",
+          "eventCgId": "town_adult"
+        }
+      ]
+    },
+    {
+      "id": "capture_town_girl_02",
+      "displayName": "ティア・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "town_girl_02",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_town_girl_02.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02",
+          "text": "「ちょっと、乱暴にしないでよね！　……まあ、連れて行くならあたしの道具箱も一緒。服のほつれは見逃せないの」",
+          "eventCgId": "campaign_town_02"
+        }
+      ]
+    },
+    {
+      "id": "haru_town_girl_02_25",
+      "displayName": "ティア・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "town_girl_02",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_town_girl_02_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02",
+          "text": "「孕値25だって。体のラインが変わってくの、仕立て屋だからすぐ分かっちゃう」",
+          "eventCgId": "campaign_town_02"
+        }
+      ]
+    },
+    {
+      "id": "haru_town_girl_02_50",
+      "displayName": "ティア・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "town_girl_02",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_town_girl_02_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02",
+          "text": "「50。ねえ、満ちたらあたし、母親になるんだよね。……ちょっとだけ、実感湧いてきたかも」",
+          "eventCgId": "campaign_town_02"
+        }
+      ]
+    },
+    {
+      "id": "haru_town_girl_02_75",
+      "displayName": "ティア・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "town_girl_02",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_town_girl_02_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02",
+          "text": "「あと少し！　お腹の子のためにも、巣穴の皆の服、もっと丈夫に仕立て直さなきゃ」",
+          "eventCgId": "campaign_town_02"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_town_girl_02",
+      "displayName": "ティア・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "town_girl_02",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_town_girl_02.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02",
+          "text": "「孕値100、妊娠しちゃった。看板娘ティア、まさか巣穴で子を産む側になるなんてね。……でも、悪くない気分」",
+          "eventCgId": "campaign_town_02"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_town_girl_02",
+      "displayName": "ティア・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "town_girl_02",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_town_girl_02.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "town_girl_02"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02",
+          "text": "「出産お疲れ様、あたし。体はまだ休ませてって言ってるけど、生まれた子たちの服はあたしが作るからね」",
+          "eventCgId": "campaign_town_02"
+        }
+      ]
+    },
+    {
+      "id": "capture_adventurer_apprentice",
+      "displayName": "カノン・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "adventurer_apprentice",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_adventurer_apprentice.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "adventurer_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「くっ、捕まるなんて……！　でも覚えてろ、巣穴だろうがどこだろうが、あたしは負けないから！」",
+          "eventCgId": "apprentice_adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_adventurer_apprentice_25",
+      "displayName": "カノン・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "adventurer_apprentice",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_adventurer_apprentice_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "adventurer_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「孕値25！？　体が勝手に変わってくのは悔しいけど……これも修行の一種だと思えば、ね」",
+          "eventCgId": "apprentice_adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_adventurer_apprentice_50",
+      "displayName": "カノン・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "adventurer_apprentice",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_adventurer_apprentice_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "adventurer_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「半分か。妊娠へのカウントダウンってわけね。逃げるより、正面から受けて立つ方があたしらしい」",
+          "eventCgId": "apprentice_adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_adventurer_apprentice_75",
+      "displayName": "カノン・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "adventurer_apprentice",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_adventurer_apprentice_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "adventurer_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「75！　満ちるのが先か、あたしの根性が折れるのが先か。……根性は折れないよ、絶対」",
+          "eventCgId": "apprentice_adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_adventurer_apprentice",
+      "displayName": "カノン・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "adventurer_apprentice",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_adventurer_apprentice.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "adventurer_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「孕値100。妊娠、確定。冒険者カノン、母親になる冒険が始まるってわけだ。やってやる！」",
+          "eventCgId": "apprentice_adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_adventurer_apprentice",
+      "displayName": "カノン・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "adventurer_apprentice",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_adventurer_apprentice.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "adventurer_apprentice"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult",
+          "text": "「出産って戦闘より消耗するんだな……。でも戦力は増えた。回復したら、また街道に立ってやる」",
+          "eventCgId": "apprentice_adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "capture_swordswoman",
+      "displayName": "レイラ・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "swordswoman",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_swordswoman.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "swordswoman"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult",
+          "text": "「……捕らえられたか。剣を捨てる気はない。だが今は、従うしかないようだな」",
+          "eventCgId": "adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_swordswoman_25",
+      "displayName": "レイラ・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "swordswoman",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_swordswoman_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "swordswoman"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult",
+          "text": "「孕値25。体の変化は、剣の冴えで誤魔化せない。……静かに受け入れるしかない」",
+          "eventCgId": "adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_swordswoman_50",
+      "displayName": "レイラ・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "swordswoman",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_swordswoman_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "swordswoman"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult",
+          "text": "「半分。子を宿す体になるというのは、こういう感覚か。……悪くない静けさだ」",
+          "eventCgId": "adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_swordswoman_75",
+      "displayName": "レイラ・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "swordswoman",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_swordswoman_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "swordswoman"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult",
+          "text": "「75。満ちれば妊娠する。剣士としてではなく、一人の女として向き合う時が来た」",
+          "eventCgId": "adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_swordswoman",
+      "displayName": "レイラ・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "swordswoman",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_swordswoman.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "swordswoman"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult",
+          "text": "「孕値100。妊娠した。……私の剣は守るためにある。この子も、守るべきものに加わった」",
+          "eventCgId": "adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_swordswoman",
+      "displayName": "レイラ・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "swordswoman",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_swordswoman.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "swordswoman"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult",
+          "text": "「出産を終えた。体が戻るまで剣は振れないが……巣穴の守りは厚くなった。それでいい」",
+          "eventCgId": "adventurer_adult"
+        }
+      ]
+    },
+    {
+      "id": "capture_sister",
+      "displayName": "セレス・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "sister",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_sister.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "sister"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult",
+          "text": "「どうか、他の方々にはお手を出さず……。私でよければ、共に参ります。神のご加護を」",
+          "eventCgId": "sister_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_sister_25",
+      "displayName": "セレス・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "sister",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_sister_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "sister"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult",
+          "text": "「孕値25。私の体に新しい命の兆しが宿る……。これは、試練であり恵みでもあります」",
+          "eventCgId": "sister_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_sister_50",
+      "displayName": "セレス・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "sister",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_sister_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "sister"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult",
+          "text": "「半分まで満ちました。祈りの言葉が、前よりずっと自然に口から出てきます」",
+          "eventCgId": "sister_adult"
+        }
+      ]
+    },
+    {
+      "id": "haru_sister_75",
+      "displayName": "セレス・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "sister",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_sister_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "sister"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult",
+          "text": "「75。満ちる日は近いのですね。怖さより、迎える気持ちが強くなっています」",
+          "eventCgId": "sister_adult"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_sister",
+      "displayName": "セレス・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "sister",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_sister.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "sister"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult",
+          "text": "「孕値100。妊娠いたしました。私の祈りは、この子と巣穴の皆様のために。――責任を持って産みます」",
+          "eventCgId": "sister_adult"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_sister",
+      "displayName": "セレス・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "sister",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_sister.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "sister"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult",
+          "text": "「出産を終え、体はまだ休養が必要です。でも、新しい命が巣穴に加わった。こんなに嬉しいことはありません」",
+          "eventCgId": "sister_adult"
+        }
+      ]
+    },
+    {
+      "id": "capture_mage",
+      "displayName": "エルミナ・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "mage",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_mage.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage",
+          "text": "「あら、捕らえられてしまったわね。ふふ、巣穴の古代文字には興味があったの。案内してちょうだい」",
+          "eventCgId": "campaign_mage"
+        }
+      ]
+    },
+    {
+      "id": "haru_mage_25",
+      "displayName": "エルミナ・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "mage",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_mage_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage",
+          "text": "「孕値25。体の魔力が子を宿す形に組み替わっていく……。実に興味深い変化だわ」",
+          "eventCgId": "campaign_mage"
+        }
+      ]
+    },
+    {
+      "id": "haru_mage_50",
+      "displayName": "エルミナ・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "mage",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_mage_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage",
+          "text": "「半分。知識としては知っていたけれど、自分の身に起きると話は別ね。……少し、熱っぽいわ」",
+          "eventCgId": "campaign_mage"
+        }
+      ]
+    },
+    {
+      "id": "haru_mage_75",
+      "displayName": "エルミナ・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "mage",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_mage_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage",
+          "text": "「75を超えたわ。満ちれば妊娠は確定。代価は知識よ――なんて、今は冗談を言う余裕もないわね」",
+          "eventCgId": "campaign_mage"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_mage",
+      "displayName": "エルミナ・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "mage",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_mage.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage",
+          "text": "「孕値100、妊娠したわ。魔術師エルミナが母になる。ふふ、悪くない転機だと思わない？」",
+          "eventCgId": "campaign_mage"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_mage",
+      "displayName": "エルミナ・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "mage",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_mage.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "mage"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage",
+          "text": "「出産後の体はまだ本調子ではないけれど、生まれた子たちの魔力は本物。巣穴の戦力は確実に上がったわ」",
+          "eventCgId": "campaign_mage"
+        }
+      ]
+    },
+    {
+      "id": "capture_knight",
+      "displayName": "アーディス・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "knight",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_knight.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "knight"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「部下に手を出すな！　……私を連れて行くなら、彼らの無事が条件だ。騎士として、取引しよう」",
+          "eventCgId": "campaign_knight"
+        }
+      ]
+    },
+    {
+      "id": "haru_knight_25",
+      "displayName": "アーディス・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "knight",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_knight_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "knight"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「孕値25。騎士の体が、子を孕むために変わっていくとは……。だが、目を逸らすな、私」",
+          "eventCgId": "campaign_knight"
+        }
+      ]
+    },
+    {
+      "id": "haru_knight_50",
+      "displayName": "アーディス・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "knight",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_knight_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "knight"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「半分まで来た。守るべきものが、部下から巣穴の命へ広がっていく感覚がある」",
+          "eventCgId": "campaign_knight"
+        }
+      ]
+    },
+    {
+      "id": "haru_knight_75",
+      "displayName": "アーディス・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "knight",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_knight_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "knight"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「75。満ちれば妊娠する。王国の剣だった私が、巣穴で母になる。……それもまた、運命か」",
+          "eventCgId": "campaign_knight"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_knight",
+      "displayName": "アーディス・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "knight",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_knight.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "knight"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「孕値100。妊娠した。アーディス・ガランは、逃げも隠れもしない。この子を産み、守り抜く」",
+          "eventCgId": "campaign_knight"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_knight",
+      "displayName": "アーディス・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "knight",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_knight.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "knight"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight",
+          "text": "「出産を終えた。回復までは前線に出られないが、増えた戦力が巣穴を守る。私の決断は間違っていなかった」",
+          "eventCgId": "campaign_knight"
+        }
+      ]
+    },
+    {
+      "id": "capture_maid",
+      "displayName": "メイファ・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "maid",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_maid.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "maid"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid",
+          "text": "「お手を触れないでください。……参ります。城の鍵の管理者として、状況は把握しました」",
+          "eventCgId": "campaign_maid"
+        }
+      ]
+    },
+    {
+      "id": "haru_maid_25",
+      "displayName": "メイファ・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "maid",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_maid_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "maid"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid",
+          "text": "「孕値25。到達を確認。体調の変化は記録済みです。……少し、動揺はありますけれど」",
+          "eventCgId": "campaign_maid"
+        }
+      ]
+    },
+    {
+      "id": "haru_maid_50",
+      "displayName": "メイファ・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "maid",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_maid_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "maid"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid",
+          "text": "「50です。妊娠に向けた進行は順調……と報告すべきなのでしょうね、私自身のことなのに」",
+          "eventCgId": "campaign_maid"
+        }
+      ]
+    },
+    {
+      "id": "haru_maid_75",
+      "displayName": "メイファ・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "maid",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_maid_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "maid"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid",
+          "text": "「75。満ちる日が近づいています。産む準備と、巣穴の世話の段取り、両方整えておきます」",
+          "eventCgId": "campaign_maid"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_maid",
+      "displayName": "メイファ・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "maid",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_maid.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "maid"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid",
+          "text": "「孕値100、妊娠いたしました。お任せください、とは言い切れませんが……この子のことは、私が責任を持ちます」",
+          "eventCgId": "campaign_maid"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_maid",
+      "displayName": "メイファ・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "maid",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_maid.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "maid"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid",
+          "text": "「出産を終えました。体はまだ休養中ですが、増えた戦力分の世話の計画は立ててあります。時間は守りますよ」",
+          "eventCgId": "campaign_maid"
+        }
+      ]
+    },
+    {
+      "id": "capture_thief",
+      "displayName": "シルヴィ・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "thief",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_thief.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "thief"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief",
+          "text": "「おっと、見つかっちゃった上に捕まっちゃった？　……ま、姫様の安全が条件。それなら付き合うよ」",
+          "eventCgId": "campaign_thief"
+        }
+      ]
+    },
+    {
+      "id": "haru_thief_25",
+      "displayName": "シルヴィ・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "thief",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_thief_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "thief"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief",
+          "text": "「孕値25。体の変化に一番先に気づくのは隠密の性だね。……誤魔化しきれないや」",
+          "eventCgId": "campaign_thief"
+        }
+      ]
+    },
+    {
+      "id": "haru_thief_50",
+      "displayName": "シルヴィ・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "thief",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_thief_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "thief"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief",
+          "text": "「半分。子を宿す準備が進んでる。姫様のためなら、って言い訳もそろそろ効かなくなってきた」",
+          "eventCgId": "campaign_thief"
+        }
+      ]
+    },
+    {
+      "id": "haru_thief_75",
+      "displayName": "シルヴィ・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "thief",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_thief_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "thief"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief",
+          "text": "「75。満ちたら妊娠、か。近衛の名にかけて、ね。……今度は自分の子を守る番だ」",
+          "eventCgId": "campaign_thief"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_thief",
+      "displayName": "シルヴィ・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "thief",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_thief.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "thief"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief",
+          "text": "「孕値100、妊娠確定。シルヴィ、母になるってさ。……悪くない。守るものが増えるのは、本望だよ」",
+          "eventCgId": "campaign_thief"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_thief",
+      "displayName": "シルヴィ・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "thief",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_thief.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "thief"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief",
+          "text": "「出産おわり。体はまだ本調子じゃないけど、生まれた子たちは元気そのもの。巣穴の斥候が増えたね」",
+          "eventCgId": "campaign_thief"
+        }
+      ]
+    },
+    {
+      "id": "capture_princess",
+      "displayName": "リーリア・捕獲イベント",
+      "type": "story_event",
+      "storyKind": "capture",
+      "characterId": "princess",
+      "threshold": 0,
+      "bodySlot": "data_user/events/capture_princess.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "princess"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「わたくしを捕らえるとは、大胆ですね。……ですが、国の民の無事と引き換えなら、この身は差し出しましょう」",
+          "eventCgId": "campaign_princess"
+        }
+      ]
+    },
+    {
+      "id": "haru_princess_25",
+      "displayName": "リーリア・孕値25到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "princess",
+      "threshold": 25,
+      "bodySlot": "data_user/events/haru_princess_25.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "princess"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「孕値25。王女の体が、ゴブリンの子を宿すために変わっていく……。逃げません、向き合います」",
+          "eventCgId": "campaign_princess"
+        }
+      ]
+    },
+    {
+      "id": "haru_princess_50",
+      "displayName": "リーリア・孕値50到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "princess",
+      "threshold": 50,
+      "bodySlot": "data_user/events/haru_princess_50.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "princess"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「半分まで満ちました。国の未来を憂うだけの日々は終わり。私自身が未来を産む側になるのですね」",
+          "eventCgId": "campaign_princess"
+        }
+      ]
+    },
+    {
+      "id": "haru_princess_75",
+      "displayName": "リーリア・孕値75到達",
+      "type": "story_event",
+      "storyKind": "haru_milestone",
+      "characterId": "princess",
+      "threshold": 75,
+      "bodySlot": "data_user/events/haru_princess_75.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "princess"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「75。満ちる日は近い。震えはあります。でも、わたくしの決意は揺らぎません」",
+          "eventCgId": "campaign_princess"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_princess",
+      "displayName": "リーリア・妊娠イベント（孕値100）",
+      "type": "story_event",
+      "storyKind": "pregnancy",
+      "characterId": "princess",
+      "threshold": 100,
+      "bodySlot": "data_user/events/pregnancy_princess.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "princess"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「孕値100。妊娠いたしました。リーリア・アルセリアは、この子と共に新しい国を作ります」",
+          "eventCgId": "campaign_princess"
+        }
+      ]
+    },
+    {
+      "id": "postbirth_princess",
+      "displayName": "リーリア・出産後イベント",
+      "type": "story_event",
+      "storyKind": "post_birth",
+      "characterId": "princess",
+      "threshold": 0,
+      "bodySlot": "data_user/events/postbirth_princess.txt",
+      "condition": {
+        "type": "character_captured",
+        "id": "princess"
+      },
+      "nodes": [
+        {
+          "id": "node_01",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess",
+          "text": "「出産を終え、体はまだ休養を要します。けれど巣穴の勢力は確かに増えた。ここからが、本当の始まりです」",
+          "eventCgId": "campaign_princess"
+        }
+      ]
     }
   ],
   "dispatchCharacters": [

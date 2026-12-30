@@ -51,7 +51,7 @@ func _run() -> void:
 				operations+=1
 				while game.battle_busy and game.screen_mode=="battle":await process_frame
 			"base":
-				if button(game,"HARA MAXイベントを開始"):press("HARA MAXイベントを開始")
+				if button(game,"出産イベントを開始"):press("出産イベントを開始")
 				else:press("目的へ進む  →")
 			"result":
 				var proceed:=first_button(game.footer_panel)

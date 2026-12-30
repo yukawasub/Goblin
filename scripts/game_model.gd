@@ -27,6 +27,8 @@ func reset(game_data: Dictionary) -> void:
 		"completedEvents": [],
 		"unlockedCharacterEventIds": [],
 		"haraMaxReachedCharacterIds": [],
+		"pendingStoryEvents": [],
+		"totalChildrenBorn": 0,
 		"completedExplorationEvents": [],
 		"dispatchCount": 0,
 		"reportedCharacterIds": [],
@@ -229,16 +231,76 @@ func capture_character(character_id: String, route: String) -> bool:
 		"growthProgress": 0,
 		"unitGenerationCount": 0,
 		"lastGenerationEventInstanceId": "",
+		"pregnancyState": "none",
+		"recoveryTurnsRemaining": 0,
+		"totalBirths": 0,
+		"childrenBorn": 0,
+		"lastBirthTurn": -1,
+		"haruMilestonesReached": [],
 		"haraGenerationPending": {},
 		"conditionValues": _initial_condition_values(character_id),
 		"conditionStates": _initial_condition_states(character_id),
 	}
 	state.rooms[room_id] = {"state": "occupied", "characterId": character_id}
+	_queue_story_event("capture_%s" % character_id, character_id)
 	_refresh_stage_unlocks()
 	_resolve_capture_ending(character_id)
 	_log("Character captured and assigned: %s -> %s" % [character_id, room_id])
 	return true
 
+
+func _queue_story_event(event_id: String, character_id: String) -> void:
+	if event_id.is_empty() or get_entity("events", event_id).is_empty():
+		return
+	if not state.has("pendingStoryEvents") or not state.pendingStoryEvents is Array:
+		state["pendingStoryEvents"] = []
+	for request in state.pendingStoryEvents:
+		if String(request.get("eventId", "")) == event_id and String(request.get("characterId", "")) == character_id:
+			return
+	state.pendingStoryEvents.append({"eventId": event_id, "characterId": character_id, "queuedTurn": int(state.turn)})
+
+
+func pending_story_events() -> Array:
+	var requests: Array = []
+	for request in state.get("pendingStoryEvents", []):
+		requests.append(request.duplicate(true))
+	return requests
+
+
+func complete_story_event(event_id: String) -> bool:
+	var queue: Array = state.get("pendingStoryEvents", [])
+	for index in range(queue.size() - 1, -1, -1):
+		if String(queue[index].get("eventId", "")) == event_id:
+			queue.remove_at(index)
+			state["pendingStoryEvents"] = queue
+			if event_id not in state.completedEvents:
+				state.completedEvents.append(event_id)
+			return true
+	return false
+
+
+func haru_display_name() -> String:
+	return String(content.get("settings", {}).get("adultCoreLoop", {}).get("statDisplayName", "孕値"))
+
+
+func _queue_haru_milestones(character_id: String, before_value: int, after_value: int) -> void:
+	if not state.characters.has(character_id):
+		return
+	var progress: Dictionary = state.characters[character_id]
+	var reached: Array = progress.get("haruMilestonesReached", [])
+	for threshold in [25, 50, 75, 100]:
+		if before_value < threshold and after_value >= threshold and threshold not in reached:
+			reached.append(threshold)
+			if threshold >= 100:
+				_queue_story_event("pregnancy_%s" % character_id, character_id)
+			else:
+				_queue_story_event("haru_%s_%d" % [character_id, threshold], character_id)
+	progress["haruMilestonesReached"] = reached
+	state.characters[character_id] = progress
+
+
+func _haru_blocked(progress: Dictionary) -> bool:
+	return String(progress.get("pregnancyState", "none")) != "none"
 
 func special_interaction(character_id: String) -> Dictionary:
 	if not state.characters.has(character_id):
@@ -255,7 +317,7 @@ func available_character_actions(character_id: String) -> Array:
 	var progress: Dictionary = state.characters[character_id]
 	var values: Dictionary = progress.get("conditionValues", {})
 	var stats: Dictionary = get_entity("characters", character_id).get("conditionStats", {})
-	if int(values.get("hara", 0)) >= int(stats.get("hara", {}).get("max", 100)) or not progress.get("haraGenerationPending", {}).is_empty():
+	if _haru_blocked(progress) or int(values.get("hara", 0)) >= int(stats.get("hara", {}).get("max", 100)) or not progress.get("haraGenerationPending", {}).is_empty():
 		return []
 	var variant := "default"
 	if int(values.get("ze", 0)) >= int(stats.get("ze", {}).get("max", 100)):
@@ -288,6 +350,7 @@ func debug_maximize_character_stat(character_id: String, stat_key: String) -> Di
 	var maximum := maxi(1, int(spec.get("max", 100)))
 	var values: Dictionary = progress.get("conditionValues", _initial_condition_values(character_id))
 	var states: Dictionary = progress.get("conditionStates", _initial_condition_states(character_id))
+	var hara_before_debug := int(values.get("hara", 0))
 	values[stat_key] = maximum
 	states[stat_key] = String(spec.get("maxState", "%s_max" % stat_key))
 	progress["conditionValues"] = values
@@ -299,10 +362,14 @@ func debug_maximize_character_stat(character_id: String, stat_key: String) -> Di
 			"sourceActionId": "debug_hara_max",
 		}
 	if stat_key == "hara":
+		progress["pregnancyState"] = "pregnant"
 		_record_hara_max_reached(character_id)
 	state.characters[character_id] = progress
+	if stat_key == "hara":
+		_queue_haru_milestones(character_id, hara_before_debug, maximum)
 	_log("Debug stat maximized: %s.%s" % [character_id, stat_key])
-	return {"ok": true, "message": "%s値を最大化しました（ターン・食料消費なし）。" % stat_key.to_upper()}
+	var stat_label := haru_display_name() if stat_key == "hara" else stat_key.to_upper()
+	return {"ok": true, "message": "%s値を最大化しました（ターン・食料消費なし）。" % stat_label}
 
 
 func debug_reset_character_stats(character_id: String) -> Dictionary:
@@ -314,9 +381,12 @@ func debug_reset_character_stats(character_id: String) -> Dictionary:
 	progress["conditionValues"] = _initial_condition_values(character_id)
 	progress["conditionStates"] = _initial_condition_states(character_id)
 	progress["haraGenerationPending"] = {}
+	progress["pregnancyState"] = "none"
+	progress["recoveryTurnsRemaining"] = 0
+	progress["haruMilestonesReached"] = []
 	state.characters[character_id] = progress
 	_log("Debug stats reset: %s" % character_id)
-	return {"ok": true, "message": "ZE・KAI・HARAを初期値へ戻しました（ターン・食料消費なし）。"}
+	return {"ok": true, "message": "ZE・KAI・孕値を初期値へ戻しました（ターン・食料消費なし）。"}
 
 
 func complete_character_action(character_id: String, action_id: String) -> Dictionary:
@@ -359,6 +429,8 @@ func complete_character_event(character_id: String, event_id: String) -> Diction
 
 
 func _complete_character_event_effects(character_id: String, event_id: String, deltas: Dictionary, action_id: String) -> Dictionary:
+	if state.characters.has(character_id) and String(state.characters[character_id].get("pregnancyState", "none")) == "recovering":
+		return {"ok": false, "message": "出産後の回復期間中です。あと%dターン孕値は上がりません。" % int(state.characters[character_id].get("recoveryTurnsRemaining", 0))}
 	if not can_take_action("character_event"):
 		return {"ok": false, "message": "このターンは行動上限です。ターン終了を選択してください"}
 	var cost := int(content.get("settings", {}).get("foodCosts", {}).get("special_interaction", 0))
@@ -370,9 +442,12 @@ func _complete_character_event_effects(character_id: String, event_id: String, d
 	progress.interactionCount = int(progress.interactionCount) + 1
 	var character_definition := get_entity("characters", character_id)
 	var hara_max := int(character_definition.get("conditionStats", {}).get("hara", {}).get("max", 100))
+	_queue_haru_milestones(character_id, int(before_values.get("hara", 0)), int(progress.get("conditionValues", {}).get("hara", 0)))
+	progress = state.characters[character_id]
 	if int(progress.get("conditionValues", {}).get("hara", 0)) >= hara_max and progress.get("haraGenerationPending", {}).is_empty():
 		var generation: Dictionary = character_definition.get("haraGeneration", {})
-		progress["haraGenerationPending"] = {"readyTurn": int(state.turn) + maxi(1, int(generation.get("delayTurns", 1))), "sourceActionId": action_id}
+		progress["haraGenerationPending"] = {"readyTurn": int(state.turn) + maxi(1, int(generation.get("gestationTurns", generation.get("delayTurns", 1)))), "sourceActionId": action_id}
+		progress["pregnancyState"] = "pregnant"
 		_record_hara_max_reached(character_id)
 	state.characters[character_id] = progress
 	state.food = maxi(0, int(state.food) - cost)
@@ -480,7 +555,7 @@ func can_take_action(action_id: String) -> bool:
 
 func end_current_turn(action_id := "end_turn_button") -> Dictionary:
 	if not pending_hara_max_events().is_empty():
-		return {"ok": false, "message": "HARA MAXイベントを完了してから次のターンへ進んでください。"}
+		return {"ok": false, "message": "出産イベントを完了してから次のターンへ進んでください。"}
 	var context: Dictionary = state.get("turnContext", {})
 	var result := _end_turn(0, action_id, context.get("snapshot", _turn_snapshot()))
 	_reset_turn_context()
@@ -645,9 +720,13 @@ func _record_hara_max_reached(character_id: String) -> void:
 		return
 	if not state.has("haraMaxReachedCharacterIds") or not state.haraMaxReachedCharacterIds is Array:
 		state["haraMaxReachedCharacterIds"] = []
+	if not state.has("pendingStoryEvents") or not state.pendingStoryEvents is Array:
+		state["pendingStoryEvents"] = []
+	if not state.has("totalChildrenBorn"):
+		state["totalChildrenBorn"] = 0
 	if character_id not in state.haraMaxReachedCharacterIds:
 		state.haraMaxReachedCharacterIds.append(character_id)
-		_log("HARA MAX reached for ending: %s" % character_id)
+		_log("Haru MAX (pregnancy) reached for ending: %s" % character_id)
 
 
 func _next_exploration_event(stage_id: String) -> Dictionary:
@@ -820,6 +899,11 @@ func _end_turn(food_cost: int, action_id := "system", turn_snapshot: Dictionary 
 	var hara_max_event_requests: Array = []
 	for character_id in state.characters.keys():
 		var progress: Dictionary = state.characters[character_id]
+		if String(progress.get("pregnancyState", "none")) == "recovering" and int(progress.get("recoveryTurnsRemaining", 0)) > 0:
+			progress["recoveryTurnsRemaining"] = int(progress.get("recoveryTurnsRemaining", 0)) - 1
+			if int(progress.get("recoveryTurnsRemaining", 0)) <= 0:
+				progress["pregnancyState"] = "none"
+				_log("Recovery finished, haru can accumulate again: %s" % character_id)
 		var pending: Dictionary = progress.get("haraGenerationPending", {})
 		var ready_threshold := ended_turn + (1 if int(content.settings.get("campaign", {}).get("version", 0)) >= 4 else 0)
 		if not pending.is_empty() and int(pending.get("readyTurn", 999999)) <= ready_threshold:
@@ -907,13 +991,13 @@ func complete_hara_max_event(character_id: String, event_id: String) -> Dictiona
 	var progress: Dictionary = state.characters[character_id]
 	var pending: Dictionary = progress.get("haraGenerationPending", {})
 	if pending.is_empty() or (String(pending.get("eventState", "")) != "ready" and int(pending.get("readyTurn", 999999)) >= int(state.get("turn", 1))):
-		return {"ok": false, "message": "完了可能なHARA MAXイベントがありません。"}
+		return {"ok": false, "message": "完了可能な出産イベントがありません。"}
 	var definition := get_entity("characters", character_id)
 	_record_hara_max_reached(character_id)
 	var generation: Dictionary = definition.get("haraGeneration", {})
 	var configured_event_id := String(generation.get("maxEventId", ""))
 	if configured_event_id.is_empty() or event_id != configured_event_id:
-		return {"ok": false, "message": "HARA MAXイベントの設定が一致しません。"}
+		return {"ok": false, "message": "出産イベントの設定が一致しません。"}
 	var unit_id := String(generation.get("unitId", "goblin_normal"))
 	var count := maxi(1, int(generation.get("count", 1)))
 	var goblin_before := int(state.goblinCount)
@@ -932,14 +1016,23 @@ func complete_hara_max_event(character_id: String, event_id: String) -> Dictiona
 	progress["haraGenerationPending"] = {}
 	progress["unitGenerationCount"] = int(progress.get("unitGenerationCount", 0)) + 1
 	progress["lastHaraMaxEventId"] = event_id
+	var recovery_turns := maxi(0, int(generation.get("recoveryTurns", 3)))
+	progress["pregnancyState"] = "recovering" if recovery_turns > 0 else "none"
+	progress["recoveryTurnsRemaining"] = recovery_turns
+	progress["totalBirths"] = int(progress.get("totalBirths", 0)) + 1
+	progress["childrenBorn"] = int(progress.get("childrenBorn", 0)) + count
+	progress["lastBirthTurn"] = int(state.turn)
+	progress["haruMilestonesReached"] = []
+	state["totalChildrenBorn"] = int(state.get("totalChildrenBorn", 0)) + count
 	state.characters[character_id] = progress
+	_queue_story_event("postbirth_%s" % character_id, character_id)
 	_refresh_stage_unlocks()
 	var unit := get_entity("goblinUnits", unit_id)
 	var is_special := not granted.is_empty() or String(unit.get("unitType", "normal")) != "normal"
-	_log("HARA MAX event completed: %s -> %s x%d" % [character_id, unit_id, count])
+	_log("Birth event completed: %s -> %s x%d" % [character_id, unit_id, count])
 	return {
 		"ok": true,
-		"message": "HARA MAXイベントが完了しました。",
+		"message": "出産イベントが完了しました。",
 		"characterId": character_id,
 		"eventId": event_id,
 		"unitId": unit_id,
@@ -951,6 +1044,10 @@ func complete_hara_max_event(character_id: String, event_id: String) -> Dictiona
 		"newlyGrantedAbilityIds": newly_granted,
 		"specialUnitGenerated": is_special,
 		"haraAfter": int(progress.get("conditionValues", {}).get("hara", 0)),
+		"birthCount": count,
+		"childrenBornTotal": int(progress.get("childrenBorn", 0)),
+		"recoveryTurns": int(progress.get("recoveryTurnsRemaining", 0)),
+		"totalChildrenBorn": int(state.get("totalChildrenBorn", 0)),
 	}
 
 
@@ -1118,6 +1215,18 @@ func _normalize_loaded_character_state() -> void:
 			progress["conditionStates"] = _initial_condition_states(String(character_id))
 		if not progress.has("haraGenerationPending"):
 			progress["haraGenerationPending"] = {}
+		if not progress.has("pregnancyState"):
+			progress["pregnancyState"] = "pregnant" if not progress.get("haraGenerationPending", {}).is_empty() else "none"
+		if not progress.has("recoveryTurnsRemaining"):
+			progress["recoveryTurnsRemaining"] = 0
+		if not progress.has("totalBirths"):
+			progress["totalBirths"] = int(progress.get("unitGenerationCount", 0))
+		if not progress.has("childrenBorn"):
+			progress["childrenBorn"] = 0
+		if not progress.has("lastBirthTurn"):
+			progress["lastBirthTurn"] = -1
+		if not progress.has("haruMilestonesReached"):
+			progress["haruMilestonesReached"] = []
 		state.characters[character_id] = progress
 		var definition := get_entity("characters", String(character_id))
 		var hara_max := int(definition.get("conditionStats", {}).get("hara", {}).get("max", 100))

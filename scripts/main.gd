@@ -658,13 +658,17 @@ func _show_base(status: String = "巣穴へ戻りました") -> void:
 	screen_mode = "base"
 	var box := _clear_content()
 	message_label.text = status
+	var story_pending: Array = model.pending_story_events()
+	if not story_pending.is_empty():
+		_play_story_events(story_pending, func(): _show_base(status))
+		return
 	var pending: Array = model.pending_hara_max_events()
 	if not pending.is_empty():
 		box.add_child(_label("新しいイベントが発生しています", 28, COLORS.cyan))
 		for request in pending:
 			var character: Dictionary = model.get_entity("characters", String(request.get("characterId", "")))
 			box.add_child(_label(String(character.get("displayName", "")), 24, COLORS.text))
-		box.add_child(_button("HARA MAXイベントを開始", func(): _play_hara_max_event_queue(pending, 0, func(): _show_base("イベント完了")), true))
+		box.add_child(_button("出産イベントを開始", func(): _play_hara_max_event_queue(pending, 0, func(): _show_base("イベント完了")), true))
 		_update_stats()
 		return
 	var context: Dictionary = model.state.get("turnContext", {})
@@ -826,7 +830,7 @@ func _show_debug_progress_hints() -> void:
 			hint_box.add_child(_label("● %s" % String(hint), 16, COLORS.ink))
 	var ending_progress := model.hara_max_ending_progress()
 	hint_box.add_child(HSeparator.new())
-	hint_box.add_child(_label("MVPエンディング条件　HARA MAX履歴 %d / %d" % [ending_progress.get("completedCount", 0), ending_progress.get("targetCount", 0)], 19, COLORS.green_dark))
+	hint_box.add_child(_label("エンディング条件　孕値MAX到達履歴 %d / %d" % [ending_progress.get("completedCount", 0), ending_progress.get("targetCount", 0)], 19, COLORS.green_dark))
 	var remaining_names: Array[String] = []
 	for character_id in ending_progress.get("remaining", []):
 		remaining_names.append(String(model.get_entity("characters", String(character_id)).get("displayName", character_id)))
@@ -902,7 +906,7 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	row.add_child(column)
 	column.add_child(_label(String(character.get("displayName", character_id)), 32, COLORS.parchment_light))
 	var growth_count := int(character.get("haraGeneration", {}).get("count", 1))
-	column.add_child(_label("HARA完了 → ターン終了 → イベント確認で 部隊 +%d体" % growth_count, 16, COLORS.cyan))
+	column.add_child(_label("孕値100（妊娠）→ ターン終了 → 出産イベントで ゴブリン +%d体" % growth_count, 16, COLORS.cyan))
 	var growth_bar := _health_bar(COLORS.cyan)
 	growth_bar.max_value = int(stats.get("hara", {}).get("max", 100))
 	growth_bar.value = int(values.get("hara", 0))
@@ -915,10 +919,12 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	for action in actions:
 		var deltas: Dictionary = action.get("conditionDeltas", {})
 		var button := _button(String(action.get("displayName", "イベント")), func(selected = action): _execute_character_action(character_id, selected), true)
-		button.tooltip_text = "ZE %+d / KAI %+d / HARA %+d" % [deltas.get("ze", 0), deltas.get("kai", 0), deltas.get("hara", 0)]
+		button.tooltip_text = "ZE %+d / KAI %+d / 孕値 %+d" % [deltas.get("ze", 0), deltas.get("kai", 0), deltas.get("hara", 0)]
 		button.disabled = not model.can_take_action("character_event") or int(model.state.food) < int(store.data.settings.foodCosts.special_interaction)
 		column.add_child(button)
 		column.add_child(_label(button.tooltip_text, 13, COLORS.muted))
+	if String(progress.get("pregnancyState", "none")) == "recovering": column.add_child(_label("出産後の回復期間中（あと%dターン）。孕値は上がりません。" % int(progress.get("recoveryTurnsRemaining", 0)), 17, COLORS.muted))
+	elif String(progress.get("pregnancyState", "none")) == "pregnant": column.add_child(_label("妊娠中。ターン終了で出産イベントが発生します。", 17, COLORS.muted))
 	if actions.is_empty(): column.add_child(_label("次のイベントを確認してください。", 17, COLORS.muted))
 	if bool(store.data.settings.get("debugToolsEnabled", false)):
 		var debug_controls := GridContainer.new()
@@ -1026,18 +1032,18 @@ func _show_turn_result(turn_result: Dictionary, summary: String, on_continue: Ca
 		for key in ["ze", "kai", "hara"]:
 			var before_value := int(before.get(key, 0))
 			var after_value := int(after.get(key, 0))
-			summary_box.add_child(_label("%s  %d → %d  (%+d)  [%s]" % [String(key).to_upper(), before_value, after_value, after_value - before_value, states.get(key, "normal")], 16, COLORS.cyan))
+			summary_box.add_child(_label("%s  %d → %d  (%+d)  [%s]" % [("孕値" if String(key) == "hara" else String(key).to_upper()), before_value, after_value, after_value - before_value, states.get(key, "normal")], 16, COLORS.cyan))
 	for information_id in turn_result.get("informationGainedIds", []):
 		summary_box.add_child(_label("情報取得  %s — 関連する探索イベントが解放されました" % information_id, 16, COLORS.cyan))
 	var hara_max_requests: Array = turn_result.get("haraMaxEventRequests", [])
 	for request in hara_max_requests:
 		var max_character := model.get_entity("characters", String(request.get("characterId", "")))
-		summary_box.add_child(_label("HARA MAX  %s：HARA %d / %d  [MAX]" % [max_character.get("displayName", request.get("characterId", "")), request.get("haraValue", 0), request.get("haraMax", 100)], 19, COLORS.cyan))
-		summary_box.add_child(_label("このResultの後、キャラクター固有のHARA MAXイベントが発生します。", 15, COLORS.text))
+		summary_box.add_child(_label("孕値MAX  %s：孕値 %d / %d  [MAX]" % [max_character.get("displayName", request.get("characterId", "")), request.get("haraValue", 0), request.get("haraMax", 100)], 19, COLORS.cyan))
+		summary_box.add_child(_label("このResultの後、キャラクター固有の出産イベントが発生します。", 15, COLORS.text))
 	for generation in turn_result.get("haraGenerationResults", []):
 		var source := model.get_entity("characters", String(generation.get("characterId", "")))
 		var unit := model.get_entity("goblinUnits", String(generation.get("unitId", "")))
-		summary_box.add_child(_label("HARA RESULT  %s：%s ×%d / HARAリセット" % [source.get("displayName", generation.get("characterId", "")), unit.get("displayName", generation.get("unitId", "")), generation.get("count", 0)], 17, COLORS.accent))
+		summary_box.add_child(_label("出産結果  %s：%s ×%d / 孕値リセット" % [source.get("displayName", generation.get("characterId", "")), unit.get("displayName", generation.get("unitId", "")), generation.get("count", 0)], 17, COLORS.accent))
 		if not generation.get("grantedAbilityIds", []).is_empty():
 			summary_box.add_child(_label("特殊能力付与  %s" % ", ".join(generation.get("grantedAbilityIds", [])), 15, COLORS.cyan))
 
@@ -1067,7 +1073,7 @@ func _show_turn_result(turn_result: Dictionary, summary: String, on_continue: Ca
 		continue_action = _show_game_over
 	elif not hara_max_requests.is_empty():
 		continue_action = func(): _play_hara_max_event_queue(hara_max_requests, 0, on_continue)
-		continue_text = "HARA MAXイベントへ"
+		continue_text = "出産イベントへ"
 	_dock_continue(continue_text, continue_action)
 	_update_stats()
 
@@ -1083,7 +1089,7 @@ func _play_hara_max_event_queue(requests: Array, index: int, on_complete: Callab
 	_show_event(event_id, func():
 		var generation_result := model.complete_hara_max_event(character_id, event_id)
 		if not generation_result.get("ok", false):
-			_show_fatal_error(String(generation_result.get("message", "HARA MAXイベントの完了に失敗しました。")))
+			_show_fatal_error(String(generation_result.get("message", "出産イベントの完了に失敗しました。")))
 			return
 		_update_stats()
 		_show_hara_max_generation_result(generation_result, func(): _play_hara_max_event_queue(requests, index + 1, on_complete))
@@ -1095,7 +1101,7 @@ func _show_hara_max_generation_result(result: Dictionary, on_continue: Callable)
 	var box := _clear_content()
 	var character := model.get_entity("characters", String(result.get("characterId", "")))
 	var unit := model.get_entity("goblinUnits", String(result.get("unitId", "")))
-	message_label.text = "%sのHARA MAXイベント完了" % character.get("displayName", result.get("characterId", ""))
+	message_label.text = "%sの出産イベント完了" % character.get("displayName", result.get("characterId", ""))
 	var title := _label("勢力が強化されました", 34, COLORS.accent)
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	box.add_child(title)
@@ -1108,8 +1114,10 @@ func _show_hara_max_generation_result(result: Dictionary, on_continue: Callable)
 	var result_box := VBoxContainer.new()
 	result_box.add_theme_constant_override("separation", 12)
 	result_margin.add_child(result_box)
-	result_box.add_child(_label("%s  HARA MAXイベント終了" % character.get("displayName", result.get("characterId", "")), 24, COLORS.cyan))
-	result_box.add_child(_label("HARA値  MAX → %d" % int(result.get("haraAfter", 0)), 20, COLORS.text))
+	result_box.add_child(_label("%s  出産イベント終了" % character.get("displayName", result.get("characterId", "")), 24, COLORS.cyan))
+	result_box.add_child(_label("孕値  MAX → %d" % int(result.get("haraAfter", 0)), 20, COLORS.text))
+	result_box.add_child(_label("出産で勢力増加  子ゴブリン +%d体（このキャラが産んだ子 累計%d体）" % [int(result.get("birthCount", 0)), int(result.get("childrenBornTotal", 0))], 20, COLORS.text))
+	result_box.add_child(_label("出産後の回復期間  %dターン（回復中は孕値は上がりません）" % int(result.get("recoveryTurns", 0)), 17, COLORS.muted))
 	result_box.add_child(_label("ゴブリン勢力  %d → %d  (+%d)" % [result.get("goblinBefore", 0), result.get("goblinAfter", 0), result.get("goblinDelta", 0)], 27, COLORS.accent))
 	result_box.add_child(_label("部隊最大HP +%d  /  基礎攻撃力 +%d" % [int(result.get("goblinDelta", 0)) * int(model.normal_unit().hpPerGoblin), int(result.get("goblinDelta", 0)) * int(model.normal_unit().attackPerGoblin)], 22, COLORS.cyan))
 	var next_goal: Dictionary = model.progression_objective()
@@ -1298,6 +1306,17 @@ func _show_stage(stage_id: String) -> void:
 	commands.add_child(_button("ターン終了", _do_sleep, not can_explore))
 
 
+func _play_story_events(requests: Array, on_complete: Callable) -> void:
+	if requests.is_empty():
+		if on_complete.is_valid(): on_complete.call()
+		return
+	var request: Dictionary = requests[0]
+	var event_id := String(request.get("eventId", ""))
+	model.complete_story_event(event_id)
+	var rest: Array = requests.slice(1)
+	_show_event(event_id, func(): _play_story_events(rest, on_complete))
+
+
 func _play_discovery_events(on_complete: Callable) -> void:
 	var pending: Array = model.pending_discovery_events()
 	if pending.is_empty():
@@ -1388,8 +1407,8 @@ func _show_ending() -> void:
 	screen_mode = "ending"
 	var box := _clear_content()
 	var all_hara_max := String(model.state.get("endingType", "standard")) == "all_hara_max"
-	box.add_child(_label("ENDING — ALL HARA MAX" if all_hara_max else "ENDING — STANDARD", 48, COLORS.accent))
-	var ending_message := "全員のHARA MAX到達履歴を揃え、城の攻略と国の征服を達成しました。" if all_hara_max else "城の攻略と国の征服を達成しました。"
+	box.add_child(_label("ENDING — ALL 孕値MAX" if all_hara_max else "ENDING — STANDARD", 48, COLORS.accent))
+	var ending_message := "全員の孕値MAX到達履歴を揃え、城の攻略と国の征服を達成しました。" if all_hara_max else "城の攻略と国の征服を達成しました。"
 	box.add_child(_label(ending_message, 22, COLORS.text))
 	box.add_child(_button("タイトルへ", _show_title, true))
 

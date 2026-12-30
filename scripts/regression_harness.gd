@@ -22,8 +22,11 @@ func _run_self_test() -> void:
 	if int(host.store.data.settings.get("campaign", {}).get("version", 0)) >= 4:
 		var checked: Dictionary = preload("res://scripts/campaign_v4_acceptance.gd").new().run(host.store.data)
 		for failure in checked.failures: push_error(failure)
-		print("MVP_SELF_TEST_PASS" if checked.ok else "MVP_SELF_TEST_FAIL")
-		get_tree().quit(0 if checked.ok else 1)
+		var adult_checked: Dictionary = preload("res://scripts/adult_core_cycle_test.gd").new().run(host.store.data)
+		for failure in adult_checked.failures: push_error(failure)
+		var all_ok: bool = checked.ok and adult_checked.ok
+		print("MVP_SELF_TEST_PASS" if all_ok else "MVP_SELF_TEST_FAIL")
+		get_tree().quit(0 if all_ok else 1)
 		return
 	_run_campaign_self_test()
 	return

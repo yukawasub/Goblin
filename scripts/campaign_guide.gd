@@ -209,18 +209,20 @@ func _exploration_route(event: Dictionary, depth: int) -> Dictionary:
 func _character_growth_step(character_id: String, ability_id: String) -> Dictionary:
 	var character: Dictionary = model.get_entity("characters", character_id)
 	var progress: Dictionary = model.state.characters[character_id]
+	if String(progress.get("pregnancyState", "none")) == "recovering":
+		return _step("%sの回復を待つ" % _name("characters", character_id), "出産後の回復期間中（あと%dターン）。回復が終わると再び孕値を蓄積できます。" % int(progress.get("recoveryTurnsRemaining", 0)), "end_turn", {"characterId": character_id})
 	var title := "%sのイベントを進める" % _name("characters", character_id)
 	if not progress.get("haraGenerationPending", {}).is_empty():
-		return _step("%sの次のイベントを待つ" % _name("characters", character_id), "ターン終了後のHARAイベントを完了すると部隊が増えます。", "end_turn", {"characterId": character_id})
+		return _step("%sの次のイベントを待つ" % _name("characters", character_id), "ターン終了後の出産イベントを完了すると、産出数だけゴブリンが増えます。", "end_turn", {"characterId": character_id})
 	var maximum := int(character.get("conditionStats", {}).get("hara", {}).get("max", 100))
 	var current := int(progress.get("conditionValues", {}).get("hara", 0))
 	var best: Dictionary = {}
 	for action in model.available_character_actions(character_id):
 		if int(action.get("conditionDeltas", {}).get("hara", 0)) > int(best.get("conditionDeltas", {}).get("hara", 0)):
 			best = action
-	var detail := "個別イベントの進行 %d / %d。完了後のイベントで「%s」を取得できます。" % [current, maximum, _name("abilities", ability_id)]
+	var detail := "孕値の進行 %d / %d。完了後のイベントで「%s」を取得できます。" % [current, maximum, _name("abilities", ability_id)]
 	if ability_id.is_empty():
-		detail = "HARA %d / %d。ターン終了後のイベントでゴブリン +%d体。" % [current, maximum, int(character.get("haraGeneration", {}).get("count", 1))]
+		detail = "孕値 %d / %d。100で妊娠し、ターン終了後の出産イベントでゴブリン +%d体。" % [current, maximum, int(character.get("haraGeneration", {}).get("count", 1))]
 	if not best.is_empty():
 		detail += "「%s」で進行 +%d。" % [best.get("displayName", "行動"), int(best.get("conditionDeltas", {}).get("hara", 0))]
 	return _step(title, detail, "room", {"characterId": character_id, "characterActionId": best.get("id", ""), "abilityId": ability_id})

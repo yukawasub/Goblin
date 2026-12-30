@@ -18,3 +18,16 @@ All depicted people are adults. Assets are general-audience, non-sexual, and non
 | `characters/town_adult.png` | Recruitable town merchant | Adult town merchant in emerald-and-ivory dress with ledger, full-body Japanese anime character art |
 
 The exact production prompts were issued through the built-in tool in this Codex task. No CLI/API fallback was used.
+
+## 2026-12-30 adult-core rewrite batch (sekamajo_anime_style)
+
+Style: clean digital cel anime per sekamajo_anime_style skill (thin dark-brown uniform lines, flat cel shading, big round eyes with near-flat iris and one large white highlight, pink cheek blush, white + theme color + gold outfits, ~6 heads, white background, 1024x1536). All depicted people are adults.
+
+| Final asset | Purpose | Prompt summary |
+|---|---|---|
+| `../units/goblin_warrior.png` | New fierce goblin design (replaces cute/weak look) | Muscular dark-green goblin, sharp fangs, scars, glowing amber eyes, bone shoulder guard and fang ornaments, iron dagger |
+| `characters/village_adult_frightened.png` | Mina standing/battle (sekamajo style) | Adult village woman, brown bob, cream blouse and brown apron dress, gold hair ornament |
+| `characters/village_adult_02.png` | Rita standing/battle (sekamajo style) | Adult woman, long deep-green braid, russet dress with white apron |
+| `characters/campaign/mage_apprentice.png` | Luluna standing/battle (sekamajo style) | Adult mage apprentice, brown short hair, white/blue/gold robe, blue gem staff |
+
+Remaining 10 characters and Mina damaged/cutin variants: see `docs/ART_REWRITE_PLAN.md`. WebP sources kept in `new_art/`.
