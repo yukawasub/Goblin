@@ -32,6 +32,7 @@ var current_stage_progress_view := 0
 var pending_battle_character_condition: Dictionary = {}
 var reader_preferences: Dictionary = {"auto": false, "fontSize": 22}
 var event_history: Array = []
+var gallery_filter := ""
 var screen_mode := "title"
 var battle_busy := false
 
@@ -286,7 +287,7 @@ func _show_event_gallery() -> void:
 	screen_mode = "gallery"
 	model.load_gallery_unlocks()
 	var box := _clear_content()
-	message_label.text = "一度見たキャラクターイベントを回想できます"
+	message_label.text = "一度見たイベントを回想できます"
 	var header := HBoxContainer.new()
 	header.add_theme_constant_override("separation", 18)
 	box.add_child(header)
@@ -294,26 +295,36 @@ func _show_event_gallery() -> void:
 	heading_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(heading_box)
 	heading_box.add_child(_label("イベントCG回想", 34, COLORS.accent))
-	var note := _label("キャラクターに紐付くイベントだけが対象です。回想ではゲーム進行・状態値・ターンを変更しません。", 15, COLORS.muted)
+	var note := _label("一度見たイベントは全て回想できます。未発生のイベントは伏せて表示されます。回想ではゲーム進行・状態値・ターンを変更しません。", 15, COLORS.muted)
 	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	heading_box.add_child(note)
-	var entries := model.unlocked_character_event_gallery_entries()
-	var total := model.character_event_gallery_candidates().size()
-	var count_label := _label("UNLOCKED  %d / %d" % [entries.size(), total], 18, COLORS.cyan)
+	var all_entries := model.gallery_entries("")
+	var seen_count := 0
+	for entry in all_entries:
+		if bool(entry.get("seen", false)):
+			seen_count += 1
+	var count_label := _label("回想可能  %d / %d" % [seen_count, all_entries.size()], 18, COLORS.cyan)
 	count_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	header.add_child(count_label)
 	var separator := HSeparator.new()
 	separator.add_theme_color_override("separator", COLORS.line)
 	box.add_child(separator)
+	var filters := HBoxContainer.new()
+	filters.add_theme_constant_override("separation", 8)
+	box.add_child(filters)
+	filters.add_child(_gallery_filter_button("全て", ""))
+	filters.add_child(_gallery_filter_button("物語", "story"))
+	for character in store.data.get("characters", []):
+		filters.add_child(_gallery_filter_button(String(character.get("displayName", "")), String(character.get("id", ""))))
+	var entries := model.gallery_entries(gallery_filter)
 	if entries.is_empty():
 		var empty_panel := PanelContainer.new()
 		empty_panel.custom_minimum_size.y = 300
 		empty_panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 10, COLORS.line))
 		box.add_child(empty_panel)
-		var empty_label := _label("まだ回想できるイベントCGはありません。\nゲーム中にキャラクターイベントを見ると、自動で解放されます。", 20, COLORS.muted)
+		var empty_label := _label("この分類のイベントはまだありません。", 20, COLORS.muted)
 		empty_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		empty_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		empty_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		empty_panel.add_child(empty_label)
 	else:
 		var grid := GridContainer.new()
@@ -321,9 +332,47 @@ func _show_event_gallery() -> void:
 		grid.add_theme_constant_override("h_separation", 14)
 		grid.add_theme_constant_override("v_separation", 14)
 		box.add_child(grid)
-		for event_definition in entries:
-			grid.add_child(_event_gallery_card(event_definition))
+		for entry in entries:
+			grid.add_child(_event_gallery_entry_card(entry))
 	_dock_continue("タイトルへ戻る", _show_title)
+
+
+func _gallery_filter_button(label_text: String, filter_value: String) -> Button:
+	var action := func():
+		gallery_filter = filter_value
+		_show_event_gallery()
+	return _button(label_text, action, gallery_filter == filter_value)
+
+
+func _event_gallery_entry_card(entry: Dictionary) -> PanelContainer:
+	var event_data: Dictionary = entry.get("event", {})
+	if bool(entry.get("seen", false)):
+		return _event_gallery_card(event_data)
+	var panel := PanelContainer.new()
+	panel.custom_minimum_size = Vector2(285, 420)
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.add_theme_stylebox_override("panel", _style(Color("0c0f0acc"), 10, COLORS.line))
+	var margin := MarginContainer.new()
+	_set_margins(margin, 12, 12)
+	panel.add_child(margin)
+	var card := VBoxContainer.new()
+	card.add_theme_constant_override("separation", 9)
+	margin.add_child(card)
+	var placeholder := _label("？？？", 64, COLORS.muted)
+	placeholder.custom_minimum_size.y = 280
+	placeholder.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	placeholder.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	card.add_child(placeholder)
+	var character := model.get_entity("characters", String(event_data.get("characterId", "")))
+	card.add_child(_label(String(character.get("displayName", "物語")), 14, COLORS.muted))
+	var event_name := _label("未発生のイベント", 18, COLORS.muted)
+	event_name.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	event_name.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	card.add_child(event_name)
+	var locked := _button("未解放", Callable(), false)
+	locked.disabled = true
+	card.add_child(locked)
+	return panel
 
 
 func _event_gallery_card(event_data: Dictionary) -> PanelContainer:
@@ -377,6 +426,7 @@ func _show_event(event_id: String, on_complete: Callable = Callable(), replay :=
 		if on_complete.is_valid(): on_complete.call()
 		return
 	if not replay:
+		model.record_event_seen(event_id)
 		model.unlock_character_event_gallery(event_id)
 	_show_event_node(event_data, 0, on_complete, replay)
 

@@ -25,6 +25,8 @@ func reset(game_data: Dictionary) -> void:
 		"unitCounts": {"goblin_normal": int(settings.get("initialGoblins", 10))},
 		"flags": {},
 		"completedEvents": [],
+		"seenEventIds": [],
+		"endingsUnlocked": [],
 		"unlockedCharacterEventIds": [],
 		"haraMaxReachedCharacterIds": [],
 		"pendingStoryEvents": [],
@@ -324,6 +326,10 @@ func available_character_actions(character_id: String) -> Array:
 		variant = "zeMax"
 	elif int(values.get("kai", 0)) >= int(stats.get("kai", {}).get("max", 100)):
 		variant = "kaiMax"
+	elif int(values.get("ze", 0)) >= 50:
+		variant = "zeMid"
+	elif int(values.get("kai", 0)) >= 50:
+		variant = "kaiMid"
 	var resolved: Array = []
 	for action in get_entity("characters", character_id).get("characterActions", []):
 		var variant_data: Dictionary = action.get(variant, action.get("default", {}))
@@ -631,11 +637,14 @@ func explore_stage(stage_id: String, command: String) -> Dictionary:
 		runtime.state = "cleared"
 		state.stages[stage_id] = runtime
 		_refresh_stage_unlocks()
-		var ending_result := resolve_stage_ending(stage_id) if command != "backtrack" else {}
+		var ending_result := check_ending_conditions() if command != "backtrack" else {}
+		if ending_result.is_empty() and command != "backtrack":
+			ending_result = resolve_stage_ending(stage_id)
 		if not ending_result.is_empty():
-			state.ending = true
+			if not bool(state.get("ending", false)):
+				apply_ending(String(ending_result.get("type", "conquest")), String(ending_result.get("eventId", "")))
 			ending_event_id = String(ending_result.get("eventId", ""))
-			ending_type = String(ending_result.get("type", "standard"))
+			ending_type = String(ending_result.get("type", "conquest"))
 			state["endingEventId"] = ending_event_id
 			state["endingType"] = ending_type
 		cleared = true
@@ -702,16 +711,123 @@ func hara_max_ending_progress() -> Dictionary:
 	}
 
 
+func ending_settings() -> Dictionary:
+	return content.get("settings", {}).get("endings", {})
+
+
+func total_birth_capacity() -> int:
+	var total := 0
+	for character_id in hara_max_ending_target_character_ids():
+		var generation: Dictionary = get_entity("characters", character_id).get("haraGeneration", {})
+		total += maxi(1, int(generation.get("count", 1)))
+	return total
+
+
+func domination_requirements_met() -> bool:
+	var targets := hara_max_ending_target_character_ids()
+	if targets.is_empty() or state.get("characters", {}).size() < targets.size():
+		return false
+	for character_id in targets:
+		if not state.characters.has(character_id):
+			return false
+		if int(state.characters[character_id].get("totalBirths", 0)) < 1:
+			return false
+	var ratio := float(ending_settings().get("dominationTotalChildrenRatio", 0.5))
+	var needed := int(ceil(float(total_birth_capacity()) * ratio))
+	return int(state.get("totalChildrenBorn", 0)) >= needed
+
+
+func prosperity_requirements_met() -> bool:
+	var threshold := int(ending_settings().get("prosperityGoblinCount", 45))
+	return threshold > 0 and int(state.get("goblinCount", 0)) >= threshold
+
+
+func apply_ending(ending_type: String, event_id: String) -> Dictionary:
+	if bool(state.get("ending", false)):
+		return {}
+	state["ending"] = true
+	state["endingType"] = ending_type
+	state["endingEventId"] = event_id
+	if not state.has("endingsUnlocked") or not state.endingsUnlocked is Array:
+		state["endingsUnlocked"] = []
+	if ending_type not in state.endingsUnlocked:
+		state.endingsUnlocked.append(ending_type)
+	record_event_seen(event_id)
+	save_gallery_unlocks()
+	_log("Ending reached: %s (%s)" % [ending_type, event_id])
+	return {"eventId": event_id, "type": ending_type}
+
+
+func check_ending_conditions() -> Dictionary:
+	if bool(state.get("ending", false)):
+		return {}
+	if bool(state.get("gameOver", false)):
+		return apply_ending("defeat", "event_ending_defeat")
+	if domination_requirements_met():
+		return apply_ending("domination", "event_ending_domination")
+	if prosperity_requirements_met():
+		return apply_ending("prosperity", "event_ending_prosperity")
+	var turn_limit := int(ending_settings().get("turnLimit", 0))
+	if turn_limit > 0 and int(state.get("turn", 1)) > turn_limit:
+		state["gameOver"] = true
+		return apply_ending("defeat", "event_ending_defeat")
+	return {}
+
+
+func record_event_seen(event_id: String) -> bool:
+	if event_id.is_empty() or get_entity("events", event_id).is_empty():
+		return false
+	if not state.has("seenEventIds") or not state.seenEventIds is Array:
+		state["seenEventIds"] = []
+	var changed := false
+	if event_id not in state.seenEventIds:
+		state.seenEventIds.append(event_id)
+		changed = true
+	if is_character_event_gallery_candidate(event_id):
+		if not state.has("unlockedCharacterEventIds") or not state.unlockedCharacterEventIds is Array:
+			state["unlockedCharacterEventIds"] = []
+		if event_id not in state.unlockedCharacterEventIds:
+			state.unlockedCharacterEventIds.append(event_id)
+			changed = true
+	if changed:
+		save_gallery_unlocks()
+	return changed
+
+
+func gallery_entries(character_filter := "") -> Array:
+	var entries: Array = []
+	for event_definition in content.get("events", []):
+		var event_id := String(event_definition.get("id", ""))
+		var character_id := String(event_definition.get("characterId", ""))
+		if not character_filter.is_empty():
+			if character_filter == "story":
+				if not character_id.is_empty():
+					continue
+			elif character_id != character_filter:
+				continue
+		entries.append({
+			"event": event_definition,
+			"eventId": event_id,
+			"characterId": character_id,
+			"seen": event_id in state.get("seenEventIds", []),
+		})
+	entries.sort_custom(func(a: Dictionary, b: Dictionary):
+		var a_key := "%s/%s" % [String(a.get("characterId", "")), String(a.event.get("displayName", a.get("eventId", "")))]
+		var b_key := "%s/%s" % [String(b.get("characterId", "")), String(b.event.get("displayName", b.get("eventId", "")))]
+		return a_key < b_key
+	)
+	return entries
+
+
 func resolve_stage_ending(stage_id: String) -> Dictionary:
 	var stage := get_entity("stages", stage_id)
 	if stage.is_empty():
 		return {}
 	var standard_event_id := String(stage.get("endingEventId", ""))
-	var all_hara_event_id := String(stage.get("allHaraMaxEndingEventId", ""))
-	if all_hara_max_ending_requirements_met() and not all_hara_event_id.is_empty():
-		return {"eventId": all_hara_event_id, "type": "all_hara_max"}
+	if domination_requirements_met():
+		return {"eventId": "event_ending_domination", "type": "domination"}
 	if not standard_event_id.is_empty():
-		return {"eventId": standard_event_id, "type": "standard"}
+		return {"eventId": standard_event_id, "type": "conquest"}
 	return {}
 
 
@@ -727,6 +843,8 @@ func _record_hara_max_reached(character_id: String) -> void:
 	if character_id not in state.haraMaxReachedCharacterIds:
 		state.haraMaxReachedCharacterIds.append(character_id)
 		_log("Haru MAX (pregnancy) reached for ending: %s" % character_id)
+		if all_hara_max_ending_requirements_met():
+			_queue_story_event("event_ending_all_hara_max", character_id)
 
 
 func _next_exploration_event(stage_id: String) -> Dictionary:
@@ -746,10 +864,10 @@ func _resolve_capture_ending(character_id: String) -> void:
 	if character_id != String(content.get("settings", {}).get("clearCharacterId", "")):
 		return
 	var settings: Dictionary = content.get("settings", {})
-	var all_hara := all_hara_max_ending_requirements_met()
-	state.ending = true
-	state.endingType = "all_hara_max" if all_hara else "standard"
-	state.endingEventId = String(settings.get("allHaraMaxEndingEventId", "")) if all_hara else String(settings.get("endingEventId", ""))
+	if domination_requirements_met():
+		apply_ending("domination", "event_ending_domination")
+	else:
+		apply_ending("conquest", String(settings.get("endingEventId", "event_ending")))
 	_log("Campaign cleared by character capture: %s" % character_id)
 
 
@@ -855,14 +973,22 @@ func unlock_character_event_gallery(event_id: String, path: String = DEFAULT_GAL
 
 func save_gallery_unlocks(path: String = DEFAULT_GALLERY_PATH) -> bool:
 	var filtered_ids: Array = []
+	for event_id in state.get("seenEventIds", []):
+		var normalized_id := String(event_id)
+		if not get_entity("events", normalized_id).is_empty() and normalized_id not in filtered_ids:
+			filtered_ids.append(normalized_id)
 	for event_id in state.get("unlockedCharacterEventIds", []):
 		var normalized_id := String(event_id)
 		if is_character_event_gallery_candidate(normalized_id) and normalized_id not in filtered_ids:
 			filtered_ids.append(normalized_id)
+	var endings: Array = []
+	for ending_type in state.get("endingsUnlocked", []):
+		if String(ending_type) not in endings:
+			endings.append(String(ending_type))
 	var file := FileAccess.open(path, FileAccess.WRITE)
 	if file == null:
 		return false
-	file.store_string(JSON.stringify({"version": 1, "eventIds": filtered_ids}, "  "))
+	file.store_string(JSON.stringify({"version": 2, "eventIds": filtered_ids, "endings": endings}, "  "))
 	return true
 
 
@@ -877,10 +1003,19 @@ func load_gallery_unlocks(path: String = DEFAULT_GALLERY_PATH) -> bool:
 	var parsed = JSON.parse_string(file.get_as_text())
 	if not parsed is Dictionary or not parsed.get("eventIds", []) is Array:
 		return false
+	if not state.has("seenEventIds") or not state.seenEventIds is Array:
+		state["seenEventIds"] = []
+	if not state.has("endingsUnlocked") or not state.endingsUnlocked is Array:
+		state["endingsUnlocked"] = []
 	for event_id in parsed.get("eventIds", []):
 		var normalized_id := String(event_id)
+		if not get_entity("events", normalized_id).is_empty() and normalized_id not in state.seenEventIds:
+			state.seenEventIds.append(normalized_id)
 		if is_character_event_gallery_candidate(normalized_id) and normalized_id not in state.unlockedCharacterEventIds:
 			state.unlockedCharacterEventIds.append(normalized_id)
+	for ending_type in parsed.get("endings", []):
+		if String(ending_type) not in state.endingsUnlocked:
+			state.endingsUnlocked.append(String(ending_type))
 	return true
 
 
@@ -931,6 +1066,7 @@ func _end_turn(food_cost: int, action_id := "system", turn_snapshot: Dictionary 
 	if int(state.food) == 0:
 		state.gameOver = true
 	state.turn = int(state.turn) + 1
+	check_ending_conditions()
 	_refresh_stage_unlocks()
 	var added_character_ids: Array[String] = []
 	for character_id in state.characters.keys():
@@ -953,6 +1089,9 @@ func _end_turn(food_cost: int, action_id := "system", turn_snapshot: Dictionary 
 		"informationGainedIds": state.get("turnContext", {}).get("informationGainedIds", []).duplicate(),
 		"characterCondition": state.get("turnContext", {}).get("characterCondition", {}).duplicate(true),
 		"gameOver": bool(state.gameOver),
+		"ending": bool(state.get("ending", false)),
+		"endingType": String(state.get("endingType", "")),
+		"endingEventId": String(state.get("endingEventId", "")),
 	}
 
 
@@ -1027,6 +1166,7 @@ func complete_hara_max_event(character_id: String, event_id: String) -> Dictiona
 	state.characters[character_id] = progress
 	_queue_story_event("postbirth_%s" % character_id, character_id)
 	_refresh_stage_unlocks()
+	check_ending_conditions()
 	var unit := get_entity("goblinUnits", unit_id)
 	var is_special := not granted.is_empty() or String(unit.get("unitType", "normal")) != "normal"
 	_log("Birth event completed: %s -> %s x%d" % [character_id, unit_id, count])
@@ -1194,6 +1334,19 @@ func _normalize_loaded_character_state() -> void:
 		state["unlockedCharacterEventIds"] = valid_gallery_ids
 	if not state.has("haraMaxReachedCharacterIds") or not state.haraMaxReachedCharacterIds is Array:
 		state["haraMaxReachedCharacterIds"] = []
+	if not state.has("seenEventIds") or not state.seenEventIds is Array:
+		state["seenEventIds"] = []
+	else:
+		var valid_seen: Array = []
+		for seen_id in state.seenEventIds:
+			if not get_entity("events", String(seen_id)).is_empty() and String(seen_id) not in valid_seen:
+				valid_seen.append(String(seen_id))
+		for legacy_id in state.get("completedEvents", []):
+			if not get_entity("events", String(legacy_id)).is_empty() and String(legacy_id) not in valid_seen:
+				valid_seen.append(String(legacy_id))
+		state["seenEventIds"] = valid_seen
+	if not state.has("endingsUnlocked") or not state.endingsUnlocked is Array:
+		state["endingsUnlocked"] = []
 	if not state.has("endingEventId"):
 		state["endingEventId"] = ""
 	if not state.has("endingType"):
