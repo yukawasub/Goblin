@@ -115,7 +115,7 @@ func reach_hara_max_normally(character_id: String) -> bool:
 	while int(model.state.characters[character_id].conditionValues.hara) < 100:
 		if not model.can_take_action("character_event"):
 			model.end_current_turn()
-		var completed = model.complete_character_action(character_id, "action_c")
+		var completed = model.complete_character_action(character_id, "action_b")
 		if not require(completed.ok, "%sの行動Cを通常実行" % character_id): return false
 	model.end_current_turn()
 	model.end_current_turn()

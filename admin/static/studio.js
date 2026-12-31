@@ -108,7 +108,7 @@ export function createStudio(ctx) {
       snapshot(); const copy=deepClone(scene);copy.eventId=uniqueId(`${scene.eventId}_copy`,state.data.events.concat(character.eventScenes.map(s=>({id:s.eventId}))));copy.id=`scene_${copy.eventId}`;copy.displayName=`${scene.displayName} コピー`;character.eventScenes.splice(ui.scene+1,0,copy);ui.scene++;ui.line=0;changed("シーンを複製しました。台詞・CGを編集してください");renderAll();
     };
     byId("studioRemoveScene").onclick = ()=>{
-      const linked=(character.characterActions||[]).some(action=>["default","zeMax","kaiMax"].some(key=>action[key]?.eventId===scene.eventId)) || character.haraGeneration?.maxEventId===scene.eventId;
+      const linked=(character.characterActions||[]).some(action=>["default","zeMid","zeMax"].some(key=>action[key]?.eventId===scene.eventId)) || character.haraGeneration?.maxEventId===scene.eventId;
       if (linked) { byId("saveMessage").textContent="行動・生成で使用中のシーンです。先に該当するイベントの参照を変更してください。";return; }
       const refs=findExternalReferences(scene.eventId,character);
       if(refs.length){state.errors=refs.map(path=>({path,message:`${scene.eventId} が使用されています。先に参照元を変更してください`}));ctx.renderValidation();return;}

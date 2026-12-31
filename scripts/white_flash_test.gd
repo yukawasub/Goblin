@@ -1,6 +1,6 @@
 extends SceneTree
 ## White-flash演出の検証:
-##  - データ側: whiteFlash フラグが想定件数 (部屋195 + 捕獲13 = 208) 立っている
+##  - データ側: whiteFlash フラグが想定件数 (部屋78 + 捕獲13 = 91) 立っている
 ##  - 再生側: フラグ付きノードで EventReader に WhiteFlash が生成され
 ##    flash_triggered が立つ / フラグなしノードでは生成されない
 ## Run: xvfb-run -a godot --path . -s scripts/white_flash_test.gd
@@ -36,7 +36,7 @@ func _run() -> void:
 					flagged_event = event_data
 		if plain_event.is_empty() and String(event_data.get("id", "")).begins_with("haru_"):
 			plain_event = event_data
-	check(flagged == 208, "whiteFlash flags == 208 (got %d)" % flagged)
+	check(flagged == 91, "whiteFlash flags == 91 (got %d)" % flagged)
 	# Flagged node: reader must create the flash overlay.
 	var host := Control.new()
 	host.set_anchors_preset(Control.PRESET_FULL_RECT)

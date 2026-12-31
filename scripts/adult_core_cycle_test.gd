@@ -19,11 +19,11 @@ func run(data: Dictionary) -> Dictionary:
 	for request in model.pending_story_events(): story_ids.append(String(request.eventId))
 	check("capture_village_girl_01" in story_ids, "capture story event queued")
 	check(model.complete_story_event("capture_village_girl_01"), "capture story event completable")
-	# 2. raise haru with normal actions (action_c = +35)
+	# 2. raise haru with normal actions (action_b 全力種付け = +35)
 	var guard := 0
 	while int(model.state.characters.village_girl_01.conditionValues.hara) < 100 and guard < 10:
 		guard += 1
-		var result: Dictionary = model.complete_character_action("village_girl_01", "action_c")
+		var result: Dictionary = model.complete_character_action("village_girl_01", "action_b")
 		if not result.get("ok", false): break
 		model.end_current_turn()
 	check(int(model.state.characters.village_girl_01.conditionValues.hara) >= 100, "haru reached 100 via actions")
@@ -56,7 +56,7 @@ func run(data: Dictionary) -> Dictionary:
 		model.end_current_turn()
 	check(String(model.state.characters.village_girl_01.pregnancyState) == "none", "recovery finished after turns")
 	# 5. cycle again: haru rises again
-	var again: Dictionary = model.complete_character_action("village_girl_01", "action_c")
+	var again: Dictionary = model.complete_character_action("village_girl_01", "action_b")
 	check(again.get("ok", false), "action works after recovery")
 	check(int(model.state.characters.village_girl_01.conditionValues.hara) > 0, "haru accumulates again in second cycle")
 	print("ADULT_CORE_CYCLE_%s checks=%d failures=%s" % ["PASS" if failures.is_empty() else "FAIL", checks, failures])

@@ -48,7 +48,7 @@ func run(data: Dictionary) -> Dictionary:
 	model.end_current_turn()
 	check(model.explore_stage("stage_thriving_town","search").get("encounterBattleId","")=="battle_mage_apprentice","Defeated encounter can be retried")
 	model.end_current_turn()
-	for index in range(3):check(model.complete_character_action("village_girl_01","action_c").ok,"Recovery growth action")
+	for index in range(3):check(model.complete_character_action("village_girl_01","action_b").ok,"Recovery growth action")
 	check(model.state.goblinCount==1,"HARA MAX alone does not generate units")
 	model.end_current_turn()
 	check(not model.pending_hara_max_events().is_empty(),"End turn makes growth event ready")

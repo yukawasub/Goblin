@@ -121,10 +121,9 @@
     },
     "characterConditionStats": {
       "type": "object",
-      "required": ["ze", "kai", "hara"],
+      "required": ["ze", "hara"],
       "properties": {
         "ze": { "$ref": "#/$defs/conditionStat" },
-        "kai": { "$ref": "#/$defs/conditionStat" },
         "hara": { "$ref": "#/$defs/conditionStat" }
       }
     },
@@ -143,7 +142,7 @@
       "properties": {
         "type": { "enum": ["character_value", "character_state"] },
         "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
-        "stat": { "enum": ["ze", "kai", "hara"] },
+        "stat": { "enum": ["ze", "hara"] },
         "operator": { "enum": ["lt", "lte", "eq", "gte", "gt"] },
         "value": {}
       }

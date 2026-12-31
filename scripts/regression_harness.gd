@@ -110,21 +110,20 @@ func _run_self_test() -> void:
 	var first_interaction = host.model.special_interaction("village_character")
 	var second_interaction = host.model.special_interaction("village_character")
 	_check(first_interaction.ok and second_interaction.ok, "Special Interaction completes with configured costs")
-	_check(int(host.model.state.characters.village_character.conditionValues.ze) == 60, "Character action applies Config-defined ZE/KAI/HARA deltas (絶望値/快楽値/孕値)")
+	_check(int(host.model.state.characters.village_character.conditionValues.ze) == 60, "Character action applies Config-defined ZE/HARA deltas (絶望値/孕値)")
 	_check(host.model.state.characters.village_character.interactionCount == 2, "Interaction Count increments only on success")
 	var village_action_ids: Array = []
 	for room_action in host.model.get_entity("characters", "village_character").get("characterActions", []):
-		for room_variant in ["default", "zeMax", "kaiMax"]:
+		for room_variant in ["default", "zeMid", "zeMax"]:
 			village_action_ids.append(String(room_action.get(room_variant, {}).get("eventId", "")))
-	_check(village_action_ids.size() == 9 and village_action_ids.all(func(event_id): return event_id.begins_with("room_village_character_")), "Room A/B/C events are owned by each character")
+	_check(village_action_ids.size() == 6 and village_action_ids.all(func(event_id): return event_id.begins_with("room_village_character_")), "Room A/B events are owned by each character")
 	var debug_model = GAME_MODEL_SCRIPT.new()
 	debug_model.reset(host.store.data)
 	_check(debug_model.capture_character("village_character", "debug"), "Debug test character is assigned to a Character Room")
 	var debug_turn = int(debug_model.state.turn)
 	var debug_food = int(debug_model.state.food)
-	var debug_kai = debug_model.debug_maximize_character_stat("village_character", "kai")
-	_check(debug_kai.ok and int(debug_model.state.characters.village_character.conditionValues.kai) == 100 and String(debug_model.available_character_actions("village_character")[0].variant) == "kaiMax", "Debug button maximizes KAI (快楽値) and selects the KAI event branch")
-	debug_model.debug_reset_character_stats("village_character")
+	var debug_removed = debug_model.debug_maximize_character_stat("village_character", "kai")
+	_check(not debug_removed.ok, "Debug maximize rejects the removed third stat")
 	var debug_ze = debug_model.debug_maximize_character_stat("village_character", "ze")
 	_check(debug_ze.ok and int(debug_model.state.characters.village_character.conditionValues.ze) == 100 and String(debug_model.available_character_actions("village_character")[0].variant) == "zeMax", "Debug button maximizes ZE (絶望値) and selects the ZE event branch")
 	debug_model.debug_reset_character_stats("village_character")
@@ -137,9 +136,7 @@ func _run_self_test() -> void:
 	_check(int(debug_model.state.turn) == debug_turn and int(debug_model.state.food) == debug_food, "Debug state buttons consume neither a turn nor food")
 	host.model.state.characters.village_character.conditionValues.ze = 100
 	host.model.state.characters.village_character.conditionStates.ze = "ze_max"
-	host.model.state.characters.village_character.conditionValues.kai = 100
-	host.model.state.characters.village_character.conditionStates.kai = "kai_max"
-	_check(String(host.model.available_character_actions("village_character")[0].variant) == "zeMax", "ZE (絶望値) maximum branch takes priority over KAI (快楽値) maximum")
+	_check(String(host.model.available_character_actions("village_character")[0].variant) == "zeMax", "ZE (絶望値) maximum branch is selected at ZE 100")
 	host.model.state.characters.village_character.conditionValues.hara = 100
 	host.model.state.characters.village_character.conditionStates.hara = "hara_max"
 	host.model.state.characters.village_character.haraGenerationPending = {"readyTurn": int(host.model.state.turn) + 1}
@@ -455,12 +452,12 @@ func _run_visual_full_progression_ui_walkthrough() -> bool:
 	var village_name = String(host.model.get_entity("characters", "village_girl_01").get("displayName", "村娘1"))
 	if not await _visual_press_button_by_prefix(village_name, "実画面 7/9 — %sを選択" % village_name, 0.6):
 		return false
-	var action_c_name = "行動C"
+	var action_b_name = "全力種付け"
 	for action in host.model.available_character_actions("village_girl_01"):
-		if String(action.get("id", "")) == "action_c":
-			action_c_name = String(action.get("displayName", action_c_name))
+		if String(action.get("id", "")) == "action_b":
+			action_b_name = String(action.get("displayName", action_b_name))
 			break
-	if not await _visual_press_button_by_prefix(action_c_name, "実画面 7/9 — %sを実行" % action_c_name, 0.7):
+	if not await _visual_press_button_by_prefix(action_b_name, "実画面 7/9 — %sを実行" % action_b_name, 0.7):
 		return false
 	if not await _visual_advance_events_until(host._menu_label("rooms", "キャラクター一覧"), "実画面 7/9 — キャラクター固有イベントを確認"):
 		return false
@@ -817,6 +814,15 @@ func _run_ui_input_test() -> void:
 		get_tree().quit(1)
 		return
 	gallery_back_button.pressed.emit()
+	await get_tree().process_frame
+	# 「タイトルへ」は常にセーブ確認ダイアログを出す (2026-12-31 仕様)。
+	# ここでは「セーブせずタイトルへ」で抜ける。
+	var no_save_button = _find_button_by_text(host, "セーブせずタイトルへ")
+	if no_save_button == null:
+		push_error("UI_INPUT_TEST_FAIL: return-to-title did not ask about saving")
+		get_tree().quit(1)
+		return
+	no_save_button.pressed.emit()
 	await get_tree().process_frame
 	var start_button = _find_button_by_text(host, "ゲーム開始")
 	if start_button == null or start_button.disabled:

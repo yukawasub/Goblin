@@ -79,7 +79,7 @@ func run(data: Dictionary) -> Dictionary:
 			"dispatch":operation=model.dispatch_exploration()
 			"end_turn":operation=model.end_current_turn()
 			"room":
-				operation=model.complete_character_action(String(objective.get("characterId","village_girl_01")),String(objective.get("characterActionId","action_c")))
+				operation=model.complete_character_action(String(objective.get("characterId","village_girl_01")),String(objective.get("characterActionId","action_b")))
 			"event":
 				var pending: Array = model.pending_hara_max_events()
 				if pending.is_empty():failures.append("Missing pending growth event");break

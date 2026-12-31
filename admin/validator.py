@@ -57,7 +57,7 @@ def validate_structure(data: Any) -> list[dict[str, str]]:
     for key in ("meta", "settings", *ENTITY_KEYS):
         if key not in data:
             errors.append(error(f"$.{key}", "必須項目がありません"))
-    objects = {"meta", "settings", "presentation", "menuLabels", "stats", "conditionStats", "encounter", "haraGeneration", "conditionDeltas", "effects", "default", "zeMax", "kaiMax", "foodCosts", "exploreReward"}
+    objects = {"meta", "settings", "presentation", "menuLabels", "stats", "conditionStats", "encounter", "haraGeneration", "conditionDeltas", "effects", "default", "zeMid", "zeMax", "foodCosts", "exploreReward"}
     lists = {"nodes", "lines", "eventScenes", "characterActions", "actions", "choices", "advanceLocks"}
     string_lists = {"abilityIds", "eventIds", "progressImageIds", "grantedAbilityIds", "traits", "tags"}
 
@@ -86,8 +86,8 @@ def validate_structure(data: Any) -> list[dict[str, str]]:
             elif isinstance(child, list):
                 for index, item in enumerate(child):
                     visit(item, f"{child_path}[{index}]")
-        if "characterActions" in value and isinstance(value["characterActions"], list) and len(value["characterActions"]) != 3:
-            errors.append(error(f"{path}.characterActions", "行動A/B/Cの3件を設定してください"))
+        if "characterActions" in value and isinstance(value["characterActions"], list) and len(value["characterActions"]) != 2:
+            errors.append(error(f"{path}.characterActions", "行動は2件（じっくり行為／全力種付け）を設定してください"))
 
     visit(data, "$")
     scene_owners = {}
@@ -193,8 +193,8 @@ def _condition_errors(
             errors.append(error(f"{path}.id", "情報IDが必要です"))
     elif condition_type == "character_value":
         _check_ref(errors, f"{path}.id", ref_id, maps["characters"], "キャラクター", optional=False)
-        if condition.get("stat") not in {"ze", "kai", "hara"}:
-            errors.append(error(f"{path}.stat", "状態値はze / kai / haraから選択してください"))
+        if condition.get("stat") not in {"ze", "hara"}:
+            errors.append(error(f"{path}.stat", "状態値はze / haraから選択してください"))
         if condition.get("operator", "gte") not in {"lt", "lte", "eq", "gte", "gt"}:
             errors.append(error(f"{path}.operator", "未対応の比較方法です"))
         _check_number(errors, f"{path}.value", condition.get("value"), minimum=0)
@@ -362,7 +362,7 @@ def validate_data(data: Any, project_root: Path) -> list[dict[str, str]]:
             errors.append(error(f"{base}.hasSpecialAbility", "能力IDがあるため特殊能力ありにしてください", character.get("id", "")))
         condition_stats = character.get("conditionStats", {})
         if condition_stats:
-            for key in ("ze", "kai", "hara"):
+            for key in ("ze", "hara"):
                 spec = condition_stats.get(key, {}) if isinstance(condition_stats, dict) else {}
                 if not isinstance(spec, dict):
                     errors.append(error(f"{base}.conditionStats.{key}", "状態値設定はオブジェクトで指定してください"))
@@ -373,15 +373,15 @@ def validate_data(data: Any, project_root: Path) -> list[dict[str, str]]:
                     errors.append(error(f"{base}.conditionStats.{key}.initial", "初期値は最大値以下にしてください", character.get("id", "")))
         actions = character.get("characterActions", [])
         if actions:
-            if not isinstance(actions, list) or len(actions) != 3:
-                errors.append(error(f"{base}.characterActions", "行動A/B/Cの3件を設定してください", character.get("id", "")))
+            if not isinstance(actions, list) or len(actions) != 2:
+                errors.append(error(f"{base}.characterActions", "行動は2件（じっくり行為／全力種付け）を設定してください", character.get("id", "")))
             else:
                 for action_index, action in enumerate(actions):
                     action_path = f"{base}.characterActions[{action_index}]"
-                    for variant in ("default", "zeMax", "kaiMax"):
+                    for variant in ("default", "zeMid", "zeMax"):
                         variant_data = action.get(variant, {}) if isinstance(action, dict) else {}
                         _check_ref(errors, f"{action_path}.{variant}.eventId", variant_data.get("eventId"), maps["events"], "イベント", optional=False)
-                        for key in ("ze", "kai", "hara"):
+                        for key in ("ze", "hara"):
                             _check_number(errors, f"{action_path}.{variant}.conditionDeltas.{key}", variant_data.get("conditionDeltas", {}).get(key))
         generation = character.get("haraGeneration", {})
         if generation:
@@ -405,7 +405,7 @@ def validate_data(data: Any, project_root: Path) -> list[dict[str, str]]:
             if not isinstance(deltas, dict):
                 errors.append(error(f"{base}.effects.conditionDeltas", "状態値の増減はオブジェクトで指定してください"))
             else:
-                for key in ("ze", "kai", "hara"):
+                for key in ("ze", "hara"):
                     _check_number(errors, f"{base}.effects.conditionDeltas.{key}", deltas.get(key, 0))
         nodes = event_item.get("nodes")
         if not isinstance(nodes, list) or not nodes:

@@ -333,7 +333,7 @@ func handle_rooms() -> void:
 		var objective: Dictionary = game.model.progression_objective()
 		var index := 2
 		if String(objective.get("action", "")) == "room":
-			index = int({"action_a": 0, "action_b": 1, "action_c": 2}.get(String(objective.get("characterActionId", "action_c")), 2))
+			index = int({"action_a": 0, "action_b": 1}.get(String(objective.get("characterActionId", "action_b")), 1))
 		index = mini(index, ze_buttons.size() - 1)
 		expect_event = "room"
 		press(ze_buttons[index])

@@ -121,7 +121,7 @@ func _test_guidance() -> void:
 	model.capture_character("mage_apprentice", "test")
 	var growth: Dictionary = model.progression_objective()
 	_check(growth.action == "room" and growth.characterId == "mage_apprentice" and "結界破り" in growth.detail, "Ability prerequisite resolves to the correct character event")
-	_check(growth.characterActionId == "action_c", "Guidance chooses the action with the greatest required progression")
+	_check(growth.characterActionId == "action_b", "Guidance chooses the action with the greatest required progression")
 	model.state.characters.mage_apprentice.haraGenerationPending = {"readyTurn": model.state.turn + 1}
 	_check(model.progression_objective().action == "end_turn", "Pending character growth points to waiting")
 	model.state.characters.mage_apprentice.haraGenerationPending.eventState = "ready"

@@ -63,7 +63,7 @@ func _run() -> void:
 				var actions:Array=game.model.available_character_actions(cid)
 				var selected:Dictionary={}
 				for action in actions:
-					if action.id==goal.get("characterActionId","action_c"):selected=action
+					if action.id==goal.get("characterActionId","action_b"):selected=action
 				if selected.is_empty():failure="No growth action in room";break
 				press(String(selected.displayName))
 			"stage":

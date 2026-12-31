@@ -68,7 +68,7 @@ func do_action(model, character_id: String, action_id: String) -> bool:
 	return false
 
 func birth_cycle(model, character_id: String) -> bool:
-	# Raise haru to 100 with action_c, give birth, wait out recovery. Returns success.
+	# Raise haru to 100 with action_b (全力種付け, +35), give birth, wait out recovery. Returns success.
 	var guard := 0
 	while guard < 80:
 		guard += 1
@@ -77,7 +77,7 @@ func birth_cycle(model, character_id: String) -> bool:
 			return false
 		if String(progress.get("pregnancyState", "none")) == "pregnant":
 			break
-		if not do_action(model, character_id, "action_c"):
+		if not do_action(model, character_id, "action_b"):
 			model.end_current_turn()
 	settle_births(model)
 	var after: Dictionary = model.state.characters.get(character_id, {})
@@ -178,57 +178,37 @@ func _raise_until_variant(model, character_id: String, lead: String, targets: Ar
 func _test_character_coverage(data: Dictionary) -> void:
 	for character in data.get("characters", []):
 		var character_id := String(character.get("id", ""))
-		# Run 1: default tier for all actions, then the ze-mid tier for all actions.
+		# Run 1: default tier for both actions (ze stays below 50).
 		var m1 = new_model(data)
 		m1.capture_character(character_id, "test")
 		drain_story(m1)
-		for action_id in ["action_a", "action_b", "action_c"]:
-			do_action(m1, character_id, action_id)
-		for action_id in ["action_a", "action_b", "action_c"]:
+		for action_id in ["action_a", "action_b"]:
 			do_action(m1, character_id, action_id)
 		settle_births(m1)
-		# Run 2: raise ze with action_a only (kai stays low), then all actions at ze-max.
+		# Run 2: ze-mid tier. Two action_a defaults raise ze to 60, then both
+		# actions fire their zemax (zeMid) variants.
 		var m2 = new_model(data)
 		m2.capture_character(character_id, "test")
 		drain_story(m2)
-		_raise_until_variant(m2, character_id, "action_a", ["zeMax"])
-		for action_id in ["action_a", "action_b", "action_c"]:
+		do_action(m2, character_id, "action_a")
+		do_action(m2, character_id, "action_a")
+		for action_id in ["action_a", "action_b"]:
 			do_action(m2, character_id, action_id)
 		settle_births(m2)
-		# Run 3: kai-mid tier. Two default b/c actions keep ze below 50 while kai passes 50;
-		# then c/b/a at kai-mid (order matters: a raises ze the most, so it goes last).
+		# Run 3: raise ze to max with action_a, then both actions at ze-max.
 		var m3 = new_model(data)
 		m3.capture_character(character_id, "test")
 		drain_story(m3)
-		do_action(m3, character_id, "action_b")
-		do_action(m3, character_id, "action_c")
-		do_action(m3, character_id, "action_b")
-		for action_id in ["action_c", "action_b", "action_a"]:
+		_raise_until_variant(m3, character_id, "action_a", ["zeMax"])
+		for action_id in ["action_a", "action_b"]:
 			do_action(m3, character_id, action_id)
 		settle_births(m3)
-		# Run 3b: action_a at kai-mid needs its own run (its own ze gain flips the tier for others).
-		var m3b = new_model(data)
-		m3b.capture_character(character_id, "test")
-		drain_story(m3b)
-		do_action(m3b, character_id, "action_b")
-		do_action(m3b, character_id, "action_c")
-		do_action(m3b, character_id, "action_b")
-		do_action(m3b, character_id, "action_a")
-		settle_births(m3b)
-		# Run 4: raise kai with action_b only (ze stays low), then all actions at kai-max.
-		var m4 = new_model(data)
-		m4.capture_character(character_id, "test")
-		drain_story(m4)
-		_raise_until_variant(m4, character_id, "action_b", ["kaiMax"])
-		for action_id in ["action_c", "action_b", "action_a"]:
-			do_action(m4, character_id, action_id)
-		settle_births(m4)
 		# story set for this character must have fired across the runs
 		for expected in ["capture_%s", "haru_%s_25", "haru_%s_50", "haru_%s_75", "pregnancy_%s", "hara_max_%s", "postbirth_%s"]:
 			var event_id: String = expected % character_id
 			check(fired.has(event_id), "coverage: story event fired " + event_id)
-		for action_id in ["action_a", "action_b", "action_c"]:
-			for suffix in ["default", "zemax", "kaimax", "ze_max", "kai_max"]:
+		for action_id in ["action_a", "action_b"]:
+			for suffix in ["default", "zemax", "ze_max"]:
 				var room_id := "room_%s_%s_%s" % [character_id, action_id, suffix]
 				check(fired.has(room_id), "coverage: room event fired " + room_id)
 
@@ -269,7 +249,7 @@ func _test_scenario_coverage(data: Dictionary) -> void:
 			var progress: Dictionary = mm.state.characters.get(character_id, {})
 			if String(progress.get("pregnancyState", "none")) == "pregnant":
 				break
-			var mm_result: Dictionary = mm.complete_character_action(character_id, "action_c")
+			var mm_result: Dictionary = mm.complete_character_action(character_id, "action_b")
 			if mm_result.get("ok", false):
 				note_event(String(mm_result.get("eventId", "")))
 	mm.capture_character("princess", "test")
@@ -279,7 +259,7 @@ func _test_scenario_coverage(data: Dictionary) -> void:
 		var progress2: Dictionary = mm.state.characters.get("princess", {})
 		if String(progress2.get("pregnancyState", "none")) == "pregnant":
 			break
-		mm.complete_character_action("princess", "action_c")
+		mm.complete_character_action("princess", "action_b")
 	drain_story(mm)
 	note_event("event_intro")  # shown by the title flow at game start
 	var uncovered: Array = []
@@ -367,7 +347,7 @@ func _test_fuzz(data: Dictionary) -> void:
 			1:
 				var owned: Array = model.state.characters.keys()
 				if not owned.is_empty():
-					do_action(model, String(owned[rng.randi_range(0, owned.size() - 1)]), ["action_a", "action_b", "action_c"][rng.randi_range(0, 2)])
+					do_action(model, String(owned[rng.randi_range(0, owned.size() - 1)]), ["action_a", "action_b"][rng.randi_range(0, 1)])
 			2:
 				model.dispatch_exploration()
 			3:

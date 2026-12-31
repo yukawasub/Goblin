@@ -102,9 +102,8 @@ def normalize_character_schema(data: dict[str, Any]) -> dict[str, Any]:
     events = {str(item.get("id", "")): item for item in data.get("events", [])}
     encounters = {str(item.get("characterId", "")): item for item in data.get("explorationEvents", []) if item.get("characterId")}
     default_actions = [
-        {"id": "action_a", "displayName": "行動A", "default": {"eventId": "event_action_a_default", "conditionDeltas": {"ze": 30, "kai": 10, "hara": 10}}, "zeMax": {"eventId": "event_action_a_ze_max", "conditionDeltas": {"ze": 0, "kai": 20, "hara": 10}}, "kaiMax": {"eventId": "event_action_a_kai_max", "conditionDeltas": {"ze": 20, "kai": 0, "hara": 10}}},
-        {"id": "action_b", "displayName": "行動B", "default": {"eventId": "event_action_b_default", "conditionDeltas": {"ze": 10, "kai": 30, "hara": 10}}, "zeMax": {"eventId": "event_action_b_ze_max", "conditionDeltas": {"ze": 0, "kai": 25, "hara": 12}}, "kaiMax": {"eventId": "event_action_b_kai_max", "conditionDeltas": {"ze": 25, "kai": 0, "hara": 12}}},
-        {"id": "action_c", "displayName": "行動C", "default": {"eventId": "event_action_c_default", "conditionDeltas": {"ze": 10, "kai": 10, "hara": 35}}, "zeMax": {"eventId": "event_action_c_ze_max", "conditionDeltas": {"ze": 0, "kai": 15, "hara": 40}}, "kaiMax": {"eventId": "event_action_c_kai_max", "conditionDeltas": {"ze": 15, "kai": 0, "hara": 40}}},
+        {"id": "action_a", "displayName": "じっくり行為", "default": {"eventId": "event_action_a_default", "conditionDeltas": {"ze": 30, "hara": 15}}, "zeMid": {"eventId": "event_action_a_zemax", "conditionDeltas": {"ze": 15, "hara": 15}}, "zeMax": {"eventId": "event_action_a_ze_max", "conditionDeltas": {"ze": 0, "hara": 15}}},
+        {"id": "action_b", "displayName": "全力種付け", "default": {"eventId": "event_action_b_default", "conditionDeltas": {"ze": 10, "hara": 35}}, "zeMid": {"eventId": "event_action_b_zemax", "conditionDeltas": {"ze": 5, "hara": 35}}, "zeMax": {"eventId": "event_action_b_ze_max", "conditionDeltas": {"ze": 0, "hara": 35}}},
     ]
     for character in data.get("characters", []):
         presentation = character.setdefault("presentation", {
@@ -138,14 +137,14 @@ def normalize_character_schema(data: dict[str, Any]) -> dict[str, Any]:
                 actions = json.loads(json.dumps(default_actions, ensure_ascii=False))
                 character["characterActions"] = actions
             for action_index, action in enumerate(actions):
-                action_id = ("action_a", "action_b", "action_c")[action_index]
+                action_id = str(action.get("id") or ("action_a", "action_b")[action_index])
                 action["id"] = action_id
-                action.setdefault("displayName", f"行動{'ABC'[action_index]}")
-                for variant, variant_label in (("default", "通常"), ("zeMax", "絶望値最大"), ("kaiMax", "快楽値最大")):
-                    variant_data = action.setdefault(variant, {"eventId": "", "conditionDeltas": {"ze": 0, "kai": 0, "hara": 0}})
-                    variant_data.setdefault("conditionDeltas", {"ze": 0, "kai": 0, "hara": 0})
+                action.setdefault("displayName", ("じっくり行為", "全力種付け")[action_index] if action_index < 2 else "行動")
+                for variant, variant_label in (("default", "通常"), ("zeMid", "絶望値・高"), ("zeMax", "絶望値最大")):
+                    variant_data = action.setdefault(variant, {"eventId": "", "conditionDeltas": {"ze": 0, "hara": 0}})
+                    variant_data.setdefault("conditionDeltas", {"ze": 0, "hara": 0})
                     previous_id = str(variant_data.get("eventId", ""))
-                    variant_slug = {"default": "default", "zeMax": "ze_max", "kaiMax": "kai_max"}[variant]
+                    variant_slug = {"default": "default", "zeMid": "zemax", "zeMax": "ze_max"}[variant]
                     owned_id = f"room_{character.get('id')}_{action_id}_{variant_slug}"
                     scene = next((item for item in character["eventScenes"] if item.get("eventId") == owned_id), None)
                     source_scene = next((item for item in character["eventScenes"] if item.get("eventId") == previous_id), None)
@@ -211,7 +210,7 @@ def classify_event(event: dict[str, Any]) -> tuple[str, str, str]:
         match = re.search(r"_(\d+)$", event_id)
         return "hara_stage", "孕値段階", f"孕値{match.group(1)}到達" if match else ""
     if event_id.startswith("room_"):
-        for suffix, label in (("_default", "通常"), ("_zemax", "絶望値段階"), ("_kaimax", "快楽値段階"), ("_ze_max", "絶望値最大"), ("_kai_max", "快楽値最大")):
+        for suffix, label in (("_default", "通常"), ("_zemax", "絶望値・高"), ("_ze_max", "絶望値最大")):
             if event_id.endswith(suffix):
                 return "room", "部屋・行動", label
         return "room", "部屋・行動", ""

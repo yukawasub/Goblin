@@ -24,11 +24,10 @@ const option = (value, label) => ({ value, label });
 const refs = (key) => () => (state.data?.[key] || []).map(item => option(item.id, `${item.displayName} — ${item.id}`));
 const assetRefs = (type) => () => (state.data?.assets || []).filter(item => !type || item.type === type).map(item => option(item.id, `${item.displayName} — ${item.id}`));
 const defaultCharacterActions = () => [
-  { id: "action_a", displayName: "行動A", default: { eventId: "event_action_a_default", conditionDeltas: { ze: 30, kai: 10, hara: 10 } }, zeMax: { eventId: "event_action_a_ze_max", conditionDeltas: { ze: 0, kai: 20, hara: 10 } }, kaiMax: { eventId: "event_action_a_kai_max", conditionDeltas: { ze: 20, kai: 0, hara: 10 } } },
-  { id: "action_b", displayName: "行動B", default: { eventId: "event_action_b_default", conditionDeltas: { ze: 10, kai: 30, hara: 10 } }, zeMax: { eventId: "event_action_b_ze_max", conditionDeltas: { ze: 0, kai: 25, hara: 12 } }, kaiMax: { eventId: "event_action_b_kai_max", conditionDeltas: { ze: 25, kai: 0, hara: 12 } } },
-  { id: "action_c", displayName: "行動C", default: { eventId: "event_action_c_default", conditionDeltas: { ze: 10, kai: 10, hara: 35 } }, zeMax: { eventId: "event_action_c_ze_max", conditionDeltas: { ze: 0, kai: 15, hara: 40 } }, kaiMax: { eventId: "event_action_c_kai_max", conditionDeltas: { ze: 15, kai: 0, hara: 40 } } },
+  { id: "action_a", displayName: "じっくり行為", default: { eventId: "event_action_a_default", conditionDeltas: { ze: 30, hara: 15 } }, zeMid: { eventId: "event_action_a_zemax", conditionDeltas: { ze: 15, hara: 15 } }, zeMax: { eventId: "event_action_a_ze_max", conditionDeltas: { ze: 0, hara: 15 } } },
+  { id: "action_b", displayName: "全力種付け", default: { eventId: "event_action_b_default", conditionDeltas: { ze: 10, hara: 35 } }, zeMid: { eventId: "event_action_b_zemax", conditionDeltas: { ze: 5, hara: 35 } }, zeMax: { eventId: "event_action_b_ze_max", conditionDeltas: { ze: 0, hara: 35 } } },
 ];
-const roomVariants = [["default", "通常"], ["zeMax", "ZE最大"], ["kaiMax", "KAI最大"]];
+const roomVariants = [["default", "通常"], ["zeMid", "絶望値・高"], ["zeMax", "絶望値最大"]];
 
 function linesFromEvent(event) {
   const lines = deepClone(event?.nodes || []);
@@ -39,14 +38,14 @@ function linesFromEvent(event) {
 
 function normalizeCharacterRoomActions(character, data, events) {
   if (character.characterType !== "recruitable_character") return;
-  if (!Array.isArray(character.characterActions) || character.characterActions.length !== 3) character.characterActions = defaultCharacterActions();
+  if (!Array.isArray(character.characterActions) || character.characterActions.length !== 2) character.characterActions = defaultCharacterActions();
   character.eventScenes ||= [];
   character.characterActions.forEach((action, actionIndex) => {
-    action.id = ["action_a", "action_b", "action_c"][actionIndex];
-    action.displayName ||= `行動${["A", "B", "C"][actionIndex]}`;
+    action.id = ["action_a", "action_b"][actionIndex];
+    action.displayName ||= ["じっくり行為", "全力種付け"][actionIndex];
     roomVariants.forEach(([variant, variantLabel]) => {
-      const variantData = action[variant] ||= { eventId: "", conditionDeltas: { ze: 0, kai: 0, hara: 0 } };
-      variantData.conditionDeltas ||= { ze: 0, kai: 0, hara: 0 };
+      const variantData = action[variant] ||= { eventId: "", conditionDeltas: { ze: 0, hara: 0 } };
+      variantData.conditionDeltas ||= { ze: 0, hara: 0 };
       const previousId = variantData.eventId || "";
       const ownedId = `room_${character.id}_${action.id}_${variant.replace(/[A-Z]/g, letter => `_${letter.toLowerCase()}`)}`;
       let scene = character.eventScenes.find(item => item.eventId === ownedId);
@@ -128,7 +127,7 @@ function syncCharacterOwnedData(data) {
       scene.id ||= `scene_${character.id}_${sceneIndex + 1}`;
       scene.eventId ||= `event_${character.id}_${sceneIndex + 1}`;
       ownedEventIds.push(scene.eventId);
-      const current = eventIndex.get(scene.eventId) || { id: scene.eventId, type: "character_event", priority: 10, condition: { type: "flag", id: "tutorial_completed", value: true }, effects: { conditionDeltas: { ze: 0, kai: 0, hara: 0 } } };
+      const current = eventIndex.get(scene.eventId) || { id: scene.eventId, type: "character_event", priority: 10, condition: { type: "flag", id: "tutorial_completed", value: true }, effects: { conditionDeltas: { ze: 0, hara: 0 } } };
       current.displayName = scene.displayName || current.displayName || scene.eventId;
       current.characterId = character.id;
       const previousNodes = current.nodes || [];
@@ -152,7 +151,7 @@ function syncCharacterOwnedData(data) {
         ownedEvent.characterId = character.id;
         if (!ownedEvent.condition || !Object.keys(ownedEvent.condition).length) ownedEvent.condition = { type: "flag", id: "tutorial_completed", value: true };
         ownedEvent.effects ||= {};
-        ownedEvent.effects.conditionDeltas = deepClone(variantData.conditionDeltas || { ze: 0, kai: 0, hara: 0 });
+        ownedEvent.effects.conditionDeltas = deepClone(variantData.conditionDeltas || { ze: 0, hara: 0 });
       }
     }));
     character.eventIds = [...new Set([...(character.eventIds || []), ...ownedEventIds])];
@@ -179,7 +178,7 @@ const definitions = {
         { path: "maxFood", label: "食料上限", type: "number", min: 1 },
         { path: "initialGoblins", label: "初期ゴブリン数", type: "number", min: 1 },
         { path: "starvationLoss", label: "食料不足時の減少数", type: "number", min: 1 },
-        { path: "debugToolsEnabled", label: "ゲーム内デバッグボタン", type: "boolean", full: true, hint: "Character RoomでZE・KAI・HARAの最大化と初期値リセットを表示" },
+        { path: "debugToolsEnabled", label: "ゲーム内デバッグボタン", type: "boolean", full: true, hint: "Character RoomでZE・HARAの最大化と初期値リセットを表示" },
         { path: "worldMapImageId", label: "全体マップ画像", type: "select", options: assetRefs("map") },
         { path: "hideoutBackgroundImageId", label: "巣穴UI背景", type: "select", options: assetRefs("map"), full: true },
       ]],
@@ -234,7 +233,7 @@ const definitions = {
     ]]],
   },
   characters: {
-    label: "キャラクター", eyebrow: "CHARACTERS", defaults: { id: "character_new", displayName: "新しいキャラクター", characterType: "recruitable_character", presentation: { standingImageId: "character_01", battleImageId: "character_01", halfHpImageId: "character_01", cutinImageId: "cutin_01" }, eventScenes: [], encounter: { enabled: false, stageId: "", condition: {}, eventId: "", battleId: "" }, level: 1, stats: { hp: 20, attack: 3, defense: 1, speed: 3 }, conditionStats: { ze: { initial: 0, max: 100, baseState: "normal", maxState: "ze_max" }, kai: { initial: 0, max: 100, baseState: "normal", maxState: "kai_max" }, hara: { initial: 0, max: 100, baseState: "normal", maxState: "hara_max" } }, characterActions: defaultCharacterActions(), haraGeneration: { delayTurns: 1, maxEventId: "", unitId: "goblin_normal", count: 1, grantedAbilityIds: [], resetValue: 0 }, traits: [], hasSpecialAbility: false, abilityIds: [], eventIds: [], progression: { interactionThreshold: 2, growthThreshold: 2, growthAdvanceTrigger: "turn_end", generatedUnitId: "goblin_normal", generatedCount: 1, repeatPolicy: "none" } },
+    label: "キャラクター", eyebrow: "CHARACTERS", defaults: { id: "character_new", displayName: "新しいキャラクター", characterType: "recruitable_character", presentation: { standingImageId: "character_01", battleImageId: "character_01", halfHpImageId: "character_01", cutinImageId: "cutin_01" }, eventScenes: [], encounter: { enabled: false, stageId: "", condition: {}, eventId: "", battleId: "" }, level: 1, stats: { hp: 20, attack: 3, defense: 1, speed: 3 }, conditionStats: { ze: { initial: 0, max: 100, baseState: "normal", maxState: "ze_max" }, hara: { initial: 0, max: 100, baseState: "normal", maxState: "hara_max" } }, characterActions: defaultCharacterActions(), haraGeneration: { delayTurns: 1, maxEventId: "", unitId: "goblin_normal", count: 1, grantedAbilityIds: [], resetValue: 0 }, traits: [], hasSpecialAbility: false, abilityIds: [], eventIds: [], progression: { interactionThreshold: 2, growthThreshold: 2, growthAdvanceTrigger: "turn_end", generatedUnitId: "goblin_normal", generatedCount: 1, repeatPolicy: "none" } },
     fields: [
       ["基本情報", [
         { path: "id", label: "内部ID" }, { path: "displayName", label: "表示名" },
@@ -260,8 +259,6 @@ const definitions = {
       ["巣穴状態値", [
         { path: "conditionStats.ze.initial", label: "ZE初期値", type: "number", min: 0 }, { path: "conditionStats.ze.max", label: "ZE最大値", type: "number", min: 1 },
         { path: "conditionStats.ze.baseState", label: "ZE通常状態" }, { path: "conditionStats.ze.maxState", label: "ZE最大時状態" },
-        { path: "conditionStats.kai.initial", label: "KAI初期値", type: "number", min: 0 }, { path: "conditionStats.kai.max", label: "KAI最大値", type: "number", min: 1 },
-        { path: "conditionStats.kai.baseState", label: "KAI通常状態" }, { path: "conditionStats.kai.maxState", label: "KAI最大時状態" },
         { path: "conditionStats.hara.initial", label: "HARA初期値", type: "number", min: 0 }, { path: "conditionStats.hara.max", label: "HARA最大値", type: "number", min: 1 },
         { path: "conditionStats.hara.baseState", label: "HARA通常状態" }, { path: "conditionStats.hara.maxState", label: "HARA最大時状態" },
       ]],
@@ -289,7 +286,7 @@ const definitions = {
     ],
   },
   events: {
-    label: "イベント・台詞", eyebrow: "EVENTS", defaults: { id: "event_new", displayName: "新しいイベント", type: "scenario", characterId: "", priority: 0, condition: {}, effects: { conditionDeltas: { ze: 0, kai: 0, hara: 0 } }, nodes: [{ id: "node_01", speaker: "システム", speakerImageId: "", text: "新しい台詞", eventCgId: "event_cg_01" }] },
+    label: "イベント・台詞", eyebrow: "EVENTS", defaults: { id: "event_new", displayName: "新しいイベント", type: "scenario", characterId: "", priority: 0, condition: {}, effects: { conditionDeltas: { ze: 0, hara: 0 } }, nodes: [{ id: "node_01", speaker: "システム", speakerImageId: "", text: "新しい台詞", eventCgId: "event_cg_01" }] },
     fields: [["イベント情報", [
       { path: "id", label: "内部ID" }, { path: "displayName", label: "表示名" },
       { path: "type", label: "イベント種別", type: "select", full: true, options: [option("scenario", "シナリオ"), option("character_event", "Character Event"), option("external_event", "External Event"), option("battle", "バトル"), option("unit_generation", "Unit Generation"), option("system", "システム")] },
@@ -298,7 +295,6 @@ const definitions = {
       { path: "trigger", label: "発生条件", type: "condition", full: true },
       { path: "condition", label: "Character Event分岐条件", type: "condition", full: true },
       { path: "effects.conditionDeltas.ze", label: "完了時ZE増減", type: "number" },
-      { path: "effects.conditionDeltas.kai", label: "完了時KAI増減", type: "number" },
       { path: "effects.conditionDeltas.hara", label: "完了時HARA増減", type: "number", full: true },
       { path: "nodes", label: "イベントノード", type: "eventNodes", full: true },
     ]]],
@@ -583,7 +579,7 @@ function renderRoomActions(character) {
           <div class="field"><label>話者</label><input data-room-line="speaker" value="${escapeHtml(line.speaker || character.displayName)}"></div>
           <div class="field"><label>話者画像（台詞枠左）</label><select data-room-line="speakerImageId"><option value="">自動</option>${assetRefs("character")().map(item => `<option value="${item.value}" ${item.value === line.speakerImageId ? "selected" : ""}>${escapeHtml(item.label)}</option>`).join("")}</select></div>
           <div class="field full"><label>台詞</label><textarea data-room-line="text">${escapeHtml(line.text || "")}</textarea></div>
-          ${["ze", "kai", "hara"].map(stat => `<div class="field"><label>${stat.toUpperCase()}増減</label><input type="number" data-room-delta="${stat}" value="${escapeHtml(variantData.conditionDeltas?.[stat] ?? 0)}"></div>`).join("")}
+          ${["ze", "hara"].map(stat => `<div class="field"><label>${stat.toUpperCase()}増減</label><input type="number" data-room-delta="${stat}" value="${escapeHtml(variantData.conditionDeltas?.[stat] ?? 0)}"></div>`).join("")}
           <div class="field full"><small class="readonly-id">自動イベントID: ${escapeHtml(variantData.eventId || "")}</small></div>
         </div></section>`;
     }).join("")}</div>
@@ -636,7 +632,7 @@ function renderLeafCondition(condition, conditionPath) {
   return `<div class="repeat-card" data-condition-root="${conditionPath}"><div class="field-grid">
     <div class="field"><label>条件種別</label><select data-condition="type">${types.map(item => `<option value="${item.value}" ${item.value === type ? "selected" : ""}>${item.label}</option>`).join("")}</select></div>
     <div class="field"><label>参照ID</label>${idControl}</div>
-    ${(type === "character_state" || type === "character_value") ? `<div class="field"><label>状態値</label><select data-condition="stat">${["ze","kai","hara"].map(key => `<option value="${key}" ${condition.stat === key ? "selected" : ""}>${key.toUpperCase()}</option>`).join("")}</select></div>` : ""}
+    ${(type === "character_state" || type === "character_value") ? `<div class="field"><label>状態値</label><select data-condition="stat">${["ze","hara"].map(key => `<option value="${key}" ${condition.stat === key ? "selected" : ""}>${key.toUpperCase()}</option>`).join("")}</select></div>` : ""}
     ${type === "character_value" ? `<div class="field"><label>比較</label><select data-condition="operator">${[["gte","以上"],["gt","より大きい"],["eq","等しい"],["lte","以下"],["lt","未満"]].map(([value,label]) => `<option value="${value}" ${condition.operator === value ? "selected" : ""}>${label}</option>`).join("")}</select></div>` : ""}
     <div class="field full"><label>比較値</label><input data-condition="value" value="${escapeHtml(condition.value ?? "")}" placeholder="true / 数値 / 状態"></div>
   </div></div>`;

@@ -124,7 +124,7 @@ def main() -> int:
         owned_action_ids = []
         for character in recruitables:
             assert len(character.get("characterActions", [])) == 3
-            ids = [action[variant]["eventId"] for action in character["characterActions"] for variant in ("default", "zeMax", "kaiMax")]
+            ids = [action[variant]["eventId"] for action in character["characterActions"] for variant in ("default", "zeMid", "zeMax")]
             assert all(event_id.startswith(f"room_{character['id']}_") for event_id in ids)
             assert len(ids) == len(set(ids)) == 9
             owned_action_ids.extend(ids)
@@ -136,7 +136,7 @@ def main() -> int:
         assert settings["endingEventId"] != settings["allHaraMaxEndingEventId"]
         village = next(item for item in recruitables if item["id"] == "village_girl_01")
         viewer_scene_ids = {scene.get("eventId") for scene in village.get("eventScenes", []) if scene.get("eventImageId")}
-        assert all(event_id in viewer_scene_ids for event_id in [action[variant]["eventId"] for action in village["characterActions"] for variant in ("default", "zeMax", "kaiMax")])
+        assert all(event_id in viewer_scene_ids for event_id in [action[variant]["eventId"] for action in village["characterActions"] for variant in ("default", "zeMid", "zeMax")])
 
         invalid = json.loads(json.dumps(original))
         invalid["characters"][1].setdefault("presentation", {})["standingImageId"] = "missing_asset"

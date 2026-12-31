@@ -106,9 +106,9 @@ func _ready() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("quick_save"):
-		_save_game()
+		_quick_save()
 	elif event.is_action_pressed("quick_load"):
-		_load_game()
+		_quick_load()
 
 
 func _build_shell() -> void:
@@ -290,7 +290,7 @@ func _show_title() -> void:
 	menu.add_child(start_button)
 	var continue_button := _button("セーブデータから再開", _load_game)
 	GAME_UI.restyle_button_as_plate(continue_button, "stone_dark")
-	continue_button.disabled = not FileAccess.file_exists("user://save_campaign_v4.json")
+	continue_button.disabled = not _any_save_slot_exists()
 	menu.add_child(continue_button)
 	var gallery_button := _button(_menu_label("gallery", "イベントCG回想"), _show_event_gallery)
 	GAME_UI.restyle_button_as_plate(gallery_button, "stone_dark")
@@ -360,7 +360,7 @@ func _show_event_gallery() -> void:
 		box.add_child(grid)
 		for entry in entries:
 			grid.add_child(_event_gallery_entry_card(entry))
-	_dock_continue("タイトルへ戻る", _show_title)
+	_dock_continue("タイトルへ戻る", _confirm_return_to_title)
 
 
 func _gallery_filter_button(label_text: String, filter_value: String) -> Button:
@@ -874,7 +874,7 @@ func _show_base_footer_navigation() -> void:
 	nav_grid.add_child(_base_nav_button("ROOMS", _menu_label("rooms", "キャラクター一覧"), _show_rooms))
 	nav_grid.add_child(_base_nav_button("SAVE", "セーブ", _save_game))
 	nav_grid.add_child(_base_nav_button("LOAD", "ロード", _load_game))
-	nav_grid.add_child(_base_nav_button("EXIT", "タイトルへ", _show_title))
+	nav_grid.add_child(_base_nav_button("EXIT", "タイトルへ", _confirm_return_to_title))
 	footer_navigation = nav_margin
 
 
@@ -1207,11 +1207,11 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	# No separate "growth" bar here: the hara row in the stat list below
 	# shows the same value with its label, and the unlabeled duplicate
 	# bar read as a stray element floating under the caption.
-	var bar_colors := {"ze": Color("d2a94e"), "kai": Color("7fae56"), "hara": Color("e58bb1")}
-	for key in ["ze", "kai", "hara"]:
+	var bar_colors := {"ze": Color("d2a94e"), "hara": Color("e58bb1")}
+	for key in stats.keys():
 		var definition: Dictionary = stats.get(key, {})
 		column.add_child(_label("%s   %d / %d" % [definition.get("displayName", String(key).to_upper()), values.get(key, 0), definition.get("max", 100)], 15, COLORS.muted))
-		var stat_bar := _health_bar(bar_colors[key])
+		var stat_bar := _health_bar(bar_colors.get(key, Color("a7ce45")))
 		stat_bar.custom_minimum_size.y = 9
 		stat_bar.max_value = int(definition.get("max", 100))
 		stat_bar.value = int(values.get(key, 0))
@@ -1221,7 +1221,7 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 	for action in actions:
 		var deltas: Dictionary = action.get("conditionDeltas", {})
 		var button := _button(String(action.get("displayName", "イベント")), func(selected = action): _execute_character_action(character_id, selected), true)
-		button.tooltip_text = "絶望値 %+d / 快楽値 %+d / 孕値 %+d" % [deltas.get("ze", 0), deltas.get("kai", 0), deltas.get("hara", 0)]
+		button.tooltip_text = "絶望値 %+d / 孕値 %+d" % [deltas.get("ze", 0), deltas.get("hara", 0)]
 		button.disabled = not model.can_take_action("character_event") or int(model.state.food) < int(store.data.settings.foodCosts.special_interaction)
 		column.add_child(button)
 		column.add_child(_label(button.tooltip_text, 13, COLORS.muted))
@@ -1236,8 +1236,8 @@ func _start_character_event(character_id: String, notice: String = "") -> void:
 		debug_controls.add_theme_constant_override("v_separation", 8)
 		column.add_child(_button("開発用の状態操作", func(): debug_controls.visible = not debug_controls.visible))
 		column.add_child(debug_controls)
-		for key in ["ze", "kai", "hara"]:
-			debug_controls.add_child(_button(({"ze": "絶望値", "kai": "快楽値", "hara": "孕値"}[key]) + "を最大化", func(stat = key): _debug_maximize_character_stat(character_id, stat)))
+		for key in ["ze", "hara"]:
+			debug_controls.add_child(_button(({"ze": "絶望値", "hara": "孕値"}[key]) + "を最大化", func(stat = key): _debug_maximize_character_stat(character_id, stat)))
 		debug_controls.add_child(_button("状態値をリセット", func(): _debug_reset_character_stats(character_id)))
 	column.add_spacer(false)
 	_dock_continue("キャラクター選択へ戻る", _show_character_event_selection)
@@ -1331,10 +1331,10 @@ func _show_turn_result(turn_result: Dictionary, summary: String, on_continue: Ca
 		var before: Dictionary = condition_result.get("before", {})
 		var after: Dictionary = condition_result.get("after", {})
 		var states: Dictionary = condition_result.get("states", {})
-		for key in ["ze", "kai", "hara"]:
+		for key in ["ze", "hara"]:
 			var before_value := int(before.get(key, 0))
 			var after_value := int(after.get(key, 0))
-			summary_box.add_child(_label("%s  %d → %d  (%+d)  [%s]" % [({"ze": "絶望値", "kai": "快楽値", "hara": "孕値"}[String(key)]), before_value, after_value, after_value - before_value, states.get(key, "normal")], 16, COLORS.cyan))
+			summary_box.add_child(_label("%s  %d → %d  (%+d)  [%s]" % [({"ze": "絶望値", "hara": "孕値"}[String(key)]), before_value, after_value, after_value - before_value, states.get(key, "normal")], 16, COLORS.cyan))
 	for information_id in turn_result.get("informationGainedIds", []):
 		summary_box.add_child(_label("情報取得  %s — 関連する探索イベントが解放されました" % information_id, 16, COLORS.cyan))
 	var hara_max_requests: Array = turn_result.get("haraMaxEventRequests", [])
@@ -1913,25 +1913,158 @@ func _event_speaker_image_id(event_data: Dictionary, node: Dictionary) -> String
 	return ""
 
 
+var current_save_slot := 1
+
+
+func _any_save_slot_exists() -> bool:
+	for slot in range(1, GAME_MODEL_SCRIPT.SAVE_SLOT_COUNT + 1):
+		if FileAccess.file_exists(GAME_MODEL_SCRIPT.save_slot_path(slot)):
+			return true
+	return false
+
+
+func _slot_summary(slot: int) -> Dictionary:
+	var path := GAME_MODEL_SCRIPT.save_slot_path(slot)
+	if not FileAccess.file_exists(path):
+		return {"exists": false}
+	var parsed = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if not parsed is Dictionary:
+		return {"exists": false}
+	var modified := ""
+	var timestamp := FileAccess.get_modified_time(path)
+	if timestamp > 0:
+		var dt := Time.get_datetime_dict_from_unix_time(timestamp)
+		modified = "%04d/%02d/%02d %02d:%02d" % [dt.year, dt.month, dt.day, dt.hour, dt.minute]
+	return {
+		"exists": true,
+		"turn": int(parsed.get("turn", 0)),
+		"goblins": int(parsed.get("goblinCount", 0)),
+		"captured": (parsed.get("characters", {}) as Dictionary).size(),
+		"modified": modified,
+	}
+
+
 func _save_game() -> void:
 	if screen_mode not in ["base", "rooms", "map", "stage", "result"]:
 		_show_notice("イベント・戦闘を終えてからセーブできます")
 		return
-	var ok = model.save_to_path()
-	_show_notice("セーブしました" if ok else "セーブに失敗しました")
+	_show_save_slots("save", _show_base)
 
 
 func _load_game() -> void:
 	if screen_mode in ["battle", "event"]:
 		_show_notice("イベント・戦闘を終えてからロードできます")
 		return
-	if model.load_from_path():
+	_show_save_slots("load", _show_title if screen_mode == "title" else _show_base)
+
+
+func _quick_save() -> void:
+	if screen_mode not in ["base", "rooms", "map", "stage", "result"]:
+		return
+	var ok: bool = model.save_to_slot(current_save_slot)
+	_show_notice("スロット%dにセーブしました" % current_save_slot if ok else "セーブに失敗しました")
+
+
+func _quick_load() -> void:
+	if screen_mode in ["battle", "event"]:
+		return
+	if model.load_from_slot(current_save_slot):
 		model.load_gallery_unlocks()
 		model.save_gallery_unlocks()
 		_update_stats()
-		_show_base("セーブデータを読み込みました")
+		_show_base("スロット%dのセーブデータを読み込みました" % current_save_slot)
 	else:
 		_show_notice("セーブデータがないか、読み込めませんでした")
+
+
+func _show_save_slots(mode: String, back_action: Callable) -> void:
+	screen_mode = "slots"
+	var box := _clear_content()
+	message_label.text = "セーブするスロットを選んでください" if mode == "save" else "ロードするスロットを選んでください"
+	box.add_child(_label("セーブスロット" if mode == "save" else "ロードスロット", 32, COLORS.accent))
+	box.add_child(_label("プロフィール（回想・到達エンディング）はスロット共通で保持されます。", 14, COLORS.muted))
+	for slot in range(1, GAME_MODEL_SCRIPT.SAVE_SLOT_COUNT + 1):
+		var summary := _slot_summary(slot)
+		var panel := PanelContainer.new()
+		panel.add_theme_stylebox_override("panel", _style(COLORS.panel_alt, 10, COLORS.line))
+		box.add_child(panel)
+		var margin := MarginContainer.new()
+		_set_margins(margin, 16, 12)
+		panel.add_child(margin)
+		var row := HBoxContainer.new()
+		row.add_theme_constant_override("separation", 16)
+		margin.add_child(row)
+		var info := VBoxContainer.new()
+		info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		row.add_child(info)
+		info.add_child(_label("スロット %d" % slot, 22, COLORS.text))
+		if bool(summary.get("exists", false)):
+			info.add_child(_label("ターン %d　ゴブリン %d体　捕獲 %d人　%s" % [summary.turn, summary.goblins, summary.captured, summary.modified], 15, COLORS.muted))
+		else:
+			info.add_child(_label("空きスロット", 15, COLORS.muted))
+		var button := _button("セーブ" if mode == "save" else "ロード", func(picked = slot): _on_save_slot_picked(mode, picked, back_action), mode == "save")
+		button.custom_minimum_size = Vector2(180, 48)
+		button.disabled = mode == "load" and not bool(summary.get("exists", false))
+		row.add_child(button)
+	_dock_continue("戻る", back_action)
+
+
+func _on_save_slot_picked(mode: String, slot: int, back_action: Callable) -> void:
+	current_save_slot = slot
+	if mode == "save":
+		if model.save_to_slot(slot):
+			_show_base("スロット%dにセーブしました" % slot)
+		else:
+			_show_notice("セーブに失敗しました")
+	else:
+		if model.load_from_slot(slot):
+			model.load_gallery_unlocks()
+			model.save_gallery_unlocks()
+			_update_stats()
+			_show_base("スロット%dのセーブデータを読み込みました" % slot)
+		else:
+			_show_notice("セーブデータがないか、読み込めませんでした")
+
+
+func _confirm_return_to_title() -> void:
+	if screen_mode == "title":
+		_show_title()
+		return
+	var overlay := CanvasLayer.new()
+	overlay.layer = 40
+	add_child(overlay)
+	var dim := ColorRect.new()
+	dim.color = Color(0, 0, 0, 0.62)
+	dim.set_anchors_preset(Control.PRESET_FULL_RECT)
+	overlay.add_child(dim)
+	var center := CenterContainer.new()
+	center.set_anchors_preset(Control.PRESET_FULL_RECT)
+	overlay.add_child(center)
+	var panel := PanelContainer.new()
+	panel.custom_minimum_size = Vector2(560, 0)
+	panel.add_theme_stylebox_override("panel", GAME_UI.panel(Color("1c2619f8")))
+	center.add_child(panel)
+	var margin := MarginContainer.new()
+	_set_margins(margin, 24, 20)
+	panel.add_child(margin)
+	var column := VBoxContainer.new()
+	column.add_theme_constant_override("separation", 14)
+	margin.add_child(column)
+	column.add_child(_label("タイトルへ戻りますか？", 24, COLORS.text))
+	column.add_child(_label("セーブしていない進行は失われます。", 15, COLORS.muted))
+	var save_button := _button("スロット%dにセーブしてタイトルへ" % current_save_slot, func():
+		overlay.queue_free()
+		if model.save_to_slot(current_save_slot):
+			_show_title()
+		else:
+			_show_notice("セーブに失敗しました")
+	, true)
+	column.add_child(save_button)
+	column.add_child(_button("セーブせずタイトルへ", func():
+		overlay.queue_free()
+		_show_title()
+	))
+	column.add_child(_button("キャンセル", func(): overlay.queue_free()))
 
 
 func _show_game_over() -> void:
@@ -1950,7 +2083,7 @@ func _show_game_over() -> void:
 	else:
 		box.add_child(_label("GAME OVER", 48, COLORS.danger))
 		box.add_child(_label("ゴブリン勢力がゼロになりました。", 20, COLORS.text))
-	box.add_child(_button("タイトルへ", _show_title, true))
+	box.add_child(_button("タイトルへ", _confirm_return_to_title, true))
 	var bottom_spacer := Control.new()
 	bottom_spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	box.add_child(bottom_spacer)
@@ -1972,7 +2105,7 @@ func _show_ending() -> void:
 	box.add_child(_label(String(ending_titles.get(ending_type, "ENDING")), 48, COLORS.accent))
 	var ending_message := String(ending_messages.get(ending_type, "城の攻略と国の征服を達成しました。"))
 	box.add_child(_label(ending_message, 22, COLORS.text))
-	box.add_child(_button("タイトルへ", _show_title, true))
+	box.add_child(_button("タイトルへ", _confirm_return_to_title, true))
 	var bottom_spacer := Control.new()
 	bottom_spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	box.add_child(bottom_spacer)

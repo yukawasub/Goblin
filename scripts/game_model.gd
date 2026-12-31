@@ -325,12 +325,8 @@ func available_character_actions(character_id: String) -> Array:
 	var variant := "default"
 	if int(values.get("ze", 0)) >= int(stats.get("ze", {}).get("max", 100)):
 		variant = "zeMax"
-	elif int(values.get("kai", 0)) >= int(stats.get("kai", {}).get("max", 100)):
-		variant = "kaiMax"
 	elif int(values.get("ze", 0)) >= 50:
 		variant = "zeMid"
-	elif int(values.get("kai", 0)) >= 50:
-		variant = "kaiMid"
 	var resolved: Array = []
 	for action in get_entity("characters", character_id).get("characterActions", []):
 		var variant_data: Dictionary = action.get(variant, action.get("default", {}))
@@ -349,7 +345,7 @@ func debug_maximize_character_stat(character_id: String, stat_key: String) -> Di
 		return {"ok": false, "message": "デバッグ機能はConfigで無効になっています。"}
 	if not state.characters.has(character_id):
 		return {"ok": false, "message": "対象キャラクターがCharacter Roomにいません。"}
-	if stat_key not in ["ze", "kai", "hara"]:
+	if stat_key not in ["ze", "hara"]:
 		return {"ok": false, "message": "対象の状態値が不正です。"}
 	var progress: Dictionary = state.characters[character_id]
 	var definition := get_entity("characters", character_id)
@@ -375,7 +371,7 @@ func debug_maximize_character_stat(character_id: String, stat_key: String) -> Di
 	if stat_key == "hara":
 		_queue_haru_milestones(character_id, hara_before_debug, maximum)
 	_log("Debug stat maximized: %s.%s" % [character_id, stat_key])
-	var stat_label: String = haru_display_name() if stat_key == "hara" else String({"ze": "絶望値", "kai": "快楽値"}.get(stat_key, stat_key.to_upper()))
+	var stat_label: String = haru_display_name() if stat_key == "hara" else String({"ze": "絶望値"}.get(stat_key, stat_key.to_upper()))
 	return {"ok": true, "message": "%s値を最大化しました（ターン・食料消費なし）。" % stat_label}
 
 
@@ -393,7 +389,7 @@ func debug_reset_character_stats(character_id: String) -> Dictionary:
 	progress["haruMilestonesReached"] = []
 	state.characters[character_id] = progress
 	_log("Debug stats reset: %s" % character_id)
-	return {"ok": true, "message": "絶望値・快楽値・孕値を初期値へ戻しました（ターン・食料消費なし）。"}
+	return {"ok": true, "message": "絶望値・孕値を初期値へ戻しました（ターン・食料消費なし）。"}
 
 
 func complete_character_action(character_id: String, action_id: String) -> Dictionary:
@@ -909,6 +905,25 @@ func stage_is_available(stage_id: String) -> bool:
 	return state.stages.has(stage_id) and state.stages[stage_id].state != "locked"
 
 
+const SAVE_SLOT_COUNT := 3
+
+
+static func save_slot_path(slot: int) -> String:
+	# Slot 1 keeps the historical single-save path so existing saves stay
+	# visible (and loadable) as slot 1 after the multi-slot update.
+	if slot <= 1:
+		return "user://save_campaign_v4.json"
+	return "user://save_campaign_v4_slot%d.json" % slot
+
+
+func save_to_slot(slot: int) -> bool:
+	return save_to_path(save_slot_path(slot))
+
+
+func load_from_slot(slot: int) -> bool:
+	return load_from_path(save_slot_path(slot))
+
+
 func save_to_path(path: String = "user://save_campaign_v4.json") -> bool:
 	var file := FileAccess.open(path, FileAccess.WRITE)
 	if file == null:
@@ -1317,7 +1332,7 @@ func _initial_condition_values(character_id: String) -> Dictionary:
 	var definition := get_entity("characters", character_id)
 	var stats: Dictionary = definition.get("conditionStats", {})
 	var values := {}
-	for key in ["ze", "kai", "hara"]:
+	for key in stats.keys():
 		values[key] = clampi(int(stats.get(key, {}).get("initial", 0)), 0, maxi(1, int(stats.get(key, {}).get("max", 100))))
 	return values
 
@@ -1327,7 +1342,7 @@ func _initial_condition_states(character_id: String) -> Dictionary:
 	var definition := get_entity("characters", character_id)
 	var stats: Dictionary = definition.get("conditionStats", {})
 	var states := {}
-	for key in ["ze", "kai", "hara"]:
+	for key in stats.keys():
 		var spec: Dictionary = stats.get(key, {})
 		states[key] = String(spec.get("maxState", "%s_max" % key)) if int(values[key]) >= maxi(1, int(spec.get("max", 100))) else String(spec.get("baseState", "normal"))
 	return states
@@ -1338,7 +1353,7 @@ func _apply_condition_deltas(character_id: String, progress: Dictionary, deltas:
 	var stats: Dictionary = definition.get("conditionStats", {})
 	var values: Dictionary = progress.get("conditionValues", _initial_condition_values(character_id))
 	var states: Dictionary = progress.get("conditionStates", _initial_condition_states(character_id))
-	for key in ["ze", "kai", "hara"]:
+	for key in stats.keys():
 		var spec: Dictionary = stats.get(key, {})
 		var maximum := maxi(1, int(spec.get("max", 100)))
 		values[key] = clampi(int(values.get(key, 0)) + int(deltas.get(key, 0)), 0, maximum)
@@ -1400,6 +1415,16 @@ func _normalize_loaded_character_state() -> void:
 			progress["conditionValues"] = _initial_condition_values(String(character_id))
 		if not progress.has("conditionStates"):
 			progress["conditionStates"] = _initial_condition_states(String(character_id))
+		# Drop condition keys the current content no longer defines (saves
+		# written before the third stat was removed carry a harmless
+		# leftover entry; it is discarded here so it can never resurface).
+		var defined_stats: Dictionary = get_entity("characters", String(character_id)).get("conditionStats", {})
+		for section in ["conditionValues", "conditionStates"]:
+			var cleaned: Dictionary = {}
+			for key in progress.get(section, {}).keys():
+				if defined_stats.has(key):
+					cleaned[key] = progress[section][key]
+			progress[section] = cleaned
 		if not progress.has("haraGenerationPending"):
 			progress["haraGenerationPending"] = {}
 		if not progress.has("pregnancyState"):
