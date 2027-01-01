@@ -1871,7 +1871,7 @@
               "id": "node_03",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "ひっ…！"
+              "text": "ひっく…"
             },
             {
               "id": "node_04",
@@ -1883,7 +1883,7 @@
               "id": "node_05",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "はぁ…はぁ…あっ…！"
+              "text": "ひっく、ひっく…いやぁ…"
             },
             {
               "id": "node_06",
@@ -1896,7 +1896,7 @@
               "id": "node_07",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "いやあああああああ"
+              "text": "いぐううううう"
             },
             {
               "id": "node_08",
@@ -1928,7 +1928,7 @@
               "id": "node_03",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_04",
@@ -1940,7 +1940,7 @@
               "id": "node_05",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、やぁ…っ"
             },
             {
               "id": "node_06",
@@ -1953,7 +1953,7 @@
               "id": "node_07",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "あああああっ…！"
+              "text": "いぐううううう"
             },
             {
               "id": "node_08",
@@ -1985,7 +1985,7 @@
               "id": "node_03",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "ひっく…"
+              "text": "ひっ…！"
             },
             {
               "id": "node_04",
@@ -1997,7 +1997,7 @@
               "id": "node_05",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "あんっ、あんっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_06",
@@ -2010,7 +2010,7 @@
               "id": "node_07",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "いぐううううう"
+              "text": "いやあああああああ"
             },
             {
               "id": "node_08",
@@ -2042,7 +2042,7 @@
               "id": "node_03",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "はぁ…はぁ…あっ…！"
+              "text": "えっく…あっ…"
             },
             {
               "id": "node_04",
@@ -2054,7 +2054,7 @@
               "id": "node_05",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "らめぇ…"
+              "text": "たすけ…て…"
             },
             {
               "id": "node_06",
@@ -2067,10 +2067,16 @@
               "id": "node_07",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "ひゃあああっ…！"
+              "text": "いやあああああああ"
             },
             {
               "id": "node_08",
+              "speaker": "ミナ",
+              "speakerImageId": "village_adult_frightened",
+              "text": "はぁ……。また注がれた……お腹、重くて熱い……私、どうなっちゃうの……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "がうっ、がうっ！"
@@ -2097,6 +2103,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "ミナ",
+              "speakerImageId": "village_adult_frightened",
+              "text": "ひっく…"
+            },
+            {
+              "id": "node_04",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
               "text": "まだ、誰も来ない……。もう、何日経ったんだろう……"
@@ -2137,7 +2149,7 @@
               "id": "node_05",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -2160,6 +2172,12 @@
             },
             {
               "id": "node_09",
+              "speaker": "ミナ",
+              "speakerImageId": "village_adult_frightened",
+              "text": "…………。……熱いのが、中に残ってる……。早く、終わって……もう……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "げぎゃっ、げぎゃっ！"
@@ -2200,7 +2218,7 @@
               "id": "node_05",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、やぁ…っ"
             },
             {
               "id": "node_06",
@@ -2213,7 +2231,7 @@
               "id": "node_07",
               "speaker": "ミナ",
               "speakerImageId": "village_adult_frightened",
-              "text": "いやああああ……！"
+              "text": "うああぁ……！"
             },
             {
               "id": "node_08",
@@ -2398,7 +2416,7 @@
               "id": "node_03",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "やっ…やめ…！"
+              "text": "すっ…はっ…"
             },
             {
               "id": "node_04",
@@ -2423,13 +2441,19 @@
               "id": "node_07",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "あああああっ…！"
+              "text": "んああっ…！"
             },
             {
               "id": "node_08",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
               "text": "はぁ、はぁ……。身体が、まだ熱い……。泣いてなんか、いない……私は、まだ折れてない……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "リタ",
+              "speakerImageId": "village_adult_02_frightened",
+              "text": "くっ…"
             }
           ]
         },
@@ -2467,7 +2491,7 @@
               "id": "node_05",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "らめぇ…"
+              "text": "っ、あ、だめ……っ"
             },
             {
               "id": "node_06",
@@ -2484,6 +2508,18 @@
             },
             {
               "id": "node_08",
+              "speaker": "リタ",
+              "speakerImageId": "village_adult_02_frightened",
+              "text": "はぁ……。あれだけされて……身体が勝手に、熱を覚えてる……。誰か……気づいて……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "リタ",
+              "speakerImageId": "village_adult_02_frightened",
+              "text": "くっ…"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "がうっ、がうっ！"
@@ -2512,7 +2548,7 @@
               "id": "node_03",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "んっ…！"
+              "text": "くっ…！"
             },
             {
               "id": "node_04",
@@ -2524,7 +2560,7 @@
               "id": "node_05",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "んっんっんっ"
             },
             {
               "id": "node_06",
@@ -2537,10 +2573,22 @@
               "id": "node_07",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "いぐううううう"
+              "text": "いやぁぁぁっ…！！"
             },
             {
               "id": "node_08",
+              "speaker": "リタ",
+              "speakerImageId": "village_adult_02_frightened",
+              "text": "くっ……！　こんなに注いで……お腹の奥が、熱くて重い……私の身体を、巣の道具に……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "リタ",
+              "speakerImageId": "village_adult_02_frightened",
+              "text": "…くっ…"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐおお……"
@@ -2569,7 +2617,7 @@
               "id": "node_03",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "あんっ…！"
+              "text": "んっ、んっ…っ"
             },
             {
               "id": "node_04",
@@ -2581,7 +2629,7 @@
               "id": "node_05",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "い、たい…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -2594,13 +2642,19 @@
               "id": "node_07",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "いやぁぁぁぁぁ！！"
+              "text": "いやぁぁぁっ…！！"
             },
             {
               "id": "node_08",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
               "text": "はぁ……はぁ……。お腹が、熱い……。注がれた分だけ、重くて……これが、あんたたちのやり方なのね……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "リタ",
+              "speakerImageId": "village_adult_02_frightened",
+              "text": "…くっ…"
             }
           ]
         },
@@ -2624,6 +2678,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "リタ",
+              "speakerImageId": "village_adult_02_frightened",
+              "text": "はっ…はっ…"
+            },
+            {
+              "id": "node_04",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
               "text": "お願い……。誰か、気づいて……。私は、まだここにいる……"
@@ -2664,7 +2724,7 @@
               "id": "node_05",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "い、やぁ…っ"
+              "text": "やめ…て…っ"
             },
             {
               "id": "node_06",
@@ -2727,7 +2787,7 @@
               "id": "node_05",
               "speaker": "リタ",
               "speakerImageId": "village_adult_02_frightened",
-              "text": "らめぇ…"
+              "text": "っ、あ、だめ……っ"
             },
             {
               "id": "node_06",
@@ -2931,7 +2991,7 @@
               "id": "node_03",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "いやっ…！"
+              "text": "…っ…はぁ…"
             },
             {
               "id": "node_04",
@@ -2943,7 +3003,7 @@
               "id": "node_05",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "あんっ…！"
+              "text": "あっあっあっあっ"
             },
             {
               "id": "node_06",
@@ -2956,10 +3016,16 @@
               "id": "node_07",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "いやぁぁぁぁぁ！！"
+              "text": "いやあああああああ"
             },
             {
               "id": "node_08",
+              "speaker": "ルルナ",
+              "speakerImageId": "campaign_mage_apprentice_frightened",
+              "text": "はぁ……はぁ……。中、熱い……。話に聞いてたのと、ぜんっぜん違う……身体が、勝手に震えて……怖いよぉ……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐりゅりゅ……"
@@ -2988,7 +3054,7 @@
               "id": "node_03",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "んっんっんっ"
+              "text": "はぁんっ…"
             },
             {
               "id": "node_04",
@@ -3000,7 +3066,7 @@
               "id": "node_05",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、たい…っ"
             },
             {
               "id": "node_06",
@@ -3013,7 +3079,7 @@
               "id": "node_07",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "いやあああああああ"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
@@ -3045,7 +3111,7 @@
               "id": "node_03",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "やっ…やめ…！"
+              "text": "ひっ…！"
             },
             {
               "id": "node_04",
@@ -3057,7 +3123,7 @@
               "id": "node_05",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "はぁんっ…"
             },
             {
               "id": "node_06",
@@ -3070,7 +3136,7 @@
               "id": "node_07",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "あああああっ…！"
+              "text": "いぐううううう"
             },
             {
               "id": "node_08",
@@ -3102,7 +3168,7 @@
               "id": "node_03",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "あんっ…！"
+              "text": "あっ…はっ…んっ…"
             },
             {
               "id": "node_04",
@@ -3127,7 +3193,7 @@
               "id": "node_07",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "んああっ…！"
+              "text": "ひゃあああっ…！"
             },
             {
               "id": "node_08",
@@ -3159,6 +3225,12 @@
               "id": "node_03",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
+              "text": "はっ…はっ…"
+            },
+            {
+              "id": "node_04",
+              "speaker": "ルルナ",
+              "speakerImageId": "campaign_mage_apprentice_frightened",
               "text": "誰か……。あたし、まだここにいるよ……迎えに、来て……"
             }
           ]
@@ -3185,7 +3257,7 @@
               "id": "node_03",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "あっ…あ…"
+              "text": "あっ…あっ…"
             },
             {
               "id": "node_04",
@@ -3197,7 +3269,7 @@
               "id": "node_05",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "い、たい…っ"
+              "text": "きも、ちぃ…っ"
             },
             {
               "id": "node_06",
@@ -3210,13 +3282,13 @@
               "id": "node_07",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "あああああっ……！"
+              "text": "いやああああ……！"
             },
             {
               "id": "node_08",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "っ…………！！"
+              "text": "あ……っ…！"
             },
             {
               "id": "node_09",
@@ -3248,7 +3320,7 @@
               "id": "node_03",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "…んっ…あっ…"
+              "text": "…んっ…あ…"
             },
             {
               "id": "node_04",
@@ -3260,7 +3332,7 @@
               "id": "node_05",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、たい…っ"
             },
             {
               "id": "node_06",
@@ -3273,16 +3345,22 @@
               "id": "node_07",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "いやああああ……！"
+              "text": "あああああっ……！"
             },
             {
               "id": "node_08",
               "speaker": "ルルナ",
               "speakerImageId": "campaign_mage_apprentice_frightened",
-              "text": "…っ、…っ…"
+              "text": "っ…………！！"
             },
             {
               "id": "node_09",
+              "speaker": "ルルナ",
+              "speakerImageId": "campaign_mage_apprentice_frightened",
+              "text": "…………。……重い……。熱いのだけ、分かる……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐりゅりゅ……"
@@ -3476,7 +3554,7 @@
               "id": "node_03",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "んっ…あっ…"
+              "text": "…んっ"
             },
             {
               "id": "node_04",
@@ -3488,7 +3566,7 @@
               "id": "node_05",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "んっ…あんっ…！"
             },
             {
               "id": "node_06",
@@ -3501,7 +3579,7 @@
               "id": "node_07",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "いぐううううう"
+              "text": "いやあああああああ"
             },
             {
               "id": "node_08",
@@ -3533,7 +3611,7 @@
               "id": "node_03",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "んっ、んっ、あっ…！"
+              "text": "はぁ…はぁ…あっ…！"
             },
             {
               "id": "node_04",
@@ -3545,7 +3623,7 @@
               "id": "node_05",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -3558,7 +3636,7 @@
               "id": "node_07",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "んああっ…！"
+              "text": "いやあああああああ"
             },
             {
               "id": "node_08",
@@ -3590,7 +3668,7 @@
               "id": "node_03",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "あっ…！"
+              "text": "ふっ…んっ…"
             },
             {
               "id": "node_04",
@@ -3615,7 +3693,7 @@
               "id": "node_07",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "いやあああああああ"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
@@ -3647,7 +3725,7 @@
               "id": "node_03",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "んっ、んっ…っ"
             },
             {
               "id": "node_04",
@@ -3672,10 +3750,16 @@
               "id": "node_07",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "んああああっ…！"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
+              "speaker": "サラ",
+              "speakerImageId": "town_adult_frightened",
+              "text": "はぁ……。注がれた分だけ、お腹が重い……。熱くて、どくどくして……これが現実、なんですね……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐるっ……がうっ！"
@@ -3702,6 +3786,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "サラ",
+              "speakerImageId": "town_adult_frightened",
+              "text": "んんっ……"
+            },
+            {
+              "id": "node_04",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
               "text": "誰か……。暖かい明かりが、恋しい……。もう、遠い話ですね……"
@@ -3742,7 +3832,7 @@
               "id": "node_05",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "らめぇ…"
+              "text": "っ、あ、だめ……っ"
             },
             {
               "id": "node_06",
@@ -3765,6 +3855,12 @@
             },
             {
               "id": "node_09",
+              "speaker": "サラ",
+              "speakerImageId": "town_adult_frightened",
+              "text": "…………。……中に、熱が……。あの頃は、平和だったな……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐひっ、ぐひひ……"
@@ -3805,7 +3901,7 @@
               "id": "node_05",
               "speaker": "サラ",
               "speakerImageId": "town_adult_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -4021,7 +4117,7 @@
               "id": "node_03",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "んっ…あっ…"
+              "text": "すっ…はっ…"
             },
             {
               "id": "node_04",
@@ -4033,7 +4129,7 @@
               "id": "node_05",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "あっ…はっ…んっ…"
             },
             {
               "id": "node_06",
@@ -4078,7 +4174,7 @@
               "id": "node_03",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "いやっ、いやっ、あっ…！"
+              "text": "あんっ…"
             },
             {
               "id": "node_04",
@@ -4107,6 +4203,12 @@
             },
             {
               "id": "node_08",
+              "speaker": "ティア",
+              "speakerImageId": "campaign_town_02_frightened",
+              "text": "はぁ、はぁ……。身体が、熱を覚えちゃってる……。誰か、あたしがいないって気づいてる……？"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐるっ……がうっ！"
@@ -4135,7 +4237,7 @@
               "id": "node_03",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "ひっ…！"
+              "text": "はっ…はっ…"
             },
             {
               "id": "node_04",
@@ -4147,7 +4249,7 @@
               "id": "node_05",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "はぁ…はぁ…あっ…！"
+              "text": "あんっ…"
             },
             {
               "id": "node_06",
@@ -4164,6 +4266,12 @@
             },
             {
               "id": "node_08",
+              "speaker": "ティア",
+              "speakerImageId": "campaign_town_02_frightened",
+              "text": "うぅ……。中、すごい熱い……どくどくしてる……。これ、本気で孕ませに来てる……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ががっ、がががっ！"
@@ -4192,7 +4300,7 @@
               "id": "node_03",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "あん、あんっ…！"
             },
             {
               "id": "node_04",
@@ -4204,7 +4312,7 @@
               "id": "node_05",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "い、たい…っ"
+              "text": "きも、ちぃ…っ"
             },
             {
               "id": "node_06",
@@ -4249,6 +4357,12 @@
               "id": "node_03",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
+              "text": "はっ…はっ…"
+            },
+            {
+              "id": "node_04",
+              "speaker": "ティア",
+              "speakerImageId": "campaign_town_02_frightened",
               "text": "誰か……。暖かい明かり、もう一度見たいな……"
             }
           ]
@@ -4275,7 +4389,7 @@
               "id": "node_03",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "…あ…あ…"
+              "text": "…んっ…あ…"
             },
             {
               "id": "node_04",
@@ -4287,7 +4401,7 @@
               "id": "node_05",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、やぁ…っ"
             },
             {
               "id": "node_06",
@@ -4306,7 +4420,7 @@
               "id": "node_08",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "あ……っ…！"
+              "text": "っ…………！！"
             },
             {
               "id": "node_09",
@@ -4338,7 +4452,7 @@
               "id": "node_03",
               "speaker": "ティア",
               "speakerImageId": "campaign_town_02_frightened",
-              "text": "あっ…あっ…"
+              "text": "…あ…あ…"
             },
             {
               "id": "node_04",
@@ -4548,7 +4662,7 @@
               "id": "node_03",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "…んっ……っ"
+              "text": "ふっ…んっ…"
             },
             {
               "id": "node_04",
@@ -4560,7 +4674,7 @@
               "id": "node_05",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "んっ…あんっ…！"
+              "text": "んっ、んっ…っ"
             },
             {
               "id": "node_06",
@@ -4577,6 +4691,12 @@
             },
             {
               "id": "node_08",
+              "speaker": "カノン",
+              "speakerImageId": "apprentice_adventurer_adult_frightened",
+              "text": "はぁ……。身体に、熱が残ります……。声も、届きません……。それでも、私はまだ、ここにいます……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "がうっ、がうっ！"
@@ -4605,7 +4725,7 @@
               "id": "node_03",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "あっあっあっあっ"
+              "text": "んぁっ…"
             },
             {
               "id": "node_04",
@@ -4630,7 +4750,7 @@
               "id": "node_07",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "いぐううううう"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
@@ -4662,7 +4782,7 @@
               "id": "node_03",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "んっ…"
+              "text": "すっ…はっ…"
             },
             {
               "id": "node_04",
@@ -4674,7 +4794,7 @@
               "id": "node_05",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "んんっ……"
+              "text": "んぁっ…"
             },
             {
               "id": "node_06",
@@ -4687,7 +4807,7 @@
               "id": "node_07",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "んああっ…！"
+              "text": "んああああっ…！！"
             },
             {
               "id": "node_08",
@@ -4719,7 +4839,7 @@
               "id": "node_03",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "んっ…あんっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_04",
@@ -4744,7 +4864,7 @@
               "id": "node_07",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "いやあああああああ"
+              "text": "んああああっ…！！"
             },
             {
               "id": "node_08",
@@ -4774,6 +4894,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "カノン",
+              "speakerImageId": "apprentice_adventurer_adult_frightened",
+              "text": "すっ…はっ…"
+            },
+            {
+              "id": "node_04",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
               "text": "私はまだ、ここにいます……見捨てないで……"
@@ -4814,7 +4940,7 @@
               "id": "node_05",
               "speaker": "カノン",
               "speakerImageId": "apprentice_adventurer_adult_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -4900,6 +5026,12 @@
             },
             {
               "id": "node_09",
+              "speaker": "カノン",
+              "speakerImageId": "apprentice_adventurer_adult_frightened",
+              "text": "…………。……お腹、重い……。熱いのが、中に……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "がうっ、がうっ！"
@@ -5093,7 +5225,7 @@
               "id": "node_03",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "あっ…！"
+              "text": "ふっ…"
             },
             {
               "id": "node_04",
@@ -5105,7 +5237,7 @@
               "id": "node_05",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "んっ、んっ、あっ…！"
+              "text": "んっ、んっ…っ"
             },
             {
               "id": "node_06",
@@ -5118,13 +5250,19 @@
               "id": "node_07",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "いやあああああああ"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
               "text": "はぁ、はぁ……。身体に、熱が残る……。くっ……。私の意地まで、奪えるものか……！"
+            },
+            {
+              "id": "node_09",
+              "speaker": "レイラ",
+              "speakerImageId": "adventurer_adult_frightened",
+              "text": "はぁ…はぁ…くっ…"
             }
           ]
         },
@@ -5150,7 +5288,7 @@
               "id": "node_03",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_04",
@@ -5162,7 +5300,7 @@
               "id": "node_05",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、やぁ…っ"
             },
             {
               "id": "node_06",
@@ -5182,6 +5320,12 @@
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
               "text": "はぁ、はぁ……。身体が、熱を覚えていく……。皆は、無事に逃げられたはず……それだけでいい……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "レイラ",
+              "speakerImageId": "adventurer_adult_frightened",
+              "text": "はぁ…はぁ…くっ…"
             }
           ]
         },
@@ -5207,7 +5351,7 @@
               "id": "node_03",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "くっ…！"
+              "text": "はっ…はっ…"
             },
             {
               "id": "node_04",
@@ -5219,7 +5363,7 @@
               "id": "node_05",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "いやっ、いやっ、あっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_06",
@@ -5232,13 +5376,19 @@
               "id": "node_07",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "んああっ…！"
+              "text": "いぐううううう"
             },
             {
               "id": "node_08",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
               "text": "くっ……！　奥に、熱が……！　注がれた分、お腹が重くて……これが奴らの増え方か……！"
+            },
+            {
+              "id": "node_09",
+              "speaker": "レイラ",
+              "speakerImageId": "adventurer_adult_frightened",
+              "text": "くっ…"
             }
           ]
         },
@@ -5264,7 +5414,7 @@
               "id": "node_03",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "んっ、んっ、あっ…！"
+              "text": "んあっ…"
             },
             {
               "id": "node_04",
@@ -5276,7 +5426,7 @@
               "id": "node_05",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "い、やぁ…っ"
+              "text": "やめ…て…っ"
             },
             {
               "id": "node_06",
@@ -5293,6 +5443,18 @@
             },
             {
               "id": "node_08",
+              "speaker": "レイラ",
+              "speakerImageId": "adventurer_adult_frightened",
+              "text": "はぁ……はぁ……。注がれた……。お腹の奥が、熱くて重い……。現実を教えてくる……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "レイラ",
+              "speakerImageId": "adventurer_adult_frightened",
+              "text": "くっ…"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "げっ、げげっ！"
@@ -5319,6 +5481,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "レイラ",
+              "speakerImageId": "adventurer_adult_frightened",
+              "text": "はっ…はっ…"
+            },
+            {
+              "id": "node_04",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
               "text": "私はまだ、落ちていない……迎えは、まだか……"
@@ -5359,7 +5527,7 @@
               "id": "node_05",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "い、たい…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -5382,6 +5550,12 @@
             },
             {
               "id": "node_09",
+              "speaker": "レイラ",
+              "speakerImageId": "adventurer_adult_frightened",
+              "text": "…………。……中に、熱が残ってる……。寒いな……。助けは、来ないか……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐおお……"
@@ -5422,7 +5596,7 @@
               "id": "node_05",
               "speaker": "レイラ",
               "speakerImageId": "adventurer_adult_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、やぁ…っ"
             },
             {
               "id": "node_06",
@@ -5638,7 +5812,7 @@
               "id": "node_03",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "…んっ……っ"
+              "text": "ふっ…んっ…"
             },
             {
               "id": "node_04",
@@ -5650,7 +5824,7 @@
               "id": "node_05",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "んっ…あんっ…！"
+              "text": "んぁっ…"
             },
             {
               "id": "node_06",
@@ -5663,7 +5837,7 @@
               "id": "node_07",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "んああっ…！"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
@@ -5695,7 +5869,7 @@
               "id": "node_03",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "あっあっあっあっ"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_04",
@@ -5720,10 +5894,16 @@
               "id": "node_07",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "いやあああああああ"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
+              "speaker": "セレス",
+              "speakerImageId": "sister_adult_frightened",
+              "text": "はぁ……。身体が、熱を覚えてしまって……。皆は、無事かしら……。心配で、眠れません……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "がうっ、がうっ！"
@@ -5752,7 +5932,7 @@
               "id": "node_03",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "んっ…"
+              "text": "すっ…はっ…"
             },
             {
               "id": "node_04",
@@ -5764,7 +5944,7 @@
               "id": "node_05",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "んんっ……"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_06",
@@ -5777,10 +5957,16 @@
               "id": "node_07",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "んああああっ…！"
+              "text": "んああああっ…！！"
             },
             {
               "id": "node_08",
+              "speaker": "セレス",
+              "speakerImageId": "sister_adult_frightened",
+              "text": "熱い……。奥に注がれました……。お腹が、重くて熱くて……私のお腹が、巣のために……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐおお……"
@@ -5834,7 +6020,7 @@
               "id": "node_07",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "あああああっ…！"
+              "text": "んああああっ…！！"
             },
             {
               "id": "node_08",
@@ -5864,6 +6050,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "セレス",
+              "speakerImageId": "sister_adult_frightened",
+              "text": "すっ…はっ…"
+            },
+            {
+              "id": "node_04",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
               "text": "皆さん……。私はまだ、ここにいます……忘れないで……"
@@ -5904,7 +6096,7 @@
               "id": "node_05",
               "speaker": "セレス",
               "speakerImageId": "sister_adult_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -6189,7 +6381,7 @@
               "id": "node_03",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "…っ…"
+              "text": "ふっ…んっ…"
             },
             {
               "id": "node_04",
@@ -6201,7 +6393,7 @@
               "id": "node_05",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "んっ、んっ、あっ…！"
+              "text": "んっ、んっ…っ"
             },
             {
               "id": "node_06",
@@ -6218,6 +6410,12 @@
             },
             {
               "id": "node_08",
+              "speaker": "エルミナ",
+              "speakerImageId": "campaign_mage_frightened",
+              "text": "はぁ、はぁ……。身体に、熱が残りますわ……。くっ……。こんな目に遭うなんて、思ってもみませんでしたわ……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "うぐっ、ぐおっ！"
@@ -6246,7 +6444,7 @@
               "id": "node_03",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "んんっ……"
+              "text": "んぁっ…"
             },
             {
               "id": "node_04",
@@ -6271,7 +6469,7 @@
               "id": "node_07",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "いぐううううう"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
@@ -6303,7 +6501,7 @@
               "id": "node_03",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "んっ…あっ…"
+              "text": "すっ…はっ…"
             },
             {
               "id": "node_04",
@@ -6315,7 +6513,7 @@
               "id": "node_05",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "んぁっ…"
             },
             {
               "id": "node_06",
@@ -6328,7 +6526,7 @@
               "id": "node_07",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "んああっ…！"
+              "text": "んああああっ…！！"
             },
             {
               "id": "node_08",
@@ -6360,7 +6558,7 @@
               "id": "node_03",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "んっ、んっ、あっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_04",
@@ -6385,7 +6583,7 @@
               "id": "node_07",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "いやあああああああ"
+              "text": "んああああっ…！！"
             },
             {
               "id": "node_08",
@@ -6415,6 +6613,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "エルミナ",
+              "speakerImageId": "campaign_mage_frightened",
+              "text": "すっ…はっ…"
+            },
+            {
+              "id": "node_04",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
               "text": "誰か……。暖かい明かりが、遠いですわ……"
@@ -6455,7 +6659,7 @@
               "id": "node_05",
               "speaker": "エルミナ",
               "speakerImageId": "campaign_mage_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -6541,6 +6745,12 @@
             },
             {
               "id": "node_09",
+              "speaker": "エルミナ",
+              "speakerImageId": "campaign_mage_frightened",
+              "text": "…………。……重い……。熱だけは、確かですわ……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "うぐっ、ぐおっ！"
@@ -6734,7 +6944,7 @@
               "id": "node_03",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "んっ…あっ…"
+              "text": "…んっ"
             },
             {
               "id": "node_04",
@@ -6746,7 +6956,7 @@
               "id": "node_05",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "んっ、んっ…っ"
             },
             {
               "id": "node_06",
@@ -6759,7 +6969,7 @@
               "id": "node_07",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "あああああっ…！"
+              "text": "いやあああああああ"
             },
             {
               "id": "node_08",
@@ -6791,7 +7001,7 @@
               "id": "node_03",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "んっ、んっ、あっ…！"
+              "text": "んぁっ…"
             },
             {
               "id": "node_04",
@@ -6803,7 +7013,7 @@
               "id": "node_05",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -6816,7 +7026,7 @@
               "id": "node_07",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "いぐううううう"
+              "text": "いやあああああああ"
             },
             {
               "id": "node_08",
@@ -6848,7 +7058,7 @@
               "id": "node_03",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "あっ…！"
+              "text": "ふっ…んっ…"
             },
             {
               "id": "node_04",
@@ -6860,7 +7070,7 @@
               "id": "node_05",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "はぁ…はぁ…あっ…！"
+              "text": "んぁっ…"
             },
             {
               "id": "node_06",
@@ -6873,7 +7083,7 @@
               "id": "node_07",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "んああっ…！"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
@@ -6905,7 +7115,7 @@
               "id": "node_03",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "あっ、あっ、あっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_04",
@@ -6930,10 +7140,16 @@
               "id": "node_07",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "いやあああああああ"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
+              "speaker": "アーディス",
+              "speakerImageId": "campaign_knight_frightened",
+              "text": "はぁ……。注がれた……。お腹の奥が、熱くて重い……。現実を数えている……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐるっ……がうっ！"
@@ -6960,6 +7176,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "アーディス",
+              "speakerImageId": "campaign_knight_frightened",
+              "text": "んんっ……"
+            },
+            {
+              "id": "node_04",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
               "text": "私はまだ、ここにいる……迎えを、待っている……"
@@ -7000,7 +7222,7 @@
               "id": "node_05",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "らめぇ…"
+              "text": "っ、あ、だめ……っ"
             },
             {
               "id": "node_06",
@@ -7023,6 +7245,12 @@
             },
             {
               "id": "node_09",
+              "speaker": "アーディス",
+              "speakerImageId": "campaign_knight_frightened",
+              "text": "…………。……中に、熱が残ってる……。静かな場所が、懐かしい……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐひっ、ぐひひ……"
@@ -7063,7 +7291,7 @@
               "id": "node_05",
               "speaker": "アーディス",
               "speakerImageId": "campaign_knight_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -7291,7 +7519,7 @@
               "id": "node_05",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "いやっ、いやっ、あっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_06",
@@ -7304,13 +7532,19 @@
               "id": "node_07",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "んああっ…！"
+              "text": "いやぁぁぁっ…！！"
             },
             {
               "id": "node_08",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
               "text": "はぁ……。身体に、熱が残ったね……。くっ……。笑って誤魔化せないのは、久しぶりだな……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "メイファ",
+              "speakerImageId": "campaign_maid_frightened",
+              "text": "くっ…"
             }
           ]
         },
@@ -7336,7 +7570,7 @@
               "id": "node_03",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "んっ、んっ、あっ…！"
+              "text": "んあっ…"
             },
             {
               "id": "node_04",
@@ -7348,7 +7582,7 @@
               "id": "node_05",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "い、たい…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -7361,10 +7595,22 @@
               "id": "node_07",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "いぐううううう"
+              "text": "いやぁぁぁっ…！！"
             },
             {
               "id": "node_08",
+              "speaker": "メイファ",
+              "speakerImageId": "campaign_maid_frightened",
+              "text": "はぁ……。身体が、熱を覚えていくよ……。皆は、私が消えた理由に気づいたかな……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "メイファ",
+              "speakerImageId": "campaign_maid_frightened",
+              "text": "くっ…"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐるるる……"
@@ -7393,7 +7639,7 @@
               "id": "node_03",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "いやっ…！"
+              "text": "ふっ…"
             },
             {
               "id": "node_04",
@@ -7405,7 +7651,7 @@
               "id": "node_05",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "あっあっあっ…！"
+              "text": "んあっ…"
             },
             {
               "id": "node_06",
@@ -7418,10 +7664,22 @@
               "id": "node_07",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "いやぁぁぁぁぁ！！"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
+              "speaker": "メイファ",
+              "speakerImageId": "campaign_maid_frightened",
+              "text": "熱が奥に残った……。お腹が、重くてどくどくしてる……。これ、確実に孕ませに来てるね……怖いな……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "メイファ",
+              "speakerImageId": "campaign_maid_frightened",
+              "text": "…くっ…"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "げぎゃっ、げぎゃっ！"
@@ -7450,7 +7708,7 @@
               "id": "node_03",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "いやっ、いやっ、あっ…！"
+              "text": "あんっ…！"
             },
             {
               "id": "node_04",
@@ -7462,7 +7720,7 @@
               "id": "node_05",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、やぁ…っ"
             },
             {
               "id": "node_06",
@@ -7475,13 +7733,19 @@
               "id": "node_07",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "いやあああああああ"
+              "text": "あああああっ…！"
             },
             {
               "id": "node_08",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
               "text": "はぁ……。注がれた分、お腹が重い……。奥に熱が残って……。現実は、思っていたより重いね……"
+            },
+            {
+              "id": "node_09",
+              "speaker": "メイファ",
+              "speakerImageId": "campaign_maid_frightened",
+              "text": "…くっ…"
             }
           ]
         },
@@ -7505,6 +7769,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "メイファ",
+              "speakerImageId": "campaign_maid_frightened",
+              "text": "くっ…！"
+            },
+            {
+              "id": "node_04",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
               "text": "私はまだ、ここにいるよ……迎えは、まだかな……"
@@ -7545,7 +7815,7 @@
               "id": "node_05",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "らめぇ…"
+              "text": "っ、あ、だめ……っ"
             },
             {
               "id": "node_06",
@@ -7608,7 +7878,7 @@
               "id": "node_05",
               "speaker": "メイファ",
               "speakerImageId": "campaign_maid_frightened",
-              "text": "い、たい…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -7824,7 +8094,7 @@
               "id": "node_03",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "ひっく…"
+              "text": "すっ…はっ…"
             },
             {
               "id": "node_04",
@@ -7836,7 +8106,7 @@
               "id": "node_05",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "あんっ、あんっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_06",
@@ -7849,10 +8119,16 @@
               "id": "node_07",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "いぐううううう"
+              "text": "いやぁぁぁぁぁ！！"
             },
             {
               "id": "node_08",
+              "speaker": "シルヴィ",
+              "speakerImageId": "campaign_thief_frightened",
+              "text": "はぁ……。身体に、熱が残りました……。声が、届きません……。外が、遠い……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐりゅりゅ……"
@@ -7881,7 +8157,7 @@
               "id": "node_03",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "はぁ…はぁ…あっ…！"
+              "text": "えっく…あっ…"
             },
             {
               "id": "node_04",
@@ -7893,7 +8169,7 @@
               "id": "node_05",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -7906,7 +8182,7 @@
               "id": "node_07",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "ひゃあああっ…！"
+              "text": "いやぁぁぁぁぁ！！"
             },
             {
               "id": "node_08",
@@ -7938,7 +8214,7 @@
               "id": "node_03",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "いやっ…！"
+              "text": "ひっく…"
             },
             {
               "id": "node_04",
@@ -7950,7 +8226,7 @@
               "id": "node_05",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "はぁんっ…"
+              "text": "えっく…あっ…"
             },
             {
               "id": "node_06",
@@ -7963,7 +8239,7 @@
               "id": "node_07",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "いやぁぁぁぁぁ！！"
+              "text": "いぐううううう"
             },
             {
               "id": "node_08",
@@ -7995,7 +8271,7 @@
               "id": "node_03",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "あんっ、あんっ…！"
+              "text": "ひっ…く、あっ…"
             },
             {
               "id": "node_04",
@@ -8007,7 +8283,7 @@
               "id": "node_05",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "やめ…て…っ"
+              "text": "い、やぁ…っ"
             },
             {
               "id": "node_06",
@@ -8020,7 +8296,7 @@
               "id": "node_07",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "いやあああああああ"
+              "text": "いぐううううう"
             },
             {
               "id": "node_08",
@@ -8050,6 +8326,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "シルヴィ",
+              "speakerImageId": "campaign_thief_frightened",
+              "text": "ひっ…！"
+            },
+            {
+              "id": "node_04",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
               "text": "私はまだ、ここにいます……迎えは、まだですか……"
@@ -8090,7 +8372,7 @@
               "id": "node_05",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "い、たい…っ"
+              "text": "い、やだ……っ"
             },
             {
               "id": "node_06",
@@ -8103,7 +8385,7 @@
               "id": "node_07",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "いやああああ……！"
+              "text": "うああぁ……！"
             },
             {
               "id": "node_08",
@@ -8141,7 +8423,7 @@
               "id": "node_03",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "…あ…あ…"
+              "text": "っ、は、あ……っ"
             },
             {
               "id": "node_04",
@@ -8153,7 +8435,7 @@
               "id": "node_05",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "い、やぁ…っ"
+              "text": "らめぇ…"
             },
             {
               "id": "node_06",
@@ -8166,7 +8448,7 @@
               "id": "node_07",
               "speaker": "シルヴィ",
               "speakerImageId": "campaign_thief_frightened",
-              "text": "あああああっ……！"
+              "text": "いやああああ……！"
             },
             {
               "id": "node_08",
@@ -8176,6 +8458,12 @@
             },
             {
               "id": "node_09",
+              "speaker": "シルヴィ",
+              "speakerImageId": "campaign_thief_frightened",
+              "text": "…………。……お腹が、重くて熱い……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐりゅりゅ……"
@@ -8369,7 +8657,7 @@
               "id": "node_03",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "んっ…"
+              "text": "すっ…はっ…"
             },
             {
               "id": "node_04",
@@ -8381,7 +8669,7 @@
               "id": "node_05",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "んんっ……"
+              "text": "んぁっ…"
             },
             {
               "id": "node_06",
@@ -8394,7 +8682,7 @@
               "id": "node_07",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "んああっ…！"
+              "text": "んああああっ…！！"
             },
             {
               "id": "node_08",
@@ -8426,7 +8714,7 @@
               "id": "node_03",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "んっ…あんっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_04",
@@ -8451,7 +8739,7 @@
               "id": "node_07",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "いやあああああああ"
+              "text": "んああああっ…！！"
             },
             {
               "id": "node_08",
@@ -8483,7 +8771,7 @@
               "id": "node_03",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "…っ…"
+              "text": "…んっ……っ"
             },
             {
               "id": "node_04",
@@ -8495,7 +8783,7 @@
               "id": "node_05",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "んっ、んっ、あっ…！"
+              "text": "あっ、あっ…！"
             },
             {
               "id": "node_06",
@@ -8508,7 +8796,7 @@
               "id": "node_07",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "んああああっ…！"
+              "text": "いぐううううう"
             },
             {
               "id": "node_08",
@@ -8540,7 +8828,7 @@
               "id": "node_03",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "んんっ……"
+              "text": "んっ…あんっ…！"
             },
             {
               "id": "node_04",
@@ -8552,7 +8840,7 @@
               "id": "node_05",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "らめぇ…"
+              "text": "っ、あ、だめ……っ"
             },
             {
               "id": "node_06",
@@ -8565,10 +8853,16 @@
               "id": "node_07",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
-              "text": "あああああっ…！"
+              "text": "いぐううううう"
             },
             {
               "id": "node_08",
+              "speaker": "リーリア",
+              "speakerImageId": "campaign_princess_frightened",
+              "text": "はぁ……。お腹が重い……。奥に、熱が残って……。これが、現実の正体……"
+            },
+            {
+              "id": "node_09",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "ぐひっ、ぐひひ……"
@@ -8595,6 +8889,12 @@
             },
             {
               "id": "node_03",
+              "speaker": "リーリア",
+              "speakerImageId": "campaign_princess_frightened",
+              "text": "んんっ……"
+            },
+            {
+              "id": "node_04",
               "speaker": "リーリア",
               "speakerImageId": "campaign_princess_frightened",
               "text": "皆よ……。私はまだ、ここにいます……どうか、忘れないで……"
@@ -8658,6 +8958,12 @@
             },
             {
               "id": "node_09",
+              "speaker": "リーリア",
+              "speakerImageId": "campaign_princess_frightened",
+              "text": "…………。……中に、熱が残ってる……。私は、まだ……"
+            },
+            {
+              "id": "node_10",
               "speaker": "ゴブリン",
               "speakerImageId": "goblin_warrior",
               "text": "がうっ、がうっ！"
@@ -8798,7 +9104,7 @@
           "id": "node_03",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "ひっ…！",
+          "text": "ひっく…",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -8812,7 +9118,7 @@
           "id": "node_05",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "はぁ…はぁ…あっ…！",
+          "text": "ひっく、ひっく…いやぁ…",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -8827,7 +9133,7 @@
           "id": "node_07",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "いやあああああああ",
+          "text": "いぐううううう",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -8873,7 +9179,7 @@
           "id": "node_03",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -8887,7 +9193,7 @@
           "id": "node_05",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、やぁ…っ",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -8902,7 +9208,7 @@
           "id": "node_07",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "あああああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -8948,7 +9254,7 @@
           "id": "node_03",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "ひっく…",
+          "text": "ひっ…！",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -8962,7 +9268,7 @@
           "id": "node_05",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "あんっ、あんっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -8977,7 +9283,7 @@
           "id": "node_07",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "いぐううううう",
+          "text": "いやあああああああ",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -9023,7 +9329,7 @@
           "id": "node_03",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "はぁ…はぁ…あっ…！",
+          "text": "えっく…あっ…",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -9037,7 +9343,7 @@
           "id": "node_05",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "らめぇ…",
+          "text": "たすけ…て…",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -9052,11 +9358,18 @@
           "id": "node_07",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "ひゃあああっ…！",
+          "text": "いやあああああああ",
           "eventCgId": "village_adult_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "はぁ……。また注がれた……お腹、重くて熱い……私、どうなっちゃうの……",
+          "eventCgId": "village_adult_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "がうっ、がうっ！",
@@ -9085,6 +9398,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "ひっく…",
+          "eventCgId": "birth_village_girl_01"
+        },
+        {
+          "id": "node_04",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
           "text": "まだ、誰も来ない……。もう、何日経ったんだろう……",
@@ -9139,7 +9459,7 @@
           "id": "node_03",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "やっ…やめ…！",
+          "text": "すっ…はっ…",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -9168,7 +9488,7 @@
           "id": "node_07",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "あああああっ…！",
+          "text": "んああっ…！",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -9176,6 +9496,13 @@
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
           "text": "はぁ、はぁ……。身体が、まだ熱い……。泣いてなんか、いない……私は、まだ折れてない……",
+          "eventCgId": "village_adult_02_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02_frightened",
+          "text": "くっ…",
           "eventCgId": "village_adult_02_frightened"
         }
       ]
@@ -9228,7 +9555,7 @@
           "id": "node_05",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "らめぇ…",
+          "text": "っ、あ、だめ……っ",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -9248,6 +9575,20 @@
         },
         {
           "id": "node_08",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02_frightened",
+          "text": "はぁ……。あれだけされて……身体が勝手に、熱を覚えてる……。誰か……気づいて……",
+          "eventCgId": "village_adult_02_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02_frightened",
+          "text": "くっ…",
+          "eventCgId": "village_adult_02_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "がうっ、がうっ！",
@@ -9289,7 +9630,7 @@
           "id": "node_03",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "んっ…！",
+          "text": "くっ…！",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -9303,7 +9644,7 @@
           "id": "node_05",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "んっんっんっ",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -9318,11 +9659,25 @@
           "id": "node_07",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "いぐううううう",
+          "text": "いやぁぁぁっ…！！",
           "eventCgId": "village_adult_02_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02_frightened",
+          "text": "くっ……！　こんなに注いで……お腹の奥が、熱くて重い……私の身体を、巣の道具に……",
+          "eventCgId": "village_adult_02_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02_frightened",
+          "text": "…くっ…",
+          "eventCgId": "village_adult_02_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐおお……",
@@ -9364,7 +9719,7 @@
           "id": "node_03",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "あんっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -9378,7 +9733,7 @@
           "id": "node_05",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "い、たい…っ",
+          "text": "らめぇ…",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -9393,7 +9748,7 @@
           "id": "node_07",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "いやぁぁぁぁぁ！！",
+          "text": "いやぁぁぁっ…！！",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -9401,6 +9756,13 @@
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
           "text": "はぁ……はぁ……。お腹が、熱い……。注がれた分だけ、重くて……これが、あんたたちのやり方なのね……",
+          "eventCgId": "village_adult_02_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02_frightened",
+          "text": "…くっ…",
           "eventCgId": "village_adult_02_frightened"
         }
       ]
@@ -9426,6 +9788,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "リタ",
+          "speakerImageId": "village_adult_02_frightened",
+          "text": "はっ…はっ…",
+          "eventCgId": "birth_village_girl_02"
+        },
+        {
+          "id": "node_04",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
           "text": "お願い……。誰か、気づいて……。私は、まだここにいる……",
@@ -9480,7 +9849,7 @@
           "id": "node_03",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "…んっ……っ",
+          "text": "ふっ…んっ…",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9494,7 +9863,7 @@
           "id": "node_05",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "んっ…あんっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9514,6 +9883,13 @@
         },
         {
           "id": "node_08",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult_frightened",
+          "text": "はぁ……。身体に、熱が残ります……。声も、届きません……。それでも、私はまだ、ここにいます……",
+          "eventCgId": "apprentice_adventurer_adult_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "がうっ、がうっ！",
@@ -9555,7 +9931,7 @@
           "id": "node_03",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "あっあっあっあっ",
+          "text": "んぁっ…",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9584,7 +9960,7 @@
           "id": "node_07",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "いぐううううう",
+          "text": "あああああっ…！",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9630,7 +10006,7 @@
           "id": "node_03",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "んっ…",
+          "text": "すっ…はっ…",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9644,7 +10020,7 @@
           "id": "node_05",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "んんっ……",
+          "text": "んぁっ…",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9659,7 +10035,7 @@
           "id": "node_07",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "んああっ…！",
+          "text": "んああああっ…！！",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9705,7 +10081,7 @@
           "id": "node_03",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "んっ…あんっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9734,7 +10110,7 @@
           "id": "node_07",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "いやあああああああ",
+          "text": "んああああっ…！！",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -9767,6 +10143,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult_frightened",
+          "text": "すっ…はっ…",
+          "eventCgId": "birth_adventurer_apprentice"
+        },
+        {
+          "id": "node_04",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
           "text": "私はまだ、ここにいます……見捨てないで……",
@@ -9821,7 +10204,7 @@
           "id": "node_03",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "いやっ…！",
+          "text": "…っ…はぁ…",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -9835,7 +10218,7 @@
           "id": "node_05",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "あんっ…！",
+          "text": "あっあっあっあっ",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -9850,11 +10233,18 @@
           "id": "node_07",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "いやぁぁぁぁぁ！！",
+          "text": "いやあああああああ",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice_frightened",
+          "text": "はぁ……はぁ……。中、熱い……。話に聞いてたのと、ぜんっぜん違う……身体が、勝手に震えて……怖いよぉ……",
+          "eventCgId": "campaign_mage_apprentice_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐりゅりゅ……",
@@ -9896,7 +10286,7 @@
           "id": "node_03",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "んっんっんっ",
+          "text": "はぁんっ…",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -9910,7 +10300,7 @@
           "id": "node_05",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、たい…っ",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -9925,7 +10315,7 @@
           "id": "node_07",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "いやあああああああ",
+          "text": "あああああっ…！",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -9971,7 +10361,7 @@
           "id": "node_03",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "やっ…やめ…！",
+          "text": "ひっ…！",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -9985,7 +10375,7 @@
           "id": "node_05",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "はぁんっ…",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -10000,7 +10390,7 @@
           "id": "node_07",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "あああああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -10046,7 +10436,7 @@
           "id": "node_03",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "あんっ…！",
+          "text": "あっ…はっ…んっ…",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -10075,7 +10465,7 @@
           "id": "node_07",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "んああっ…！",
+          "text": "ひゃあああっ…！",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -10108,6 +10498,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice_frightened",
+          "text": "はっ…はっ…",
+          "eventCgId": "birth_mage_apprentice"
+        },
+        {
+          "id": "node_04",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
           "text": "誰か……。あたし、まだここにいるよ……迎えに、来て……",
@@ -10162,7 +10559,7 @@
           "id": "node_03",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "んっ…あっ…",
+          "text": "…んっ",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10176,7 +10573,7 @@
           "id": "node_05",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "んっ…あんっ…！",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10191,7 +10588,7 @@
           "id": "node_07",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "いぐううううう",
+          "text": "いやあああああああ",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10237,7 +10634,7 @@
           "id": "node_03",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "はぁ…はぁ…あっ…！",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10251,7 +10648,7 @@
           "id": "node_05",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10266,7 +10663,7 @@
           "id": "node_07",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "んああっ…！",
+          "text": "いやあああああああ",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10312,7 +10709,7 @@
           "id": "node_03",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "あっ…！",
+          "text": "ふっ…んっ…",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10341,7 +10738,7 @@
           "id": "node_07",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "いやあああああああ",
+          "text": "あああああっ…！",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10387,7 +10784,7 @@
           "id": "node_03",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -10416,11 +10813,18 @@
           "id": "node_07",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "んああああっ…！",
+          "text": "あああああっ…！",
           "eventCgId": "town_adult_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult_frightened",
+          "text": "はぁ……。注がれた分だけ、お腹が重い……。熱くて、どくどくして……これが現実、なんですね……",
+          "eventCgId": "town_adult_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐるっ……がうっ！",
@@ -10449,6 +10853,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult_frightened",
+          "text": "んんっ……",
+          "eventCgId": "birth_town_girl_01"
+        },
+        {
+          "id": "node_04",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
           "text": "誰か……。暖かい明かりが、恋しい……。もう、遠い話ですね……",
@@ -10503,7 +10914,7 @@
           "id": "node_03",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "んっ…あっ…",
+          "text": "すっ…はっ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -10517,7 +10928,7 @@
           "id": "node_05",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "あっ…はっ…んっ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -10578,7 +10989,7 @@
           "id": "node_03",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "いやっ、いやっ、あっ…！",
+          "text": "あんっ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -10612,6 +11023,13 @@
         },
         {
           "id": "node_08",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02_frightened",
+          "text": "はぁ、はぁ……。身体が、熱を覚えちゃってる……。誰か、あたしがいないって気づいてる……？",
+          "eventCgId": "campaign_town_02_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐるっ……がうっ！",
@@ -10653,7 +11071,7 @@
           "id": "node_03",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "ひっ…！",
+          "text": "はっ…はっ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -10667,7 +11085,7 @@
           "id": "node_05",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "はぁ…はぁ…あっ…！",
+          "text": "あんっ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -10687,6 +11105,13 @@
         },
         {
           "id": "node_08",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02_frightened",
+          "text": "うぅ……。中、すごい熱い……どくどくしてる……。これ、本気で孕ませに来てる……",
+          "eventCgId": "campaign_town_02_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ががっ、がががっ！",
@@ -10728,7 +11153,7 @@
           "id": "node_03",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "あん、あんっ…！",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -10742,7 +11167,7 @@
           "id": "node_05",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "い、たい…っ",
+          "text": "きも、ちぃ…っ",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -10790,6 +11215,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "ティア",
+          "speakerImageId": "campaign_town_02_frightened",
+          "text": "はっ…はっ…",
+          "eventCgId": "birth_town_girl_02"
+        },
+        {
+          "id": "node_04",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
           "text": "誰か……。暖かい明かり、もう一度見たいな……",
@@ -10844,7 +11276,7 @@
           "id": "node_03",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "あっ…！",
+          "text": "ふっ…",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -10858,7 +11290,7 @@
           "id": "node_05",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -10873,7 +11305,7 @@
           "id": "node_07",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "いやあああああああ",
+          "text": "あああああっ…！",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -10881,6 +11313,13 @@
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
           "text": "はぁ、はぁ……。身体に、熱が残る……。くっ……。私の意地まで、奪えるものか……！",
+          "eventCgId": "adventurer_adult_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult_frightened",
+          "text": "はぁ…はぁ…くっ…",
           "eventCgId": "adventurer_adult_frightened"
         }
       ]
@@ -10919,7 +11358,7 @@
           "id": "node_03",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -10933,7 +11372,7 @@
           "id": "node_05",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、やぁ…っ",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -10956,6 +11395,13 @@
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
           "text": "はぁ、はぁ……。身体が、熱を覚えていく……。皆は、無事に逃げられたはず……それだけでいい……",
+          "eventCgId": "adventurer_adult_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult_frightened",
+          "text": "はぁ…はぁ…くっ…",
           "eventCgId": "adventurer_adult_frightened"
         }
       ]
@@ -10994,7 +11440,7 @@
           "id": "node_03",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "くっ…！",
+          "text": "はっ…はっ…",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -11008,7 +11454,7 @@
           "id": "node_05",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "いやっ、いやっ、あっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -11023,7 +11469,7 @@
           "id": "node_07",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "んああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -11031,6 +11477,13 @@
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
           "text": "くっ……！　奥に、熱が……！　注がれた分、お腹が重くて……これが奴らの増え方か……！",
+          "eventCgId": "adventurer_adult_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult_frightened",
+          "text": "くっ…",
           "eventCgId": "adventurer_adult_frightened"
         }
       ]
@@ -11069,7 +11522,7 @@
           "id": "node_03",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "んあっ…",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -11083,7 +11536,7 @@
           "id": "node_05",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "い、やぁ…っ",
+          "text": "やめ…て…っ",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -11103,6 +11556,20 @@
         },
         {
           "id": "node_08",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult_frightened",
+          "text": "はぁ……はぁ……。注がれた……。お腹の奥が、熱くて重い……。現実を教えてくる……",
+          "eventCgId": "adventurer_adult_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult_frightened",
+          "text": "くっ…",
+          "eventCgId": "adventurer_adult_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "げっ、げげっ！",
@@ -11131,6 +11598,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult_frightened",
+          "text": "はっ…はっ…",
+          "eventCgId": "birth_swordswoman"
+        },
+        {
+          "id": "node_04",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
           "text": "私はまだ、落ちていない……迎えは、まだか……",
@@ -11185,7 +11659,7 @@
           "id": "node_03",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "…っ…",
+          "text": "ふっ…んっ…",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11199,7 +11673,7 @@
           "id": "node_05",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11219,6 +11693,13 @@
         },
         {
           "id": "node_08",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage_frightened",
+          "text": "はぁ、はぁ……。身体に、熱が残りますわ……。くっ……。こんな目に遭うなんて、思ってもみませんでしたわ……",
+          "eventCgId": "campaign_mage_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "うぐっ、ぐおっ！",
@@ -11260,7 +11741,7 @@
           "id": "node_03",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "んんっ……",
+          "text": "んぁっ…",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11289,7 +11770,7 @@
           "id": "node_07",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "いぐううううう",
+          "text": "あああああっ…！",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11335,7 +11816,7 @@
           "id": "node_03",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "んっ…あっ…",
+          "text": "すっ…はっ…",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11349,7 +11830,7 @@
           "id": "node_05",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "んぁっ…",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11364,7 +11845,7 @@
           "id": "node_07",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "んああっ…！",
+          "text": "んああああっ…！！",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11410,7 +11891,7 @@
           "id": "node_03",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11439,7 +11920,7 @@
           "id": "node_07",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "いやあああああああ",
+          "text": "んああああっ…！！",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -11472,6 +11953,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage_frightened",
+          "text": "すっ…はっ…",
+          "eventCgId": "birth_mage"
+        },
+        {
+          "id": "node_04",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
           "text": "誰か……。暖かい明かりが、遠いですわ……",
@@ -11526,7 +12014,7 @@
           "id": "node_03",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "…んっ……っ",
+          "text": "ふっ…んっ…",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -11540,7 +12028,7 @@
           "id": "node_05",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "んっ…あんっ…！",
+          "text": "んぁっ…",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -11555,7 +12043,7 @@
           "id": "node_07",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "んああっ…！",
+          "text": "あああああっ…！",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -11601,7 +12089,7 @@
           "id": "node_03",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "あっあっあっあっ",
+          "text": "あっ、あっ…！",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -11630,11 +12118,18 @@
           "id": "node_07",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "いやあああああああ",
+          "text": "あああああっ…！",
           "eventCgId": "sister_adult_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult_frightened",
+          "text": "はぁ……。身体が、熱を覚えてしまって……。皆は、無事かしら……。心配で、眠れません……",
+          "eventCgId": "sister_adult_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "がうっ、がうっ！",
@@ -11676,7 +12171,7 @@
           "id": "node_03",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "んっ…",
+          "text": "すっ…はっ…",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -11690,7 +12185,7 @@
           "id": "node_05",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "んんっ……",
+          "text": "あっ、あっ…！",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -11705,11 +12200,18 @@
           "id": "node_07",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "んああああっ…！",
+          "text": "んああああっ…！！",
           "eventCgId": "sister_adult_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult_frightened",
+          "text": "熱い……。奥に注がれました……。お腹が、重くて熱くて……私のお腹が、巣のために……",
+          "eventCgId": "sister_adult_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐおお……",
@@ -11780,7 +12282,7 @@
           "id": "node_07",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "あああああっ…！",
+          "text": "んああああっ…！！",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -11813,6 +12315,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "セレス",
+          "speakerImageId": "sister_adult_frightened",
+          "text": "すっ…はっ…",
+          "eventCgId": "birth_sister"
+        },
+        {
+          "id": "node_04",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
           "text": "皆さん……。私はまだ、ここにいます……忘れないで……",
@@ -11867,7 +12376,7 @@
           "id": "node_03",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "ひっく…",
+          "text": "すっ…はっ…",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -11881,7 +12390,7 @@
           "id": "node_05",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "あんっ、あんっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -11896,11 +12405,18 @@
           "id": "node_07",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "いぐううううう",
+          "text": "いやぁぁぁぁぁ！！",
           "eventCgId": "campaign_thief_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief_frightened",
+          "text": "はぁ……。身体に、熱が残りました……。声が、届きません……。外が、遠い……",
+          "eventCgId": "campaign_thief_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐりゅりゅ……",
@@ -11942,7 +12458,7 @@
           "id": "node_03",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "はぁ…はぁ…あっ…！",
+          "text": "えっく…あっ…",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -11956,7 +12472,7 @@
           "id": "node_05",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -11971,7 +12487,7 @@
           "id": "node_07",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "ひゃあああっ…！",
+          "text": "いやぁぁぁぁぁ！！",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -12017,7 +12533,7 @@
           "id": "node_03",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "いやっ…！",
+          "text": "ひっく…",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -12031,7 +12547,7 @@
           "id": "node_05",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "はぁんっ…",
+          "text": "えっく…あっ…",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -12046,7 +12562,7 @@
           "id": "node_07",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "いやぁぁぁぁぁ！！",
+          "text": "いぐううううう",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -12092,7 +12608,7 @@
           "id": "node_03",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "あんっ、あんっ…！",
+          "text": "ひっ…く、あっ…",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -12106,7 +12622,7 @@
           "id": "node_05",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、やぁ…っ",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -12121,7 +12637,7 @@
           "id": "node_07",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "いやあああああああ",
+          "text": "いぐううううう",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -12154,6 +12670,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief_frightened",
+          "text": "ひっ…！",
+          "eventCgId": "birth_thief"
+        },
+        {
+          "id": "node_04",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
           "text": "私はまだ、ここにいます……迎えは、まだですか……",
@@ -12222,7 +12745,7 @@
           "id": "node_05",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "いやっ、いやっ、あっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12237,7 +12760,7 @@
           "id": "node_07",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "んああっ…！",
+          "text": "いやぁぁぁっ…！！",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12245,6 +12768,13 @@
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
           "text": "はぁ……。身体に、熱が残ったね……。くっ……。笑って誤魔化せないのは、久しぶりだな……",
+          "eventCgId": "campaign_maid_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid_frightened",
+          "text": "くっ…",
           "eventCgId": "campaign_maid_frightened"
         }
       ]
@@ -12283,7 +12813,7 @@
           "id": "node_03",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "んあっ…",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12297,7 +12827,7 @@
           "id": "node_05",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "い、たい…っ",
+          "text": "らめぇ…",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12312,11 +12842,25 @@
           "id": "node_07",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "いぐううううう",
+          "text": "いやぁぁぁっ…！！",
           "eventCgId": "campaign_maid_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid_frightened",
+          "text": "はぁ……。身体が、熱を覚えていくよ……。皆は、私が消えた理由に気づいたかな……",
+          "eventCgId": "campaign_maid_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid_frightened",
+          "text": "くっ…",
+          "eventCgId": "campaign_maid_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐるるる……",
@@ -12358,7 +12902,7 @@
           "id": "node_03",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "いやっ…！",
+          "text": "ふっ…",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12372,7 +12916,7 @@
           "id": "node_05",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "あっあっあっ…！",
+          "text": "んあっ…",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12387,11 +12931,25 @@
           "id": "node_07",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "いやぁぁぁぁぁ！！",
+          "text": "あああああっ…！",
           "eventCgId": "campaign_maid_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid_frightened",
+          "text": "熱が奥に残った……。お腹が、重くてどくどくしてる……。これ、確実に孕ませに来てるね……怖いな……",
+          "eventCgId": "campaign_maid_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid_frightened",
+          "text": "…くっ…",
+          "eventCgId": "campaign_maid_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "げぎゃっ、げぎゃっ！",
@@ -12433,7 +12991,7 @@
           "id": "node_03",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "いやっ、いやっ、あっ…！",
+          "text": "あんっ…！",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12447,7 +13005,7 @@
           "id": "node_05",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、やぁ…っ",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12462,7 +13020,7 @@
           "id": "node_07",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "いやあああああああ",
+          "text": "あああああっ…！",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -12470,6 +13028,13 @@
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
           "text": "はぁ……。注がれた分、お腹が重い……。奥に熱が残って……。現実は、思っていたより重いね……",
+          "eventCgId": "campaign_maid_frightened"
+        },
+        {
+          "id": "node_09",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid_frightened",
+          "text": "…くっ…",
           "eventCgId": "campaign_maid_frightened"
         }
       ]
@@ -12495,6 +13060,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "メイファ",
+          "speakerImageId": "campaign_maid_frightened",
+          "text": "くっ…！",
+          "eventCgId": "birth_maid"
+        },
+        {
+          "id": "node_04",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
           "text": "私はまだ、ここにいるよ……迎えは、まだかな……",
@@ -12549,7 +13121,7 @@
           "id": "node_03",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "んっ…あっ…",
+          "text": "…んっ",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12563,7 +13135,7 @@
           "id": "node_05",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12578,7 +13150,7 @@
           "id": "node_07",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "あああああっ…！",
+          "text": "いやあああああああ",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12624,7 +13196,7 @@
           "id": "node_03",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "んぁっ…",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12638,7 +13210,7 @@
           "id": "node_05",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12653,7 +13225,7 @@
           "id": "node_07",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "いぐううううう",
+          "text": "いやあああああああ",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12699,7 +13271,7 @@
           "id": "node_03",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "あっ…！",
+          "text": "ふっ…んっ…",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12713,7 +13285,7 @@
           "id": "node_05",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "はぁ…はぁ…あっ…！",
+          "text": "んぁっ…",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12728,7 +13300,7 @@
           "id": "node_07",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "んああっ…！",
+          "text": "あああああっ…！",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12774,7 +13346,7 @@
           "id": "node_03",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -12803,11 +13375,18 @@
           "id": "node_07",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "いやあああああああ",
+          "text": "あああああっ…！",
           "eventCgId": "campaign_knight_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight_frightened",
+          "text": "はぁ……。注がれた……。お腹の奥が、熱くて重い……。現実を数えている……",
+          "eventCgId": "campaign_knight_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐるっ……がうっ！",
@@ -12836,6 +13415,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight_frightened",
+          "text": "んんっ……",
+          "eventCgId": "birth_knight"
+        },
+        {
+          "id": "node_04",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
           "text": "私はまだ、ここにいる……迎えを、待っている……",
@@ -12890,7 +13476,7 @@
           "id": "node_03",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んっ…",
+          "text": "すっ…はっ…",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -12904,7 +13490,7 @@
           "id": "node_05",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んんっ……",
+          "text": "んぁっ…",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -12919,7 +13505,7 @@
           "id": "node_07",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んああっ…！",
+          "text": "んああああっ…！！",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -12965,7 +13551,7 @@
           "id": "node_03",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んっ…あんっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -12994,7 +13580,7 @@
           "id": "node_07",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "いやあああああああ",
+          "text": "んああああっ…！！",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -13040,7 +13626,7 @@
           "id": "node_03",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "…っ…",
+          "text": "…んっ……っ",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -13054,7 +13640,7 @@
           "id": "node_05",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "あっ、あっ…！",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -13069,7 +13655,7 @@
           "id": "node_07",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んああああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -13115,7 +13701,7 @@
           "id": "node_03",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んんっ……",
+          "text": "んっ…あんっ…！",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -13129,7 +13715,7 @@
           "id": "node_05",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "らめぇ…",
+          "text": "っ、あ、だめ……っ",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -13144,11 +13730,18 @@
           "id": "node_07",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "あああああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "campaign_princess_frightened"
         },
         {
           "id": "node_08",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess_frightened",
+          "text": "はぁ……。お腹が重い……。奥に、熱が残って……。これが、現実の正体……",
+          "eventCgId": "campaign_princess_frightened"
+        },
+        {
+          "id": "node_09",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐひっ、ぐひひ……",
@@ -13177,6 +13770,13 @@
         },
         {
           "id": "node_03",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess_frightened",
+          "text": "んんっ……",
+          "eventCgId": "birth_princess"
+        },
+        {
+          "id": "node_04",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
           "text": "皆よ……。私はまだ、ここにいます……どうか、忘れないで……",
@@ -13337,7 +13937,7 @@
           "id": "node_05",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -13364,6 +13964,13 @@
         },
         {
           "id": "node_09",
+          "speaker": "ミナ",
+          "speakerImageId": "village_adult_frightened",
+          "text": "…………。……熱いのが、中に残ってる……。早く、終わって……もう……",
+          "eventCgId": "village_adult_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "げぎゃっ、げぎゃっ！",
@@ -13421,7 +14028,7 @@
           "id": "node_05",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、やぁ…っ",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -13436,7 +14043,7 @@
           "id": "node_07",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "いやああああ……！",
+          "text": "うああぁ……！",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -13505,7 +14112,7 @@
           "id": "node_05",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "い、やぁ…っ",
+          "text": "やめ…て…っ",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -13589,7 +14196,7 @@
           "id": "node_05",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "らめぇ…",
+          "text": "っ、あ、だめ……っ",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -13673,7 +14280,7 @@
           "id": "node_05",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -13784,6 +14391,13 @@
         },
         {
           "id": "node_09",
+          "speaker": "カノン",
+          "speakerImageId": "apprentice_adventurer_adult_frightened",
+          "text": "…………。……お腹、重い……。熱いのが、中に……",
+          "eventCgId": "apprentice_adventurer_adult_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "がうっ、がうっ！",
@@ -13827,7 +14441,7 @@
           "id": "node_03",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "あっ…あ…",
+          "text": "あっ…あっ…",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -13841,7 +14455,7 @@
           "id": "node_05",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "い、たい…っ",
+          "text": "きも、ちぃ…っ",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -13856,14 +14470,14 @@
           "id": "node_07",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "あああああっ……！",
+          "text": "いやああああ……！",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
           "id": "node_08",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "っ…………！！",
+          "text": "あ……っ…！",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -13911,7 +14525,7 @@
           "id": "node_03",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "…んっ…あっ…",
+          "text": "…んっ…あ…",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -13925,7 +14539,7 @@
           "id": "node_05",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、たい…っ",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -13940,18 +14554,25 @@
           "id": "node_07",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "いやああああ……！",
+          "text": "あああああっ……！",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
           "id": "node_08",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "…っ、…っ…",
+          "text": "っ…………！！",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
           "id": "node_09",
+          "speaker": "ルルナ",
+          "speakerImageId": "campaign_mage_apprentice_frightened",
+          "text": "…………。……重い……。熱いのだけ、分かる……",
+          "eventCgId": "campaign_mage_apprentice_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐりゅりゅ……",
@@ -14009,7 +14630,7 @@
           "id": "node_05",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "らめぇ…",
+          "text": "っ、あ、だめ……っ",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -14036,6 +14657,13 @@
         },
         {
           "id": "node_09",
+          "speaker": "サラ",
+          "speakerImageId": "town_adult_frightened",
+          "text": "…………。……中に、熱が……。あの頃は、平和だったな……",
+          "eventCgId": "town_adult_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐひっ、ぐひひ……",
@@ -14093,7 +14721,7 @@
           "id": "node_05",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -14163,7 +14791,7 @@
           "id": "node_03",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "…あ…あ…",
+          "text": "…んっ…あ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -14177,7 +14805,7 @@
           "id": "node_05",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、やぁ…っ",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -14199,7 +14827,7 @@
           "id": "node_08",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "あ……っ…！",
+          "text": "っ…………！！",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -14247,7 +14875,7 @@
           "id": "node_03",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "あっ…あっ…",
+          "text": "…あ…あ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -14345,7 +14973,7 @@
           "id": "node_05",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "い、たい…っ",
+          "text": "らめぇ…",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -14372,6 +15000,13 @@
         },
         {
           "id": "node_09",
+          "speaker": "レイラ",
+          "speakerImageId": "adventurer_adult_frightened",
+          "text": "…………。……中に、熱が残ってる……。寒いな……。助けは、来ないか……",
+          "eventCgId": "adventurer_adult_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐおお……",
@@ -14429,7 +15064,7 @@
           "id": "node_05",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "やめ…て…っ",
+          "text": "い、やぁ…っ",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -14513,7 +15148,7 @@
           "id": "node_05",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -14624,6 +15259,13 @@
         },
         {
           "id": "node_09",
+          "speaker": "エルミナ",
+          "speakerImageId": "campaign_mage_frightened",
+          "text": "…………。……重い……。熱だけは、確かですわ……",
+          "eventCgId": "campaign_mage_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "うぐっ、ぐおっ！",
@@ -14681,7 +15323,7 @@
           "id": "node_05",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -14849,7 +15491,7 @@
           "id": "node_05",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "い、たい…っ",
+          "text": "い、やだ……っ",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -14864,7 +15506,7 @@
           "id": "node_07",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "いやああああ……！",
+          "text": "うああぁ……！",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -14919,7 +15561,7 @@
           "id": "node_03",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "…あ…あ…",
+          "text": "っ、は、あ……っ",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -14933,7 +15575,7 @@
           "id": "node_05",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -14948,7 +15590,7 @@
           "id": "node_07",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "あああああっ……！",
+          "text": "いやああああ……！",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -14960,6 +15602,13 @@
         },
         {
           "id": "node_09",
+          "speaker": "シルヴィ",
+          "speakerImageId": "campaign_thief_frightened",
+          "text": "…………。……お腹が、重くて熱い……",
+          "eventCgId": "campaign_thief_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐりゅりゅ……",
@@ -15017,7 +15666,7 @@
           "id": "node_05",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "らめぇ…",
+          "text": "っ、あ、だめ……っ",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -15101,7 +15750,7 @@
           "id": "node_05",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "い、たい…っ",
+          "text": "らめぇ…",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -15185,7 +15834,7 @@
           "id": "node_05",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "らめぇ…",
+          "text": "っ、あ、だめ……っ",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -15212,6 +15861,13 @@
         },
         {
           "id": "node_09",
+          "speaker": "アーディス",
+          "speakerImageId": "campaign_knight_frightened",
+          "text": "…………。……中に、熱が残ってる……。静かな場所が、懐かしい……",
+          "eventCgId": "campaign_knight_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "ぐひっ、ぐひひ……",
@@ -15269,7 +15925,7 @@
           "id": "node_05",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "い、やぁ…っ",
+          "text": "らめぇ…",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -15380,6 +16036,13 @@
         },
         {
           "id": "node_09",
+          "speaker": "リーリア",
+          "speakerImageId": "campaign_princess_frightened",
+          "text": "…………。……中に、熱が残ってる……。私は、まだ……",
+          "eventCgId": "campaign_princess_frightened"
+        },
+        {
+          "id": "node_10",
           "speaker": "ゴブリン",
           "speakerImageId": "goblin_warrior",
           "text": "がうっ、がうっ！",
@@ -15803,7 +16466,7 @@
           "id": "node_02",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess",
-          "text": "私を囲むとは……！　ですが、捕まった娘の運命は知っています。だから、怯えはしません……震えは、別です……",
+          "text": "私を囲むとは……！　捕まった娘がどうなるかは、知っています。怯えては、いません……震えは、別です……",
           "eventCgId": "campaign_princess"
         },
         {
@@ -15906,7 +16569,7 @@
           "id": "node_04",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "いやっ…！",
+          "text": "ひっ、ひっ…",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -15920,7 +16583,7 @@
           "id": "node_06",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "はぁんっ…",
+          "text": "ひっく、ひっく…いやぁ…",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -15935,7 +16598,7 @@
           "id": "node_08",
           "speaker": "ミナ",
           "speakerImageId": "village_adult_frightened",
-          "text": "いやあああああああ",
+          "text": "うああぁ…！",
           "eventCgId": "village_adult_frightened"
         },
         {
@@ -16144,7 +16807,7 @@
           "id": "node_04",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "やっ…やめ…！",
+          "text": "ふっ…",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -16158,7 +16821,7 @@
           "id": "node_06",
           "speaker": "リタ",
           "speakerImageId": "village_adult_02_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "あんっ…！",
           "eventCgId": "village_adult_02_frightened"
         },
         {
@@ -16382,7 +17045,7 @@
           "id": "node_04",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "いやっ…！",
+          "text": "すっ…はっ…",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -16396,7 +17059,7 @@
           "id": "node_06",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "あっあっあっあっ",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -16411,7 +17074,7 @@
           "id": "node_08",
           "speaker": "ルルナ",
           "speakerImageId": "campaign_mage_apprentice_frightened",
-          "text": "いやぁぁぁぁぁ！！",
+          "text": "いやあああああああ",
           "eventCgId": "campaign_mage_apprentice_frightened"
         },
         {
@@ -16620,7 +17283,7 @@
           "id": "node_04",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "んんっ……",
+          "text": "すっ…はっ…",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -16634,7 +17297,7 @@
           "id": "node_06",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "あっあっあっあっ",
+          "text": "んっ…あんっ…！",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -16649,7 +17312,7 @@
           "id": "node_08",
           "speaker": "サラ",
           "speakerImageId": "town_adult_frightened",
-          "text": "いぐううううう",
+          "text": "んああああっ…！！",
           "eventCgId": "town_adult_frightened"
         },
         {
@@ -16858,7 +17521,7 @@
           "id": "node_04",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "ひっく…",
+          "text": "…っ…はぁ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -16872,7 +17535,7 @@
           "id": "node_06",
           "speaker": "ティア",
           "speakerImageId": "campaign_town_02_frightened",
-          "text": "あんっ、あんっ…！",
+          "text": "あっ…はっ…んっ…",
           "eventCgId": "campaign_town_02_frightened"
         },
         {
@@ -17096,7 +17759,7 @@
           "id": "node_04",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "…っ…",
+          "text": "…んっ……っ",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -17110,7 +17773,7 @@
           "id": "node_06",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -17125,7 +17788,7 @@
           "id": "node_08",
           "speaker": "カノン",
           "speakerImageId": "apprentice_adventurer_adult_frightened",
-          "text": "あああああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "apprentice_adventurer_adult_frightened"
         },
         {
@@ -17334,7 +17997,7 @@
           "id": "node_04",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "あっ…！",
+          "text": "すっ…はっ…",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -17348,7 +18011,7 @@
           "id": "node_06",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "あっあっあっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -17363,7 +18026,7 @@
           "id": "node_08",
           "speaker": "レイラ",
           "speakerImageId": "adventurer_adult_frightened",
-          "text": "いやあああああああ",
+          "text": "んああっ…！",
           "eventCgId": "adventurer_adult_frightened"
         },
         {
@@ -17572,7 +18235,7 @@
           "id": "node_04",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "…っ…",
+          "text": "…んっ……っ",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -17586,7 +18249,7 @@
           "id": "node_06",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "んっ、んっ、あっ…！",
+          "text": "んぁっ…",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -17601,7 +18264,7 @@
           "id": "node_08",
           "speaker": "セレス",
           "speakerImageId": "sister_adult_frightened",
-          "text": "んああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "sister_adult_frightened"
         },
         {
@@ -17810,7 +18473,7 @@
           "id": "node_04",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "あっ…！",
+          "text": "…んっ……っ",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -17824,7 +18487,7 @@
           "id": "node_06",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "はぁ…はぁ…あっ…！",
+          "text": "んっ、んっ…っ",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -17839,7 +18502,7 @@
           "id": "node_08",
           "speaker": "エルミナ",
           "speakerImageId": "campaign_mage_frightened",
-          "text": "あああああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "campaign_mage_frightened"
         },
         {
@@ -18048,7 +18711,7 @@
           "id": "node_04",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "んんっ……",
+          "text": "すっ…はっ…",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -18062,7 +18725,7 @@
           "id": "node_06",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "あっあっあっあっ",
+          "text": "んっ、んっ…っ",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -18077,7 +18740,7 @@
           "id": "node_08",
           "speaker": "アーディス",
           "speakerImageId": "campaign_knight_frightened",
-          "text": "あああああっ…！",
+          "text": "んああああっ…！！",
           "eventCgId": "campaign_knight_frightened"
         },
         {
@@ -18286,7 +18949,7 @@
           "id": "node_04",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "くっ…！",
+          "text": "はっ…はっ…",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -18300,7 +18963,7 @@
           "id": "node_06",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "んっんっんっ",
+          "text": "あっ、あっ…！",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -18315,7 +18978,7 @@
           "id": "node_08",
           "speaker": "メイファ",
           "speakerImageId": "campaign_maid_frightened",
-          "text": "んああっ…！",
+          "text": "いぐううううう",
           "eventCgId": "campaign_maid_frightened"
         },
         {
@@ -18524,7 +19187,7 @@
           "id": "node_04",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "あっ…！",
+          "text": "ひっ…！",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -18538,7 +19201,7 @@
           "id": "node_06",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "あっあっあっあっ",
+          "text": "あっ、あっ…！",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -18553,7 +19216,7 @@
           "id": "node_08",
           "speaker": "シルヴィ",
           "speakerImageId": "campaign_thief_frightened",
-          "text": "いぐううううう",
+          "text": "いやあああああああ",
           "eventCgId": "campaign_thief_frightened"
         },
         {
@@ -18762,7 +19425,7 @@
           "id": "node_04",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んっ…あっ…",
+          "text": "…んっ",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -18776,7 +19439,7 @@
           "id": "node_06",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "あっ、あっ、あっ…！",
+          "text": "んぁっ…",
           "eventCgId": "campaign_princess_frightened"
         },
         {
@@ -18791,7 +19454,7 @@
           "id": "node_08",
           "speaker": "リーリア",
           "speakerImageId": "campaign_princess_frightened",
-          "text": "んああっ…！",
+          "text": "いやあああああああ",
           "eventCgId": "campaign_princess_frightened"
         },
         {
