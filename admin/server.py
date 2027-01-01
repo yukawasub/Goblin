@@ -245,6 +245,7 @@ def build_catalog(data: dict[str, Any]) -> dict[str, Any]:
     for character in data.get("characters", []):
         presentation = character.get("presentation", {})
         captured_id = presentation.get("capturedImageId") or character.get("capturedImageId", "")
+        cid = str(character.get("id", ""))
         slot_specs = [
             ("standing", "通常・立ち絵", presentation.get("standingImageId") or character.get("imageId", "")),
             ("captured", "怯え・捕獲時", captured_id),
@@ -252,7 +253,13 @@ def build_catalog(data: dict[str, Any]) -> dict[str, Any]:
             ("battle", "バトル", presentation.get("battleImageId") or character.get("battleImageId", "")),
             ("damaged", "ダメージ（半HP）", presentation.get("halfHpImageId") or character.get("damagedBattleImageId", "")),
             ("cutin", "カットイン", presentation.get("cutinImageId") or character.get("cutinImageId", "")),
-            ("birth", "出産CG", f"birth_{character.get('id', '')}"),
+            ("birth", "出産CG", f"birth_{cid}"),
+            ("assault_intro", "犯され導入（じっくり）", presentation.get("assaultIntroImageId") or f"cg_assault_intro_{cid}"),
+            ("assault_mid", "犯され中盤（じっくり）", presentation.get("assaultMidImageId") or f"cg_assault_{cid}"),
+            ("assault_finish", "犯されフィニッシュ（じっくり）", presentation.get("assaultFinishImageId") or f"cg_assault_finish_{cid}"),
+            ("seed_intro", "孕ませ導入（全力種付け）", presentation.get("seedIntroImageId") or f"cg_seed_intro_{cid}"),
+            ("seed_mid", "孕ませ中盤（全力種付け）", presentation.get("seedMidImageId") or f"cg_seed_mid_{cid}"),
+            ("seed_finish", "孕ませフィニッシュ（全力種付け）", presentation.get("seedFinishImageId") or f"cg_seed_finish_{cid}"),
         ]
         slots = []
         for key, label, asset_id in slot_specs:
